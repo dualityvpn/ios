@@ -38,7 +38,7 @@
 
 - Runtime secrets in **Keychain** (`KeychainWrapper`); non-secret prefs via `GlobalUserDefaults`.
 - Backend addresses, keys and service identifiers are not in the source. They come from the
-  environment file of the build (`env/*.json`, only `env/example.json` is in git), read once by
+  environment file of the build (`Configs/env/*.json`, only `Configs/env/example.json` is in git), read once by
   `EnvironmentFile` in `ServicesDI` and handed to each consumer as a typed part whose `init`
   throws on a missing key (`BackendEndpoints`, `FirebaseConfig`, ...). A new value gets a key in
   the file and a field in a part, never a literal.
@@ -54,11 +54,11 @@
 
 - **SwiftGen** generates `Assets.swift` + `Strings.swift` (enum `Loc`) — use generated
   accessors, never raw string keys.
-- `scripts/generate_localizations.sh` generates `Localizable.strings` and `DualityConfig.swift`
+- `Scripts/generate_localizations.sh` generates `Localizable.strings` and `DualityConfig.swift`
   (product ids, GB, device counts, referral reward) with the `config` submodule, the constants
   from the catalogue in `catalog/` (not in git; a stand-in otherwise) — use `DualityConfig`,
   never a literal product id or plan number.
-- Tests: **Quick + Nimble** (BDD `QuickSpec`) in `dualityvpnTests/`.
+- Tests: **Quick + Nimble** (BDD `QuickSpec`) in `Tests/dualityvpnTests/`.
 
 ## Gap to close
 

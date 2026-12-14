@@ -34,7 +34,7 @@ linked above that the running service is built from; the app needs an account an
 | Feature | Mechanism | Where |
 |---|---|---|
 | Connect, disconnect, server selection | `NETunnelProviderManager` profile driven by the app | `PresentationLayer/Scenes/Dashboard`, `Scenes/LocationSelection`, `ServiceLayer/VPNInteractor` |
-| Tunnel on iOS and on macOS | `NEPacketTunnelProvider` extension running Xray-core behind Tun2SocksKit | `PacketTunnelProvider/`, `PacketTunnelProviderMac/`, `Packages/VPNService` |
+| Tunnel on iOS and on macOS | `NEPacketTunnelProvider` extension running Xray-core behind Tun2SocksKit | `Sources/PacketTunnelProvider/`, `Sources/PacketTunnelProviderMac/`, `Packages/VPNService` |
 | Wire protocol | Not fixed in the app. The Xray outbound comes from the backend (`POST /v3/vpn/config`) | `ServiceLayer/VPNConfigurationService` |
 | Reconnect on a Wi-Fi to cellular change | Tunnel restart on a path change; Xray sockets bound to the active interface | `Packages/VPNService`: `NetworkChangeDecider.swift`, `XraySocketBinder.swift` |
 | Routing by country | Traffic to chosen countries goes direct or through a chosen server; Xray rules over `geoip.dat` and `geosite.dat` | `Models/RoutingModel.swift`, `Scenes/RoutingList`, `Scenes/RoutingRuleSettings` |
@@ -54,8 +54,8 @@ linked above that the running service is built from; the app needs an account an
 | Update check | Against the version the backend requires | `CoreLayer/Configurators/VersionCheckerConfigurator.swift` |
 | App Store review prompt | StoreKit | `ServiceLayer/ReviewPrompt` |
 
-Paths in the last column are relative to `dualityvpn/` unless they start with `Packages/` or
-`PacketTunnel`. `Scenes/` is `PresentationLayer/Scenes/`.
+Paths in the last column are relative to `Sources/App/` unless they start with `Packages/` or
+`Sources/`. `Scenes/` is `PresentationLayer/Scenes/`.
 
 The languages are Arabic, Armenian, English, French, German, Greek, Hindi, Indonesian, Italian,
 Japanese, Kazakh, Kyrgyz, Polish, Portuguese, Romanian, Russian, Spanish, Turkish, Ukrainian,
@@ -123,8 +123,8 @@ Uzbek and Vietnamese.
 - The DNS servers of the tunnel, for the apps on the device, are `8.8.4.4` and `1.1.1.1`, set for
   all domains; those queries follow Xray's routing rules like other traffic
   (`Packages/VPNService/Sources/VPNService/Models/ISPTunnelConfig.swift`).
-- One code base serves both platforms. On iOS it is a regular app (`dualityvpn/DualityApp.swift`),
-  on macOS a menu bar app (`dualityvpn/DualityAppMacOSX.swift`). Each starts its own packet tunnel
+- One code base serves both platforms. On iOS it is a regular app (`Sources/App/DualityApp.swift`),
+  on macOS a menu bar app (`Sources/App/DualityAppMacOSX.swift`). Each starts its own packet tunnel
   extension.
 
 What the tunnel does not do:
@@ -138,7 +138,7 @@ What the tunnel does not do:
 
 ## Architecture
 
-Three layers inside `dualityvpn/`, described in [docs/CODESTYLE.md](docs/CODESTYLE.md):
+Three layers inside `Sources/App/`, described in [docs/CODESTYLE.md](docs/CODESTYLE.md):
 
 | Layer | Holds |
 |---|---|
@@ -160,10 +160,11 @@ Rules the code follows:
 
 ```
 .
-├── dualityvpn/                 the app
-├── PacketTunnelProvider/       tunnel extension, iOS
-├── PacketTunnelProviderMac/    tunnel extension, macOS
-├── PacketTunnelCommon/         code shared by both extensions
+├── Sources/
+│   ├── App/                    the app
+│   ├── PacketTunnelProvider/   tunnel extension, iOS
+│   ├── PacketTunnelProviderMac/  tunnel extension, macOS
+│   └── PacketTunnelCommon/     code shared by both extensions
 ├── Packages/
 │   ├── CoreLayer/              build configuration, messages between app and extension
 │   ├── Logger/                 logging
@@ -171,16 +172,21 @@ Rules the code follows:
 │   ├── SubscriptionService/    purchases and paywalls, generated plan constants
 │   ├── UserDefaults/           typed UserDefaults wrapper
 │   └── VPNService/             the tunnel: Xray, Tun2SocksKit, network change handling
-├── dualityvpnTests/            unit tests (Quick, Nimble)
-├── dualityvpnUITests/          XCUITest flows
+├── Tests/
+│   ├── dualityvpnTests/        unit tests (Quick, Nimble)
+│   └── dualityvpnUITests/      XCUITest flows
+├── Configs/
+│   ├── Identity.xcconfig       build settings of the identity: bundle ids, App Group, team, domains
+│   └── env/                    example of the environment file
+├── Scripts/                    strings and plan constants, environment file; SwiftGen 6.6.2
+│                               binary used by the build, with its licence (swiftgen/)
+├── deps/
+│   ├── fetch.sh                puts in place what a build downloads
+│   ├── downloads.lock          what a build downloads: geo databases, tag of the artwork
+│   └── placeholders/           stand-ins for the artwork that is not in the repository
 ├── config/                     git submodule: strings, product identifiers, plan parameters
-├── xcconfig/                   build settings of the identity: bundle ids, App Group, team, domains
-├── env/                        example of the environment file
-├── ci_scripts/                 Xcode Cloud script: environment files, then scripts/fetch.sh
-├── placeholders/               stand-ins for the artwork that is not in the repository
-├── scripts/                    strings and plan constants, environment file, downloads
-├── swiftgen/                   SwiftGen 6.6.2 binary used by the build, with its licence
-└── downloads.lock              what a build downloads: geo databases, tag of the artwork
+├── ci_scripts/                 Xcode Cloud script: environment files, then deps/fetch.sh
+└── dualityvpn.xcodeproj
 ```
 
 ## Build
@@ -215,15 +221,15 @@ make build
 
 | Target | Runs |
 |---|---|
-| `make setup` | `make fetch`, then `git submodule update --init` (a submodule that cannot be checked out is a warning), then `scripts/generate_localizations.sh` |
-| `make fetch` | `scripts/fetch.sh`: puts in place what `downloads.lock` lists, see [What a build downloads](#what-a-build-downloads) |
+| `make setup` | `make fetch`, then `git submodule update --init` (a submodule that cannot be checked out is a warning), then `Scripts/generate_localizations.sh` |
+| `make fetch` | `deps/fetch.sh`: puts in place what `deps/downloads.lock` lists, see [What a build downloads](#what-a-build-downloads) |
 | `make build` | `xcodebuild -project dualityvpn.xcodeproj -scheme dualityvpn -sdk iphonesimulator -configuration Debug CODE_SIGNING_ALLOWED=NO build` |
 | `make build-mac` | the same with `-destination 'platform=macOS'` in place of `-sdk iphonesimulator` |
 | `make test SIMULATOR='<name>'` | the unit tests, see [Tests](#tests) |
-| `make localizations` | `scripts/generate_localizations.sh`, see [Strings and product constants](#strings-and-product-constants) |
+| `make localizations` | `Scripts/generate_localizations.sh`, see [Strings and product constants](#strings-and-product-constants) |
 | `make clean` | `xcodebuild -project dualityvpn.xcodeproj -scheme dualityvpn clean` |
 
-`make setup` does not write an environment file: without one the build uses `env/example.json`.
+`make setup` does not write an environment file: without one the build uses `Configs/env/example.json`.
 
 The scheme `dualityvpn` builds the target `Duality VPN` and both tunnel extensions. Xcode
 downloads the Swift packages on the first build, including the `LibXray` binary framework named
@@ -234,21 +240,21 @@ Simulator. To use the VPN, build for a device with your own signing.
 
 | Target | Scheme | Environment file |
 |---|---|---|
-| `Duality VPN` | `dualityvpn` | `env/prod.json` |
-| `Duality VPN dev` | `dualityvpn dev` | `env/dev.json` |
-| `Duality VPN dmg` | `Duality VPN DMG` | `env/prod.json` |
+| `Duality VPN` | `dualityvpn` | `Configs/env/prod.json` |
+| `Duality VPN dev` | `dualityvpn dev` | `Configs/env/dev.json` |
+| `Duality VPN dmg` | `Duality VPN DMG` | `Configs/env/prod.json` |
 
 ### What is not in the repository
 
 | Input | Supplied by | Without it |
 |---|---|---|
-| Environment file (`env/prod.json`, `env/dev.json`) | You: copy `env/example.json` and fill it in. See [Configuration](#configuration) | The build uses `env/example.json` with a warning and the app has no working backend. An archive stops |
-| Illustrations and app icon | `scripts/fetch.sh`, run by the build phase "Put assets in place" | The stand-ins from `placeholders/` are copied in, with a warning. An archive stops |
-| `geoip.dat`, `geosite.dat` | `scripts/fetch.sh`, run once after cloning by `make setup` | Xcode stops at the missing resource |
+| Environment file (`Configs/env/prod.json`, `Configs/env/dev.json`) | You: copy `Configs/env/example.json` and fill it in. See [Configuration](#configuration) | The build uses `Configs/env/example.json` with a warning and the app has no working backend. An archive stops |
+| Illustrations and app icon | `deps/fetch.sh`, run by the build phase "Put assets in place" | The stand-ins from `deps/placeholders/` are copied in, with a warning. An archive stops |
+| `geoip.dat`, `geosite.dat` | `deps/fetch.sh`, run once after cloning by `make setup` | Xcode stops at the missing resource |
 | `LibXray.xcframework` | Swift Package Manager, from the URL and checksum in `Packages/VPNService/Package.swift` | Package resolution fails |
-| Identity: bundle identifiers, App Group, development team, universal-link domains (`xcconfig/Identity.private.xcconfig`) | `scripts/fetch.sh`, from the private assets repository; or you, with your own values. See [Configuration](#configuration) | The example values of `xcconfig/Identity.xcconfig`: simulator builds work with `CODE_SIGNING_ALLOWED=NO`, device builds need your own team and ids. An archive or a Release build stops |
-| Product catalogue (`catalog/`: products, store ids, trials, paywall placements) | `scripts/fetch.sh`, from the private assets repository | No `catalog/`; the product constants are the stand-in. An archive stops |
-| Product constants (`DualityConfig.swift`) | `scripts/generate_localizations.sh`, from `catalog/`, run by `make setup`, the build phase "SwiftGen" and Xcode Cloud. See [Strings and product constants](#strings-and-product-constants) | The stand-in from `placeholders/`, the constants of the example catalogue of the config repository, put in place by `scripts/fetch.sh`. An archive stops |
+| Identity: bundle identifiers, App Group, development team, universal-link domains (`Configs/Identity.private.xcconfig`) | `deps/fetch.sh`, from the private assets repository; or you, with your own values. See [Configuration](#configuration) | The example values of `Configs/Identity.xcconfig`: simulator builds work with `CODE_SIGNING_ALLOWED=NO`, device builds need your own team and ids. An archive or a Release build stops |
+| Product catalogue (`catalog/`: products, store ids, trials, paywall placements) | `deps/fetch.sh`, from the private assets repository | No `catalog/`; the product constants are the stand-in. An archive stops |
+| Product constants (`DualityConfig.swift`) | `Scripts/generate_localizations.sh`, from `catalog/`, run by `make setup`, the build phase "SwiftGen" and Xcode Cloud. See [Strings and product constants](#strings-and-product-constants) | The stand-in from `deps/placeholders/`, the constants of the example catalogue of the config repository, put in place by `deps/fetch.sh`. An archive stops |
 | `config` submodule | `git submodule update --init`, which `make setup` runs | The committed strings are used and the constants in place are kept (the stand-in when there are none). An archive stops |
 
 ### Build phases
@@ -257,9 +263,9 @@ Every build of an app target runs these script phases, in this order:
 
 | Phase | Script | Effect |
 |---|---|---|
-| "Put assets in place" | `FETCH_ONLY=assets scripts/fetch.sh`: only the `[private assets]` block of `downloads.lock` | Copies the artwork or the stand-ins into the asset catalogs before they are compiled. It downloads no public file. An archive or a Release build stops while the example identity of `xcconfig/Identity.xcconfig` is in effect |
-| "SwiftGen" | `scripts/generate_localizations.sh` (`--require-real` for an archive), then `swiftgen/bin/swiftgen` | Regenerates the strings and the product constants with `config/`, then writes `dualityvpn/Generated/Assets.swift` and `dualityvpn/Generated/Strings.swift` |
-| "Bundle environment file" | `scripts/bundle_env.sh` | Copies the environment file into the app as `AppEnvironment.json` and writes two URL schemes into the built `Info.plist` |
+| "Put assets in place" | `FETCH_ONLY=assets deps/fetch.sh`: only the `[private assets]` block of `deps/downloads.lock` | Copies the artwork or the stand-ins into the asset catalogs before they are compiled. It downloads no public file. An archive or a Release build stops while the example identity of `Configs/Identity.xcconfig` is in effect |
+| "SwiftGen" | `Scripts/generate_localizations.sh` (`--require-real` for an archive), then `Scripts/swiftgen/bin/swiftgen` | Regenerates the strings and the product constants with `config/`, then writes `Sources/App/Generated/Assets.swift` and `Sources/App/Generated/Strings.swift` |
+| "Bundle environment file" | `Scripts/bundle_env.sh` | Copies the environment file into the app as `AppEnvironment.json` and writes two URL schemes into the built `Info.plist` |
 
 The project also has a phase "Upload dSYMs to Crashlytics", which reads `firebase_app_id` from the
 bundled `AppEnvironment.json`.
@@ -269,17 +275,17 @@ leave the working tree modified when the config submodule has moved.
 
 ### What a build downloads
 
-`scripts/fetch.sh` is a copy of `fetch/fetch.sh` in [dualityvpn/config](https://github.com/dualityvpn/config#fetchsh), the same in every repository that has it: edit it there and copy it here. The workflow `fetch.sh` fails when the two differ.
+`deps/fetch.sh` is a copy of `fetch/fetch.sh` in [dualityvpn/config](https://github.com/dualityvpn/config#fetchsh), the same in every repository that has it: edit it there and copy it here. The workflow `fetch.sh` fails when the two differ.
 
-`downloads.lock` is the list of what a build takes from outside the repository, one block per
-entry. `scripts/fetch.sh` puts each entry in place; `make fetch` and `make setup` run it, and so
+`deps/downloads.lock` is the list of what a build takes from outside the repository, one block per
+entry. `deps/fetch.sh` puts each entry in place; `make fetch` and `make setup` run it, and so
 does Xcode Cloud. With every file in place it uses no network.
 
 | Entry | Destination | Source | Licence |
 |---|---|---|---|
-| `geoip.dat` | `dualityvpn/Resources/GeoData/` | [v2fly/geoip](https://github.com/v2fly/geoip), release `202602050222` | CC BY-SA 4.0 |
-| `geosite.dat` | `dualityvpn/Resources/GeoData/` | [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community), release `20260210190702`, published there as `dlc.dat` | MIT |
-| Illustrations and app icon | the asset catalogs, see below | the private assets repository, at the tag in `downloads.lock` | licensed from a third party, not redistributable |
+| `geoip.dat` | `Sources/App/Resources/GeoData/` | [v2fly/geoip](https://github.com/v2fly/geoip), release `202602050222` | CC BY-SA 4.0 |
+| `geosite.dat` | `Sources/App/Resources/GeoData/` | [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community), release `20260210190702`, published there as `dlc.dat` | MIT |
+| Illustrations and app icon | the asset catalogs, see below | the private assets repository, at the tag in `deps/downloads.lock` | licensed from a third party, not redistributable |
 
 Xray reads `geoip.dat` and `geosite.dat` for routing rules by country and by domain list. Each
 public file has a block that pins a `url` and a `sha256` and names its destination in `to`. The
@@ -291,25 +297,25 @@ redistribution, so they are not in this repository. The eight files are:
 
 | Directory | Files |
 |---|---|
-| `dualityvpn/Resources/Images.xcassets/Background/` | the PDF of `authorization_background`, `menu_background`, `referral_background`, `routing_onboard_background` |
-| `dualityvpn/Resources/Images.xcassets/Dashboard/` | the PDF of `figure_connected`, `figure_disconnected` |
-| `dualityvpn/Resources/Images.xcassets/launch.imageset/` | `launch.png` |
-| `dualityvpn/Resources/AppIcon.icon/Assets/` | `1024.png` |
+| `Sources/App/Resources/Images.xcassets/Background/` | the PDF of `authorization_background`, `menu_background`, `referral_background`, `routing_onboard_background` |
+| `Sources/App/Resources/Images.xcassets/Dashboard/` | the PDF of `figure_connected`, `figure_disconnected` |
+| `Sources/App/Resources/Images.xcassets/launch.imageset/` | `launch.png` |
+| `Sources/App/Resources/AppIcon.icon/Assets/` | `1024.png` |
 
-A clone builds and runs with neutral stand-ins of the same size, kept in `placeholders/`.
-`scripts/fetch.sh` copies the real files into the paths above when it finds the private assets
+A clone builds and runs with neutral stand-ins of the same size, kept in `deps/placeholders/`.
+`deps/fetch.sh` copies the real files into the paths above when it finds the private assets
 repository, and the stand-ins otherwise. It looks in this order:
 
 1. `DUALITY_ASSETS_DIR`: a checkout of the assets repository;
 2. `../assets` or `../duality-assets`: a checkout next to this repository;
 3. `ASSETS_REPO_URL`: the repository is cloned into `.assets-cache/` at the tag in
-   `downloads.lock`, as Xcode Cloud does from `ci_scripts/ci_post_clone.sh`.
+   `deps/downloads.lock`, as Xcode Cloud does from `ci_scripts/ci_post_clone.sh`.
 
-`scripts/fetch.sh --require-real` fails without the real files; the build phase and Xcode Cloud
+`deps/fetch.sh --require-real` fails without the real files; the build phase and Xcode Cloud
 pass it for an archive.
 
-The private assets also put the operator's identity in `xcconfig/Identity.private.xcconfig` (not in
-git; no stand-in, the example values of `xcconfig/Identity.xcconfig` apply without it). Build
+The private assets also put the operator's identity in `Configs/Identity.private.xcconfig` (not in
+git; no stand-in, the example values of `Configs/Identity.xcconfig` apply without it). Build
 settings are read when a build starts, so run `make fetch` before the first build of a clone.
 
 The private assets also put the product catalogue in `catalog/` (`products.json`, `plans.json`,
@@ -317,7 +323,7 @@ The private assets also put the product catalogue in `catalog/` (`products.json`
 product constants generated from it are replaced by their stand-in, see
 [Strings and product constants](#strings-and-product-constants).
 
-`LibXray.xcframework` is not in `downloads.lock`: Swift Package Manager downloads it, see
+`LibXray.xcframework` is not in `deps/downloads.lock`: Swift Package Manager downloads it, see
 [The tunnel library](#the-tunnel-library).
 
 ### Strings and product constants
@@ -329,20 +335,20 @@ Interface strings, plan numbers and product facts have one source, the
 
 | File | From | In git |
 |---|---|---|
-| `dualityvpn/Resources/Strings/<locale>.lproj/Localizable.strings`, for the locales already in the repository (all 21 of the config) | the strings of the config | yes |
+| `Sources/App/Resources/Strings/<locale>.lproj/Localizable.strings`, for the locales already in the repository (all 21 of the config) | the strings of the config | yes |
 | `Packages/SubscriptionService/Sources/SubscriptionService/Generated/DualityConfig.swift`: product identifiers, data pack sizes, App Store trials, device counts per plan, referral rewards, paywall placements and tags | the product catalogue in `catalog/` | no |
-| `placeholders/Packages/SubscriptionService/Sources/SubscriptionService/Generated/DualityConfig.swift`, the stand-in of that file | the example catalogue of the config (`examples/minimal`) | yes |
+| `deps/placeholders/Packages/SubscriptionService/Sources/SubscriptionService/Generated/DualityConfig.swift`, the stand-in of that file | the example catalogue of the config (`examples/minimal`) | yes |
 
-The product catalogue is the operator's and is not in this repository: `scripts/fetch.sh` copies
+The product catalogue is the operator's and is not in this repository: `deps/fetch.sh` copies
 it into `catalog/` from the private assets repository (see
 [What a build downloads](#what-a-build-downloads)). The app does not read it; it uses
 `DualityConfig`.
 
-`scripts/generate_localizations.sh` writes all three. `make setup`, the build phase "SwiftGen" and
+`Scripts/generate_localizations.sh` writes all three. `make setup`, the build phase "SwiftGen" and
 Xcode Cloud run it.
 
-- Without access to the private assets there is no `catalog/`: `scripts/fetch.sh` copies the
-  stand-in `DualityConfig.swift` from `placeholders/` with the artwork, and the app builds and runs
+- Without access to the private assets there is no `catalog/`: `deps/fetch.sh` copies the
+  stand-in `DualityConfig.swift` from `deps/placeholders/` with the artwork, and the app builds and runs
   with the example catalogue's identifiers and numbers (`example.premium.month`, placement
   `example_onboarding`). Purchases do not work with them. A `catalog/` left from an earlier fetch
   is used until it is deleted.
@@ -381,17 +387,17 @@ things:
 
 | Step | Input | Behaviour |
 |---|---|---|
-| Writes `env/prod.json` and `env/dev.json` | Secret environment variables `ENV_PROD_JSON`, `ENV_DEV_JSON`. Each holds a whole file, as JSON on one line or as base64 of the file | A workflow that archives stops when `ENV_PROD_JSON` is not set. Other actions continue with `env/example.json` |
-| Runs `scripts/fetch.sh` | `downloads.lock`; secret environment variable `ASSETS_REPO_URL` | An archive runs it with `--require-real` and stops without the real files. Other actions continue with the stand-ins. Stops on a checksum mismatch |
-| Runs `scripts/generate_localizations.sh` | the `config` submodule (checked out by Xcode Cloud when it has access to the config repository, else here with the secret environment variable `DUALITY_CONFIG_TOKEN`, a read-only token); Python 3.10+ (installed with Homebrew when the image has none and `catalog/` is there) | An archive runs it with `--require-real` and stops when it cannot generate the constants from `catalog/`. Other actions continue with the stand-in constants |
+| Writes `Configs/env/prod.json` and `Configs/env/dev.json` | Secret environment variables `ENV_PROD_JSON`, `ENV_DEV_JSON`. Each holds a whole file, as JSON on one line or as base64 of the file | A workflow that archives stops when `ENV_PROD_JSON` is not set. Other actions continue with `Configs/env/example.json` |
+| Runs `deps/fetch.sh` | `deps/downloads.lock`; secret environment variable `ASSETS_REPO_URL` | An archive runs it with `--require-real` and stops without the real files. Other actions continue with the stand-ins. Stops on a checksum mismatch |
+| Runs `Scripts/generate_localizations.sh` | the `config` submodule (checked out by Xcode Cloud when it has access to the config repository, else here with the secret environment variable `DUALITY_CONFIG_TOKEN`, a read-only token); Python 3.10+ (installed with Homebrew when the image has none and `catalog/` is there) | An archive runs it with `--require-real` and stops when it cannot generate the constants from `catalog/`. Other actions continue with the stand-in constants |
 
 ## Tests
 
 | Suite | Where | Runs with |
 |---|---|---|
-| Unit tests (Quick, Nimble) | `dualityvpnTests/` | scheme `dualityvpnTests` |
+| Unit tests (Quick, Nimble) | `Tests/dualityvpnTests/` | scheme `dualityvpnTests` |
 | Tunnel package tests | `Packages/VPNService/Tests` | the `VPNServiceTests` target of the package |
-| UI flows (XCUITest) | `dualityvpnUITests/` | scheme `dualityvpnUITests` |
+| UI flows (XCUITest) | `Tests/dualityvpnUITests/` | scheme `dualityvpnUITests` |
 
 ```
 make test SIMULATOR='<a simulator you have>'
@@ -404,7 +410,7 @@ xcodebuild test -project dualityvpn.xcodeproj -scheme dualityvpnTests \
   -destination 'platform=iOS Simulator,name=<a simulator you have>'
 ```
 
-The flows in `dualityvpnUITests/` register accounts on the backend the app points to. Read
+The flows in `Tests/dualityvpnUITests/` register accounts on the backend the app points to. Read
 [docs/E2E_TESTING.md](docs/E2E_TESTING.md) before running them. A network change cannot be tested
 in the Simulator; the on-device procedure is in
 [docs/NETWORK_SWITCH_TESTING.md](docs/NETWORK_SWITCH_TESTING.md).
@@ -417,8 +423,8 @@ project.
 
 | What | Where |
 |---|---|
-| Development team, bundle identifiers, App Group, universal-link domains | `xcconfig/Identity.xcconfig`, the base configuration of the project: example values, overridden by `xcconfig/Identity.private.xcconfig` (not in git; from the private assets, or written by you). Every target's bundle id is derived from `APP_BUNDLE_ID`; the entitlements take `APP_GROUP_ID` and the domains; the app and the extensions read the bundle id and the App Group from their `Info.plist` (`DualityAppBundleID`, `DualityAppGroup`) |
-| Capabilities: Network Extension (packet tunnel), Sign in with Apple, Associated Domains, Push Notifications, Keychain group | `dualityvpn/DualityVPN.entitlements` |
+| Development team, bundle identifiers, App Group, universal-link domains | `Configs/Identity.xcconfig`, the base configuration of the project: example values, overridden by `Configs/Identity.private.xcconfig` (not in git; from the private assets, or written by you). Every target's bundle id is derived from `APP_BUNDLE_ID`; the entitlements take `APP_GROUP_ID` and the domains; the app and the extensions read the bundle id and the App Group from their `Info.plist` (`DualityAppBundleID`, `DualityAppGroup`) |
+| Capabilities: Network Extension (packet tunnel), Sign in with Apple, Associated Domains, Push Notifications, Keychain group | `Sources/App/DualityVPN.entitlements` |
 | Backend, keys, Firebase, Adapty, AppsFlyer, links | the environment file, see below |
 | In-app products | App Store Connect products with the identifiers in `DualityConfig.Product` |
 
@@ -428,20 +434,21 @@ One JSON file per environment: a flat object whose values are strings.
 
 | File | In git | Used by |
 |---|---|---|
-| `env/example.json` | yes | any build whose own file does not exist |
-| `env/prod.json` | no | targets `Duality VPN`, `Duality VPN dmg` |
-| `env/dev.json` | no | target `Duality VPN dev` |
+| `Configs/env/example.json` | yes | any build whose own file does not exist |
+| `Configs/env/prod.json` | no | targets `Duality VPN`, `Duality VPN dmg` |
+| `Configs/env/dev.json` | no | target `Duality VPN dev` |
 
-To build against your own backend, copy `env/example.json` to `env/prod.json` and fill it in.
+To build against your own backend, copy `Configs/env/example.json` to `Configs/env/prod.json` and
+fill it in.
 
 - The file of a target is the build setting `APP_ENV_FILE`. To build a target with another file,
-  pass the setting: `xcodebuild ... APP_ENV_FILE=env/dev.json`.
-- The build phase "Bundle environment file" (`scripts/bundle_env.sh`) copies the file into the app
-  as `AppEnvironment.json`. When the file does not exist it copies `env/example.json` and prints a
+  pass the setting: `xcodebuild ... APP_ENV_FILE=Configs/env/dev.json`.
+- The build phase "Bundle environment file" (`Scripts/bundle_env.sh`) copies the file into the app
+  as `AppEnvironment.json`. When the file does not exist it copies `Configs/env/example.json` and prints a
   warning; an archive stops instead. A file that is not valid JSON stops the build.
 - The same script writes the URL schemes of Google sign-in (`firebase_reversed_client_id`) and of
   Firebase Auth (derived from `firebase_app_id`) into the built `Info.plist`.
-- `EnvironmentFile` (`dualityvpn/CoreLayer/Constants/EnvironmentFile.swift`) reads the file once,
+- `EnvironmentFile` (`Sources/App/CoreLayer/Constants/EnvironmentFile.swift`) reads the file once,
   in `ServicesDI`. Each consumer gets a typed part: `BackendEndpoints`, `ConfigDecryptionSecrets`,
   `AdaptyConfig`, `AppsFlyerConfig`, `FirebaseConfig`, `LegalLinks`, `AppStoreLink`.
 - Firebase is configured in code from the file (`FirebaseConfigurator`); there is no
@@ -478,7 +485,7 @@ To build against your own backend, copy `env/example.json` to `env/prod.json` an
 | `firebase_reversed_client_id` | `REVERSED_CLIENT_ID`, the URL scheme of Google sign-in |
 
 The iOS app does not read `website_url` and `vpn_privacy_policy_url`. The domain of the invite
-links is also in `dualityvpn/DualityVPN.entitlements` (`applinks:`), which the file does not
+links is also in `Sources/App/DualityVPN.entitlements` (`applinks:`), which the file does not
 change.
 
 A missing or malformed key does not stop the app at launch. The part that needs it reports a
@@ -510,7 +517,7 @@ Versions are the ones pinned in `Package.resolved` of the project.
 | Pulse | `Pulse`, `PulseUI`: on-device log of the app's network requests for the debug menu | 4.0.1 | [kean/Pulse](https://github.com/kean/Pulse) | MIT |
 | swift-log | Logging API in `Packages/Logger` | 1.4.2 | [apple/swift-log](https://github.com/apple/swift-log) | Apache-2.0 |
 | SwiftyPing | ICMP ping in `Packages/NetworkLayer` | branch `master` | [samiyr/SwiftyPing](https://github.com/samiyr/SwiftyPing) | MIT |
-| SwiftGen | Build-time generation of `Assets.swift` and `Strings.swift`; binary and licence in `swiftgen/` | 6.6.2 | [SwiftGen/SwiftGen](https://github.com/SwiftGen/SwiftGen) | MIT |
+| SwiftGen | Build-time generation of `Assets.swift` and `Strings.swift`; binary and licence in `Scripts/swiftgen/` | 6.6.2 | [SwiftGen/SwiftGen](https://github.com/SwiftGen/SwiftGen) | MIT |
 | Quick | Test framework, tests only | 7.6.2 | [Quick/Quick](https://github.com/Quick/Quick) | Apache-2.0 |
 | Nimble | Test matchers, tests only | 13.5.0 | [Quick/Nimble](https://github.com/Quick/Nimble) | Apache-2.0 |
 
@@ -539,7 +546,7 @@ Other facts:
 | Kill switch off by default, IPv6 into the tunnel (the servers have none), DNS to `8.8.4.4` and `1.1.1.1` inside the tunnel, sniffing of host names | [How the tunnel works](#how-the-tunnel-works) |
 | With the kill switch on, the extension resolves the hosts routed outside the VPN server (the backend's API hosts, Bypass countries) and the names checked against a `geoip:` rule with DNS over HTTPS to `1.1.1.1` (Cloudflare), then `8.8.8.8` (Google), from the user's own address; never with the system resolver. With it off, the system resolver answers these as before | [How the tunnel works](#how-the-tunnel-works), `BuiltInDNSRewriter.swift` |
 | Credentials for Face ID or Touch ID sign-in are stored in the Keychain | `ServiceLayer/BiometricService` |
-| The environment file, with its keys, is readable inside every built app | `scripts/bundle_env.sh` |
+| The environment file, with its keys, is readable inside every built app | `Scripts/bundle_env.sh` |
 | Pulse records the app's own network requests on the device for the debug menu, in every build configuration | `CoreLayer/Configurators/PulseConfigurator.swift` |
 | The Firebase package resolves `GoogleAppMeasurement` as a dependency. No target links a Firebase Analytics product | `Package.resolved`, `dualityvpn.xcodeproj` |
 
@@ -566,8 +573,8 @@ The app links the Firebase, Google Sign-In, Adapty and AppsFlyer SDKs, which are
 terms. [LICENSE.EXCEPTIONS](LICENSE.EXCEPTIONS) holds the additional permissions under section 7
 of the GPL: linking with those SDKs, and distribution through an application store.
 
-The fonts in `dualityvpn/Resources/Fonts/` (Open Sans, Space Mono) are under the SIL Open Font
-License 1.1, in [dualityvpn/Resources/Fonts/OFL.txt](dualityvpn/Resources/Fonts/OFL.txt).
+The fonts in `Sources/App/Resources/Fonts/` (Open Sans, Space Mono) are under the SIL Open Font
+License 1.1, in [Sources/App/Resources/Fonts/OFL.txt](Sources/App/Resources/Fonts/OFL.txt).
 
 Distribution through the App Store is done by the copyright holder; the GPL text applies to the
 source.

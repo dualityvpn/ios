@@ -17,7 +17,7 @@ enum EnvironmentFileError: Error, Equatable {
 }
 
 /// The environment file of the build: a flat JSON object of strings, bundled as
-/// `AppEnvironment.json` by `scripts/bundle_env.sh`. The Android app uses the same keys.
+/// `AppEnvironment.json` by `Scripts/bundle_env.sh`. The Android app uses the same keys.
 ///
 /// Decoding never fails on a single key. A value is checked when a typed part asks for it
 /// (`BackendEndpoints`, `FirebaseConfig` and the others), which is where a missing key is reported.

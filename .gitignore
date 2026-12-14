@@ -97,31 +97,31 @@ fastlane/test_output
 iOSInjectionProject/
 
 # Environment files (see README.md, "Environment file"). Only the example is in git.
-env/*.json
-!env/example.json
-dualityvpn/Resources/Info/GoogleService-Info.plist
+Configs/env/*.json
+!Configs/env/example.json
+Sources/App/Resources/Info/GoogleService-Info.plist
 
-# Licensed artwork and the app icon: not in git, put in place by scripts/fetch.sh (see README.md)
-/dualityvpn/Resources/Images.xcassets/Background/authorization_background.imageset/authorization_background.pdf
-/dualityvpn/Resources/Images.xcassets/Background/menu_background.imageset/menu_background.pdf
-/dualityvpn/Resources/Images.xcassets/Background/routing_onboard_background.imageset/routing_onboard_background.pdf
-/dualityvpn/Resources/Images.xcassets/Background/referral_background.imageset/referral_background.pdf
-/dualityvpn/Resources/Images.xcassets/Dashboard/figure_connected.imageset/figure_connected.pdf
-/dualityvpn/Resources/Images.xcassets/Dashboard/figure_disconnected.imageset/figure_disconnected.pdf
-/dualityvpn/Resources/Images.xcassets/launch.imageset/launch.png
-/dualityvpn/Resources/AppIcon.icon/Assets/1024.png
+# Licensed artwork and the app icon: not in git, put in place by deps/fetch.sh (see README.md)
+/Sources/App/Resources/Images.xcassets/Background/authorization_background.imageset/authorization_background.pdf
+/Sources/App/Resources/Images.xcassets/Background/menu_background.imageset/menu_background.pdf
+/Sources/App/Resources/Images.xcassets/Background/routing_onboard_background.imageset/routing_onboard_background.pdf
+/Sources/App/Resources/Images.xcassets/Background/referral_background.imageset/referral_background.pdf
+/Sources/App/Resources/Images.xcassets/Dashboard/figure_connected.imageset/figure_connected.pdf
+/Sources/App/Resources/Images.xcassets/Dashboard/figure_disconnected.imageset/figure_disconnected.pdf
+/Sources/App/Resources/Images.xcassets/launch.imageset/launch.png
+/Sources/App/Resources/AppIcon.icon/Assets/1024.png
 /.assets-cache/
 
-# Geo databases of the tunnel: not in git, downloaded by scripts/fetch.sh as downloads.lock lists
-/dualityvpn/Resources/GeoData/geoip.dat
-/dualityvpn/Resources/GeoData/geosite.dat
+# Geo databases of the tunnel: not in git, downloaded by deps/fetch.sh as deps/downloads.lock lists
+/Sources/App/Resources/GeoData/geoip.dat
+/Sources/App/Resources/GeoData/geosite.dat
 
-# The product catalogue, put here by scripts/fetch.sh from the private assets (not in git), and
-# the constants generated from it by scripts/generate_localizations.sh; the stand-in of that file
-# is in placeholders/.
+# The product catalogue, put here by deps/fetch.sh from the private assets (not in git), and
+# the constants generated from it by Scripts/generate_localizations.sh; the stand-in of that file
+# is in deps/placeholders/.
 /catalog/
 /Packages/SubscriptionService/Sources/SubscriptionService/Generated/DualityConfig.swift
 
-# The operator's identity (bundle ids, app group, team, domains), put here by scripts/fetch.sh from
-# the private assets (not in git); xcconfig/Identity.xcconfig holds the example values.
-/xcconfig/Identity.private.xcconfig
+# The operator's identity (bundle ids, app group, team, domains), put here by deps/fetch.sh from
+# the private assets (not in git); Configs/Identity.xcconfig holds the example values.
+/Configs/Identity.private.xcconfig

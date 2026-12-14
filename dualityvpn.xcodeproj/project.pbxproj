@@ -1249,7 +1249,7 @@
 		5EC7E7302F90000100C0FFEE /* FirebaseConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseConfig.swift; sourceTree = "<group>"; };
 		5EC7E7342F90000100C0FFEE /* LegalLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegalLinks.swift; sourceTree = "<group>"; };
 		5EC7E7382F90000100C0FFEE /* AppStoreLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStoreLink.swift; sourceTree = "<group>"; };
-		5EC7E73C2F90000100C0FFEE /* bundle_env.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; name = bundle_env.sh; path = scripts/bundle_env.sh; sourceTree = SOURCE_ROOT; };
+		5EC7E73C2F90000100C0FFEE /* bundle_env.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; name = bundle_env.sh; path = Scripts/bundle_env.sh; sourceTree = SOURCE_ROOT; };
 		5EC7E73D2F90000100C0FFEE /* example.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = example.json; sourceTree = "<group>"; };
 		67377F3EE709480DE3892912 /* RouterSetupGuide.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RouterSetupGuide.swift; sourceTree = "<group>"; };
 		72E45E993C62C3827F8C5CC0 /* RouterSetupSpec.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RouterSetupSpec.swift; sourceTree = "<group>"; };
@@ -1597,12 +1597,33 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		5EC7E7612F90000100C0FFEE /* xcconfig */ = {
+		5EC7E7612F90000100C0FFEE /* Configs */ = {
 			isa = PBXGroup;
 			children = (
+				5EC7E73E2F90000100C0FFEE /* env */,
 				5EC7E7602F90000100C0FFEE /* Identity.xcconfig */,
 			);
-			path = xcconfig;
+			path = Configs;
+			sourceTree = "<group>";
+		};
+		5EC7E7702F90000100C0FFEE /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				8681821E2A7504DD00057BE3 /* App */,
+				865C050F2D4A7D8A00672C07 /* PacketTunnelCommon */,
+				869E76AF2B6A6BDC004FCF8F /* PacketTunnelProvider */,
+				1A65EFD32CC165FC00057B2E /* PacketTunnelProviderMac */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		5EC7E7712F90000100C0FFEE /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				863E554F2D08F2760093E26C /* dualityvpnTests */,
+				A85E60445D537D35EE4AEA9E /* dualityvpnUITests */,
+			);
+			path = Tests;
 			sourceTree = "<group>";
 		};
 		071313274EA670E96453AD25 /* ky.lproj */ = {
@@ -2308,16 +2329,11 @@
 			children = (
 				86FFE85A2A796916008A804A /* Packages */,
 				86C6AD472CCFF0CC00C731C9 /* ci_scripts */,
-				5EC7E73E2F90000100C0FFEE /* env */,
-				8681821E2A7504DD00057BE3 /* dualityvpn */,
-				863E554F2D08F2760093E26C /* dualityvpnTests */,
-				865C050F2D4A7D8A00672C07 /* PacketTunnelCommon */,
-				869E76AF2B6A6BDC004FCF8F /* PacketTunnelProvider */,
-				1A65EFD32CC165FC00057B2E /* PacketTunnelProviderMac */,
+				5EC7E7702F90000100C0FFEE /* Sources */,
+				5EC7E7712F90000100C0FFEE /* Tests */,
+				5EC7E7612F90000100C0FFEE /* Configs */,
 				8681827F2A75141B00057BE3 /* Frameworks */,
 				8681821D2A7504DD00057BE3 /* Products */,
-				A85E60445D537D35EE4AEA9E /* dualityvpnUITests */,
-				5EC7E7612F90000100C0FFEE /* xcconfig */,
 			);
 			sourceTree = "<group>";
 		};
@@ -2336,7 +2352,7 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		8681821E2A7504DD00057BE3 /* dualityvpn */ = {
+		8681821E2A7504DD00057BE3 /* App */ = {
 			isa = PBXGroup;
 			children = (
 				8623E5C32A7669D100027C9E /* CoreLayer */,
@@ -2354,7 +2370,7 @@
 				868182252A7504DD00057BE3 /* DualityVPN.entitlements */,
 				868182262A7504DD00057BE3 /* Preview Content */,
 			);
-			path = dualityvpn;
+			path = App;
 			sourceTree = "<group>";
 		};
 		868182262A7504DD00057BE3 /* Preview Content */ = {
@@ -3595,8 +3611,8 @@
 			inputFileListPaths = (
 			);
 			inputPaths = (
-				"$(SRCROOT)/scripts/bundle_env.sh",
-				"$(SRCROOT)/env/example.json",
+				"$(SRCROOT)/Scripts/bundle_env.sh",
+				"$(SRCROOT)/Configs/env/example.json",
 				"$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)",
 			);
 			name = "Bundle environment file";
@@ -3607,7 +3623,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/scripts/bundle_env.sh\"\n";
+			shellScript = "\"${SRCROOT}/Scripts/bundle_env.sh\"\n";
 		};
 		5EC7E7402F90000100C0FFEE /* Bundle environment file */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -3618,8 +3634,8 @@
 			inputFileListPaths = (
 			);
 			inputPaths = (
-				"$(SRCROOT)/scripts/bundle_env.sh",
-				"$(SRCROOT)/env/example.json",
+				"$(SRCROOT)/Scripts/bundle_env.sh",
+				"$(SRCROOT)/Configs/env/example.json",
 				"$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)",
 			);
 			name = "Bundle environment file";
@@ -3630,7 +3646,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/scripts/bundle_env.sh\"\n";
+			shellScript = "\"${SRCROOT}/Scripts/bundle_env.sh\"\n";
 		};
 		5EC7E7412F90000100C0FFEE /* Bundle environment file */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -3641,8 +3657,8 @@
 			inputFileListPaths = (
 			);
 			inputPaths = (
-				"$(SRCROOT)/scripts/bundle_env.sh",
-				"$(SRCROOT)/env/example.json",
+				"$(SRCROOT)/Scripts/bundle_env.sh",
+				"$(SRCROOT)/Configs/env/example.json",
 				"$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)",
 			);
 			name = "Bundle environment file";
@@ -3653,7 +3669,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/scripts/bundle_env.sh\"\n";
+			shellScript = "\"${SRCROOT}/Scripts/bundle_env.sh\"\n";
 		};
 		5EC7E7502F90000100C0FFEE /* Put assets in place */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -3664,25 +3680,25 @@
 			inputFileListPaths = (
 			);
 			inputPaths = (
-				"$(SRCROOT)/scripts/fetch.sh",
-				"$(SRCROOT)/downloads.lock",
+				"$(SRCROOT)/deps/fetch.sh",
+				"$(SRCROOT)/deps/downloads.lock",
 			);
 			name = "Put assets in place";
 			outputFileListPaths = (
 			);
 			outputPaths = (
-				"$(SRCROOT)/dualityvpn/Resources/Images.xcassets/Background/authorization_background.imageset/authorization_background.pdf",
-				"$(SRCROOT)/dualityvpn/Resources/Images.xcassets/Background/menu_background.imageset/menu_background.pdf",
-				"$(SRCROOT)/dualityvpn/Resources/Images.xcassets/Background/routing_onboard_background.imageset/routing_onboard_background.pdf",
-				"$(SRCROOT)/dualityvpn/Resources/Images.xcassets/Background/referral_background.imageset/referral_background.pdf",
-				"$(SRCROOT)/dualityvpn/Resources/Images.xcassets/Dashboard/figure_connected.imageset/figure_connected.pdf",
-				"$(SRCROOT)/dualityvpn/Resources/Images.xcassets/Dashboard/figure_disconnected.imageset/figure_disconnected.pdf",
-				"$(SRCROOT)/dualityvpn/Resources/Images.xcassets/launch.imageset/launch.png",
-				"$(SRCROOT)/dualityvpn/Resources/AppIcon.icon/Assets/1024.png",
+				"$(SRCROOT)/Sources/App/Resources/Images.xcassets/Background/authorization_background.imageset/authorization_background.pdf",
+				"$(SRCROOT)/Sources/App/Resources/Images.xcassets/Background/menu_background.imageset/menu_background.pdf",
+				"$(SRCROOT)/Sources/App/Resources/Images.xcassets/Background/routing_onboard_background.imageset/routing_onboard_background.pdf",
+				"$(SRCROOT)/Sources/App/Resources/Images.xcassets/Background/referral_background.imageset/referral_background.pdf",
+				"$(SRCROOT)/Sources/App/Resources/Images.xcassets/Dashboard/figure_connected.imageset/figure_connected.pdf",
+				"$(SRCROOT)/Sources/App/Resources/Images.xcassets/Dashboard/figure_disconnected.imageset/figure_disconnected.pdf",
+				"$(SRCROOT)/Sources/App/Resources/Images.xcassets/launch.imageset/launch.png",
+				"$(SRCROOT)/Sources/App/Resources/AppIcon.icon/Assets/1024.png",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "# Only the private assets of downloads.lock: the public files are put in place by `make fetch` or\n# ci_scripts/ci_post_clone.sh, never during a build.\nset -e\n# An archive is not built with the stand-ins.\nif [ \"${ACTION:-}\" = \"install\" ]; then\n    FETCH_ONLY=assets \"${SRCROOT}/scripts/fetch.sh\" --require-real\nelse\n    FETCH_ONLY=assets \"${SRCROOT}/scripts/fetch.sh\"\nfi\n# Nor is an archive or a Release build signed with the example identity of xcconfig/Identity.xcconfig.\n# Build settings are read before this phase runs, so a file put in place above counts from the next build.\nif [ \"${IDENTITY_IS_EXAMPLE:-}\" = \"YES\" ] && { [ \"${ACTION:-}\" = \"install\" ] || [ \"${CONFIGURATION:-}\" = \"Release\" ]; }; then\n    echo \"error: xcconfig/Identity.private.xcconfig is missing: this build would carry the example bundle ids and app group (see xcconfig/Identity.xcconfig)\" >&2\n    exit 1\nfi\n";
+			shellScript = "# Only the private assets of downloads.lock: the public files are put in place by `make fetch` or\n# ci_scripts/ci_post_clone.sh, never during a build.\nset -e\n# An archive is not built with the stand-ins.\nif [ \"${ACTION:-}\" = \"install\" ]; then\n    FETCH_ONLY=assets \"${SRCROOT}/deps/fetch.sh\" --require-real\nelse\n    FETCH_ONLY=assets \"${SRCROOT}/deps/fetch.sh\"\nfi\n# Nor is an archive or a Release build signed with the example identity of Configs/Identity.xcconfig.\n# Build settings are read before this phase runs, so a file put in place above counts from the next build.\nif [ \"${IDENTITY_IS_EXAMPLE:-}\" = \"YES\" ] && { [ \"${ACTION:-}\" = \"install\" ] || [ \"${CONFIGURATION:-}\" = \"Release\" ]; }; then\n    echo \"error: Configs/Identity.private.xcconfig is missing: this build would carry the example bundle ids and app group (see Configs/Identity.xcconfig)\" >&2\n    exit 1\nfi\n";
 		};
 		5EC7E7512F90000100C0FFEE /* Put assets in place */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -3693,25 +3709,25 @@
 			inputFileListPaths = (
 			);
 			inputPaths = (
-				"$(SRCROOT)/scripts/fetch.sh",
-				"$(SRCROOT)/downloads.lock",
+				"$(SRCROOT)/deps/fetch.sh",
+				"$(SRCROOT)/deps/downloads.lock",
 			);
 			name = "Put assets in place";
 			outputFileListPaths = (
 			);
 			outputPaths = (
-				"$(SRCROOT)/dualityvpn/Resources/Images.xcassets/Background/authorization_background.imageset/authorization_background.pdf",
-				"$(SRCROOT)/dualityvpn/Resources/Images.xcassets/Background/menu_background.imageset/menu_background.pdf",
-				"$(SRCROOT)/dualityvpn/Resources/Images.xcassets/Background/routing_onboard_background.imageset/routing_onboard_background.pdf",
-				"$(SRCROOT)/dualityvpn/Resources/Images.xcassets/Background/referral_background.imageset/referral_background.pdf",
-				"$(SRCROOT)/dualityvpn/Resources/Images.xcassets/Dashboard/figure_connected.imageset/figure_connected.pdf",
-				"$(SRCROOT)/dualityvpn/Resources/Images.xcassets/Dashboard/figure_disconnected.imageset/figure_disconnected.pdf",
-				"$(SRCROOT)/dualityvpn/Resources/Images.xcassets/launch.imageset/launch.png",
-				"$(SRCROOT)/dualityvpn/Resources/AppIcon.icon/Assets/1024.png",
+				"$(SRCROOT)/Sources/App/Resources/Images.xcassets/Background/authorization_background.imageset/authorization_background.pdf",
+				"$(SRCROOT)/Sources/App/Resources/Images.xcassets/Background/menu_background.imageset/menu_background.pdf",
+				"$(SRCROOT)/Sources/App/Resources/Images.xcassets/Background/routing_onboard_background.imageset/routing_onboard_background.pdf",
+				"$(SRCROOT)/Sources/App/Resources/Images.xcassets/Background/referral_background.imageset/referral_background.pdf",
+				"$(SRCROOT)/Sources/App/Resources/Images.xcassets/Dashboard/figure_connected.imageset/figure_connected.pdf",
+				"$(SRCROOT)/Sources/App/Resources/Images.xcassets/Dashboard/figure_disconnected.imageset/figure_disconnected.pdf",
+				"$(SRCROOT)/Sources/App/Resources/Images.xcassets/launch.imageset/launch.png",
+				"$(SRCROOT)/Sources/App/Resources/AppIcon.icon/Assets/1024.png",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "# Only the private assets of downloads.lock: the public files are put in place by `make fetch` or\n# ci_scripts/ci_post_clone.sh, never during a build.\nset -e\n# An archive is not built with the stand-ins.\nif [ \"${ACTION:-}\" = \"install\" ]; then\n    FETCH_ONLY=assets \"${SRCROOT}/scripts/fetch.sh\" --require-real\nelse\n    FETCH_ONLY=assets \"${SRCROOT}/scripts/fetch.sh\"\nfi\n# Nor is an archive or a Release build signed with the example identity of xcconfig/Identity.xcconfig.\n# Build settings are read before this phase runs, so a file put in place above counts from the next build.\nif [ \"${IDENTITY_IS_EXAMPLE:-}\" = \"YES\" ] && { [ \"${ACTION:-}\" = \"install\" ] || [ \"${CONFIGURATION:-}\" = \"Release\" ]; }; then\n    echo \"error: xcconfig/Identity.private.xcconfig is missing: this build would carry the example bundle ids and app group (see xcconfig/Identity.xcconfig)\" >&2\n    exit 1\nfi\n";
+			shellScript = "# Only the private assets of downloads.lock: the public files are put in place by `make fetch` or\n# ci_scripts/ci_post_clone.sh, never during a build.\nset -e\n# An archive is not built with the stand-ins.\nif [ \"${ACTION:-}\" = \"install\" ]; then\n    FETCH_ONLY=assets \"${SRCROOT}/deps/fetch.sh\" --require-real\nelse\n    FETCH_ONLY=assets \"${SRCROOT}/deps/fetch.sh\"\nfi\n# Nor is an archive or a Release build signed with the example identity of Configs/Identity.xcconfig.\n# Build settings are read before this phase runs, so a file put in place above counts from the next build.\nif [ \"${IDENTITY_IS_EXAMPLE:-}\" = \"YES\" ] && { [ \"${ACTION:-}\" = \"install\" ] || [ \"${CONFIGURATION:-}\" = \"Release\" ]; }; then\n    echo \"error: Configs/Identity.private.xcconfig is missing: this build would carry the example bundle ids and app group (see Configs/Identity.xcconfig)\" >&2\n    exit 1\nfi\n";
 		};
 		5EC7E7522F90000100C0FFEE /* Put assets in place */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -3722,25 +3738,25 @@
 			inputFileListPaths = (
 			);
 			inputPaths = (
-				"$(SRCROOT)/scripts/fetch.sh",
-				"$(SRCROOT)/downloads.lock",
+				"$(SRCROOT)/deps/fetch.sh",
+				"$(SRCROOT)/deps/downloads.lock",
 			);
 			name = "Put assets in place";
 			outputFileListPaths = (
 			);
 			outputPaths = (
-				"$(SRCROOT)/dualityvpn/Resources/Images.xcassets/Background/authorization_background.imageset/authorization_background.pdf",
-				"$(SRCROOT)/dualityvpn/Resources/Images.xcassets/Background/menu_background.imageset/menu_background.pdf",
-				"$(SRCROOT)/dualityvpn/Resources/Images.xcassets/Background/routing_onboard_background.imageset/routing_onboard_background.pdf",
-				"$(SRCROOT)/dualityvpn/Resources/Images.xcassets/Background/referral_background.imageset/referral_background.pdf",
-				"$(SRCROOT)/dualityvpn/Resources/Images.xcassets/Dashboard/figure_connected.imageset/figure_connected.pdf",
-				"$(SRCROOT)/dualityvpn/Resources/Images.xcassets/Dashboard/figure_disconnected.imageset/figure_disconnected.pdf",
-				"$(SRCROOT)/dualityvpn/Resources/Images.xcassets/launch.imageset/launch.png",
-				"$(SRCROOT)/dualityvpn/Resources/AppIcon.icon/Assets/1024.png",
+				"$(SRCROOT)/Sources/App/Resources/Images.xcassets/Background/authorization_background.imageset/authorization_background.pdf",
+				"$(SRCROOT)/Sources/App/Resources/Images.xcassets/Background/menu_background.imageset/menu_background.pdf",
+				"$(SRCROOT)/Sources/App/Resources/Images.xcassets/Background/routing_onboard_background.imageset/routing_onboard_background.pdf",
+				"$(SRCROOT)/Sources/App/Resources/Images.xcassets/Background/referral_background.imageset/referral_background.pdf",
+				"$(SRCROOT)/Sources/App/Resources/Images.xcassets/Dashboard/figure_connected.imageset/figure_connected.pdf",
+				"$(SRCROOT)/Sources/App/Resources/Images.xcassets/Dashboard/figure_disconnected.imageset/figure_disconnected.pdf",
+				"$(SRCROOT)/Sources/App/Resources/Images.xcassets/launch.imageset/launch.png",
+				"$(SRCROOT)/Sources/App/Resources/AppIcon.icon/Assets/1024.png",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "# Only the private assets of downloads.lock: the public files are put in place by `make fetch` or\n# ci_scripts/ci_post_clone.sh, never during a build.\nset -e\n# An archive is not built with the stand-ins.\nif [ \"${ACTION:-}\" = \"install\" ]; then\n    FETCH_ONLY=assets \"${SRCROOT}/scripts/fetch.sh\" --require-real\nelse\n    FETCH_ONLY=assets \"${SRCROOT}/scripts/fetch.sh\"\nfi\n# Nor is an archive or a Release build signed with the example identity of xcconfig/Identity.xcconfig.\n# Build settings are read before this phase runs, so a file put in place above counts from the next build.\nif [ \"${IDENTITY_IS_EXAMPLE:-}\" = \"YES\" ] && { [ \"${ACTION:-}\" = \"install\" ] || [ \"${CONFIGURATION:-}\" = \"Release\" ]; }; then\n    echo \"error: xcconfig/Identity.private.xcconfig is missing: this build would carry the example bundle ids and app group (see xcconfig/Identity.xcconfig)\" >&2\n    exit 1\nfi\n";
+			shellScript = "# Only the private assets of downloads.lock: the public files are put in place by `make fetch` or\n# ci_scripts/ci_post_clone.sh, never during a build.\nset -e\n# An archive is not built with the stand-ins.\nif [ \"${ACTION:-}\" = \"install\" ]; then\n    FETCH_ONLY=assets \"${SRCROOT}/deps/fetch.sh\" --require-real\nelse\n    FETCH_ONLY=assets \"${SRCROOT}/deps/fetch.sh\"\nfi\n# Nor is an archive or a Release build signed with the example identity of Configs/Identity.xcconfig.\n# Build settings are read before this phase runs, so a file put in place above counts from the next build.\nif [ \"${IDENTITY_IS_EXAMPLE:-}\" = \"YES\" ] && { [ \"${ACTION:-}\" = \"install\" ] || [ \"${CONFIGURATION:-}\" = \"Release\" ]; }; then\n    echo \"error: Configs/Identity.private.xcconfig is missing: this build would carry the example bundle ids and app group (see Configs/Identity.xcconfig)\" >&2\n    exit 1\nfi\n";
 		};
 		8665B6262F572CC300F43D55 /* SwiftGen */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -3758,7 +3774,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "set -e\n# An archive is not built with the stand-in product constants.\nif [ \"${ACTION:-}\" = \"install\" ]; then\n    \"${SRCROOT}/scripts/generate_localizations.sh\" --require-real\nelse\n    \"${SRCROOT}/scripts/generate_localizations.sh\"\nfi\n./swiftgen/bin/swiftgen config run --config ./swiftgen/bin/swiftgen.yml\n";
+			shellScript = "set -e\n# An archive is not built with the stand-in product constants.\nif [ \"${ACTION:-}\" = \"install\" ]; then\n    \"${SRCROOT}/Scripts/generate_localizations.sh\" --require-real\nelse\n    \"${SRCROOT}/Scripts/generate_localizations.sh\"\nfi\n./Scripts/swiftgen/bin/swiftgen config run --config ./Scripts/swiftgen/bin/swiftgen.yml\n";
 			showEnvVarsInLog = 0;
 		};
 		8681824F2A75071000057BE3 /* SwiftGen */ = {
@@ -3777,7 +3793,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "set -e\n# An archive is not built with the stand-in product constants.\nif [ \"${ACTION:-}\" = \"install\" ]; then\n    \"${SRCROOT}/scripts/generate_localizations.sh\" --require-real\nelse\n    \"${SRCROOT}/scripts/generate_localizations.sh\"\nfi\n./swiftgen/bin/swiftgen config run --config ./swiftgen/bin/swiftgen.yml\n";
+			shellScript = "set -e\n# An archive is not built with the stand-in product constants.\nif [ \"${ACTION:-}\" = \"install\" ]; then\n    \"${SRCROOT}/Scripts/generate_localizations.sh\" --require-real\nelse\n    \"${SRCROOT}/Scripts/generate_localizations.sh\"\nfi\n./Scripts/swiftgen/bin/swiftgen config run --config ./Scripts/swiftgen/bin/swiftgen.yml\n";
 			showEnvVarsInLog = 0;
 		};
 		86E1D6212D5E39FC003A1907 /* SwiftGen */ = {
@@ -3796,7 +3812,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "set -e\n# An archive is not built with the stand-in product constants.\nif [ \"${ACTION:-}\" = \"install\" ]; then\n    \"${SRCROOT}/scripts/generate_localizations.sh\" --require-real\nelse\n    \"${SRCROOT}/scripts/generate_localizations.sh\"\nfi\n./swiftgen/bin/swiftgen config run --config ./swiftgen/bin/swiftgen.yml\n";
+			shellScript = "set -e\n# An archive is not built with the stand-in product constants.\nif [ \"${ACTION:-}\" = \"install\" ]; then\n    \"${SRCROOT}/Scripts/generate_localizations.sh\" --require-real\nelse\n    \"${SRCROOT}/Scripts/generate_localizations.sh\"\nfi\n./Scripts/swiftgen/bin/swiftgen config run --config ./Scripts/swiftgen/bin/swiftgen.yml\n";
 			showEnvVarsInLog = 0;
 		};
 		FA5C7864904D1D793DB61449 /* Upload dSYMs to Crashlytics */ = {
@@ -4881,7 +4897,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CODE_SIGN_ENTITLEMENTS = PacketTunnelProviderMac/DualityPacketTunnelProviderMac.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Sources/PacketTunnelProviderMac/DualityPacketTunnelProviderMac.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -4889,7 +4905,7 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = PacketTunnelProviderMac/Info.plist;
+				INFOPLIST_FILE = Sources/PacketTunnelProviderMac/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = DualityPacketTunnelProviderMac;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -4914,7 +4930,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CODE_SIGN_ENTITLEMENTS = PacketTunnelProviderMac/DualityPacketTunnelProviderMac.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Sources/PacketTunnelProviderMac/DualityPacketTunnelProviderMac.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -4922,7 +4938,7 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = PacketTunnelProviderMac/Info.plist;
+				INFOPLIST_FILE = Sources/PacketTunnelProviderMac/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = DualityPacketTunnelProviderMac;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -4946,7 +4962,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CODE_SIGN_ENTITLEMENTS = PacketTunnelProviderMac/DualityPacketTunnelProviderMac.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Sources/PacketTunnelProviderMac/DualityPacketTunnelProviderMac.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -4954,7 +4970,7 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = PacketTunnelProviderMac/Info.plist;
+				INFOPLIST_FILE = Sources/PacketTunnelProviderMac/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = DualityPacketTunnelProviderMac;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -4980,7 +4996,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CODE_SIGN_ENTITLEMENTS = PacketTunnelProviderMac/DualityPacketTunnelProviderMac.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Sources/PacketTunnelProviderMac/DualityPacketTunnelProviderMac.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -4988,7 +5004,7 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = PacketTunnelProviderMac/Info.plist;
+				INFOPLIST_FILE = Sources/PacketTunnelProviderMac/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = DualityPacketTunnelProviderMac;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -5013,23 +5029,23 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				APP_ENV_FILE = env/prod.json;
+				APP_ENV_FILE = Configs/env/prod.json;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
 				AUTOMATION_APPLE_EVENTS = NO;
-				CODE_SIGN_ENTITLEMENTS = dualityvpn/DualityVPN.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Sources/App/DualityVPN.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 63;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_ASSET_PATHS = "\"dualityvpn/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "\"Sources/App/Preview Content\"";
 				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = NO;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "dualityvpn/Resources/Info/Info-DMG.plist";
+				INFOPLIST_FILE = "Sources/App/Resources/Info/Info-DMG.plist";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_LSUIElement = YES;
@@ -5076,22 +5092,22 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				APP_ENV_FILE = env/prod.json;
+				APP_ENV_FILE = Configs/env/prod.json;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
 				AUTOMATION_APPLE_EVENTS = NO;
-				CODE_SIGN_ENTITLEMENTS = dualityvpn/DualityVPN.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Sources/App/DualityVPN.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 63;
-				DEVELOPMENT_ASSET_PATHS = "\"dualityvpn/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "\"Sources/App/Preview Content\"";
 				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = NO;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "dualityvpn/Resources/Info/Info-DMG.plist";
+				INFOPLIST_FILE = "Sources/App/Resources/Info/Info-DMG.plist";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_LSUIElement = YES;
@@ -5249,23 +5265,23 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				APP_ENV_FILE = env/prod.json;
+				APP_ENV_FILE = Configs/env/prod.json;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
 				AUTOMATION_APPLE_EVENTS = NO;
-				CODE_SIGN_ENTITLEMENTS = dualityvpn/DualityVPN.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Sources/App/DualityVPN.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 63;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_ASSET_PATHS = "\"dualityvpn/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "\"Sources/App/Preview Content\"";
 				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = NO;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = dualityvpn/Resources/Info/Info.plist;
+				INFOPLIST_FILE = Sources/App/Resources/Info/Info.plist;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_LSUIElement = YES;
@@ -5312,22 +5328,22 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				APP_ENV_FILE = env/prod.json;
+				APP_ENV_FILE = Configs/env/prod.json;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
 				AUTOMATION_APPLE_EVENTS = NO;
-				CODE_SIGN_ENTITLEMENTS = dualityvpn/DualityVPN.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Sources/App/DualityVPN.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 63;
-				DEVELOPMENT_ASSET_PATHS = "\"dualityvpn/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "\"Sources/App/Preview Content\"";
 				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = NO;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = dualityvpn/Resources/Info/Info.plist;
+				INFOPLIST_FILE = Sources/App/Resources/Info/Info.plist;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_LSUIElement = YES;
@@ -5418,7 +5434,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CODE_SIGN_ENTITLEMENTS = PacketTunnelProvider/DualityPacketTunnelProvider.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Sources/PacketTunnelProvider/DualityPacketTunnelProvider.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -5426,7 +5442,7 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = PacketTunnelProvider/Info.plist;
+				INFOPLIST_FILE = Sources/PacketTunnelProvider/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = LeafPacketTunnelProvider;
 				INFOPLIST_KEY_LSApplicationCategoryType = "";
 				INFOPLIST_KEY_NSFileProviderDomainUsageDescription = "";
@@ -5460,7 +5476,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CODE_SIGN_ENTITLEMENTS = PacketTunnelProvider/DualityPacketTunnelProvider.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Sources/PacketTunnelProvider/DualityPacketTunnelProvider.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -5469,7 +5485,7 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = PacketTunnelProvider/Info.plist;
+				INFOPLIST_FILE = Sources/PacketTunnelProvider/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = LeafPacketTunnelProvider;
 				INFOPLIST_KEY_LSApplicationCategoryType = "";
 				INFOPLIST_KEY_NSFileProviderDomainUsageDescription = "";
@@ -5503,20 +5519,20 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				APP_ENV_FILE = env/dev.json;
+				APP_ENV_FILE = Configs/env/dev.json;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
-				CODE_SIGN_ENTITLEMENTS = dualityvpn/DualityVPN.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Sources/App/DualityVPN.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_ASSET_PATHS = "\"dualityvpn/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "\"Sources/App/Preview Content\"";
 				ENABLE_HARDENED_RUNTIME = NO;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = dualityvpn/Resources/Info/Info.plist;
+				INFOPLIST_FILE = Sources/App/Resources/Info/Info.plist;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSFaceIDUsageDescription = NSFaceIDUsageDescription;
@@ -5553,19 +5569,19 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				APP_ENV_FILE = env/dev.json;
+				APP_ENV_FILE = Configs/env/dev.json;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
-				CODE_SIGN_ENTITLEMENTS = dualityvpn/DualityVPN.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Sources/App/DualityVPN.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"dualityvpn/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "\"Sources/App/Preview Content\"";
 				ENABLE_HARDENED_RUNTIME = NO;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = dualityvpn/Resources/Info/Info.plist;
+				INFOPLIST_FILE = Sources/App/Resources/Info/Info.plist;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSFaceIDUsageDescription = NSFaceIDUsageDescription;

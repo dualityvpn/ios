@@ -16,7 +16,7 @@ public enum GlobalConstants {
     public static let pingStoreFileURL = groupContainer.appendingPathComponent("ping-store")
         
     /// The bundle id of the app (not of the extension this code runs in), and the app group it
-    /// shares with its tunnel extension: Info.plist keys set from xcconfig/Identity.xcconfig.
+    /// shares with its tunnel extension: Info.plist keys set from Configs/Identity.xcconfig.
     public static let appBundleID = infoPlistValue("DualityAppBundleID")
     public static let appGroup = infoPlistValue("DualityAppGroup")
     public static let routingExludeCountry = "routing_exlude_country"
@@ -53,7 +53,7 @@ public enum GlobalConstants {
     
     private static func infoPlistValue(_ key: String) -> String {
         guard let value = Bundle.main.object(forInfoDictionaryKey: key) as? String, !value.isEmpty else {
-            preconditionFailure("Info.plist has no \(key): it is set from xcconfig/Identity.xcconfig")
+            preconditionFailure("Info.plist has no \(key): it is set from Configs/Identity.xcconfig")
         }
         return value
     }
