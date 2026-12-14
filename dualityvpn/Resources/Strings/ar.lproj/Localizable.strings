@@ -1,0 +1,407 @@
+// Generated from ar.json
+// Language: ar
+// DO NOT EDIT - This file is auto-generated
+
+// MARK: - Account
+"Account.Change_Password" = "تغيير كلمة المرور";
+"Account.DeleteAlert.Description" = "هل تريد حقاً حذف حسابك؟";
+"Account.DeleteAlert.Title" = "حذف الحساب";
+"Account.Delete_Account" = "حذف الحساب";
+"Account.LogoutAlert.Buttons.logout" = "تسجيل الخروج";
+"Account.LogoutAlert.Title" = "هل تريد تسجيل الخروج؟";
+"Account.NotVerified" = "لم يتم التحقق من الحساب";
+"Account.RestoreAlert.Title" = "تمت استعادة المشتريات بنجاح";
+"Account.Restore_Purchases" = "استعادة المشتريات";
+"Account.Subscription.Button.Premium" = "جرّب Premium";
+"Account.Subscription.Description.NextReset" = "إعادة التعيين التالية";
+"Account.Subscription.Description.Package" = "الباقة";
+"Account.Subscription.Description.Remaining" = "المتبقي";
+"Account.Subscription.Description.RenewalDate" = "تاريخ التجديد";
+"Account.Subscription.Description.Status" = "الحالة";
+"Account.Subscription.Description.SubscriptionPlan" = "خطة الاشتراك";
+"Account.Subscription.SubscriptionType.Basic" = "أساسي";
+"Account.Subscription.SubscriptionType.Free" = "مجاني";
+"Account.Title" = "حسابي";
+"Account.Your_Current_Password" = "كلمة المرور الحالية";
+"Account.Your_New_Email" = "بريدك الإلكتروني الجديد";
+
+// MARK: - Biometric
+"Biometric.buttonTitle.logout" = "تسجيل الخروج تماماً";
+
+// MARK: - ChangeEmail
+"ChangeEmail.Alert.EmailHadChanged.title" = "تم تغيير عنوان بريدك الإلكتروني بنجاح";
+"ChangeEmail.Title" = "تغيير البريد الإلكتروني";
+
+// MARK: - ChangeLanguage
+"ChangeLanguage.Arabic" = "العربية";
+"ChangeLanguage.Armenian" = "الأرمنية";
+"ChangeLanguage.English" = "الإنجليزية";
+"ChangeLanguage.French" = "الفرنسية";
+"ChangeLanguage.German" = "الألمانية";
+"ChangeLanguage.Greek" = "اليونانية";
+"ChangeLanguage.Hindi" = "الهندية";
+"ChangeLanguage.Indonesian" = "الإندونيسية";
+"ChangeLanguage.Italian" = "الإيطالية";
+"ChangeLanguage.Japanese" = "اليابانية";
+"ChangeLanguage.Kazakh" = "الكازاخية";
+"ChangeLanguage.Kyrgyz" = "القيرغيزية";
+"ChangeLanguage.Polish" = "البولندية";
+"ChangeLanguage.Portuguese" = "البرتغالية";
+"ChangeLanguage.RestartRequired.Message" = "لتطبيق لغة %@، يجب إعادة تشغيل التطبيق. هل تريد إعادة التشغيل الآن؟";
+"ChangeLanguage.RestartRequired.RestartNow" = "إعادة التشغيل الآن";
+"ChangeLanguage.RestartRequired.Title" = "يلزم إعادة التشغيل";
+"ChangeLanguage.Romanian" = "الرومانية";
+"ChangeLanguage.Russian" = "الروسية";
+"ChangeLanguage.Spanish" = "الإسبانية";
+"ChangeLanguage.Title" = "اللغة";
+"ChangeLanguage.Turkish" = "التركية";
+"ChangeLanguage.Ukrainian" = "الأوكرانية";
+"ChangeLanguage.Uzbek" = "الأوزبكية";
+"ChangeLanguage.Vietnamese" = "الفيتنامية";
+
+// MARK: - ChangePassword
+"ChangePassword.Alert.PasswordHadChanged.title" = "تم تغيير كلمة المرور بنجاح";
+"ChangePassword.NewPassword" = "كلمة المرور الجديدة";
+"ChangePassword.RepeatPassword" = "أعد إدخال كلمة المرور الجديدة";
+"ChangePassword.Title" = "تغيير كلمة المرور";
+
+// MARK: - ClientVersion
+"ClientVersion.alert.title" = "إصدار التطبيق لديك قديم.\nيرجى التحديث.";
+
+// MARK: - Code
+"Code.Description" = "مفتاح قسيمة أو رمز إحالة من صديق أو رمز ترويجي: اكتبه كما وصلك.";
+"Code.Error.ActiveSubscription" = "لديك اشتراك نشط بالفعل. احتفظ بالرمز: يمكنك استخدامه بعد انتهاء اشتراكك الحالي.";
+"Code.Error.AlreadyRedeemed" = "تم استخدام هذا الرمز من قبل.";
+"Code.Error.AlreadyUsed" = "حصل حسابك على هذه المكافأة من قبل.";
+"Code.Error.Expired" = "انتهت صلاحية هذا الرمز أو استُنفد عدد مرات استخدامه.";
+"Code.Error.NotFound" = "لم نعثر على هذا الرمز. تحقق منه وحاول مرة أخرى.";
+"Code.Error.OwnCode" = "هذا رمز الإحالة الخاص بك. شاركه مع أصدقائك.";
+"Code.Error.TooManyAttempts" = "محاولات كثيرة جداً. حاول مرة أخرى لاحقاً.";
+"Code.Error.Unavailable" = "لا يمكن استخدام هذا الرمز الآن. سيبقى صالحاً: تواصل مع الدعم وسنساعدك.";
+"Code.Error.UnlimitedTraffic" = "خطتك تتضمن بيانات غير محدودة بالفعل، لذا لن يضيف هذا الرمز شيئاً.";
+"Code.Placeholder" = "رمزك";
+"Code.Redeem" = "استخدام";
+"Code.Referral.Applied" = "تم تطبيق الرمز. أُضيفت بيانات إضافية إلى حسابك.";
+"Code.Title" = "أدخل رمزاً";
+/* Answer to a redeemed voucher key. %1$@ = the plan's name (Common.Premium or Account.Subscription.SubscriptionType.Basic), %2$@ = the access_until date, formatted by the app. */
+"Code.Voucher.Redeemed" = "تم استخدام الرمز: %1$@ حتى %2$@.";
+
+// MARK: - Common
+"Common.Apple" = "Apple";
+"Common.Cancel" = "إلغاء";
+"Common.Connected" = "متصل";
+"Common.Continue" = "متابعة";
+"Common.Decline" = "رفض";
+"Common.Delete" = "حذف";
+"Common.Disconnected" = "غير متصل";
+"Common.Done" = "تم";
+"Common.Email" = "البريد الإلكتروني";
+"Common.GB" = "غ.ب";
+"Common.Google" = "Google";
+"Common.MB" = "م.ب";
+"Common.Premium" = "Premium";
+"Common.Retry" = "إعادة المحاولة";
+"Common.Update" = "تحديث";
+
+// MARK: - CustomRouting
+"CustomRouting.FirstStep.Description" = "نوصي بملء الحقول خطوة بخطوة عند إنشاء القاعدة — ابدأ بالاسم والخادم الرئيسي، ثم تابع بالترتيب";
+"CustomRouting.FirstStep.Title" = "خطوة بخطوة";
+"CustomRouting.addAnotherButton.title" = "إضافة المزيد";
+"CustomRouting.allcountry" = "جميع البلدان";
+"CustomRouting.bypass.description" = "اختر البلدان التي يجب عدم توجيهها عبر VPN";
+"CustomRouting.bypass.title" = "تجاوز";
+"CustomRouting.createButton.title" = "إنشاء";
+"CustomRouting.direction.description" = "باستخدام ميزة «الوجهة»، يمكنك اختيار بلدان وخوادم محددة لتوجيهها";
+"CustomRouting.direction.title" = "الوجهة";
+"CustomRouting.direction.toast.description" = "أنشئ قواعدك الجغرافية باختيار البلد الهدف وبوابته المخصصة";
+"CustomRouting.exclusion.toast.description" = "باستخدام ميزة «التجاوز»، يمكنك اختيار البلدان التي ستتجاوز حركتها VPN وتذهب مباشرةً";
+"CustomRouting.mainServer.description" = "اختر خادم البوابة الافتراضي";
+"CustomRouting.mainServer.excludeAll.title" = "استثناء الكل";
+"CustomRouting.mainServer.title" = "الخادم الرئيسي";
+"CustomRouting.mainServer.toast.description" = "يحدد اختيار الخادم الافتراضي الاتصال الأساسي لنقل البيانات.";
+"CustomRouting.name.placeholder" = "أدخل اسم القاعدة";
+"CustomRouting.name.title" = "الاسم";
+"CustomRouting.rule" = "قاعدة";
+"CustomRouting.saveButton.title" = "حفظ التغييرات";
+"CustomRouting.selectedCountry" = "اختر البلد";
+"CustomRouting.selectedServer" = "اختر الخادم";
+"CustomRouting.settings.Button" = "الإعدادات";
+"CustomRouting.title" = "إنشاء قاعدة";
+
+// MARK: - Dashboard
+"Dashboard.ButtonTitle.Change" = "تغيير";
+"Dashboard.ButtonTitle.Connect" = "اتصال";
+"Dashboard.ButtonTitle.Connecting" = "جارٍ الاتصال";
+"Dashboard.ButtonTitle.Disconnect" = "قطع الاتصال";
+"Dashboard.ButtonTitle.Disconnecting" = "جارٍ قطع الاتصال";
+"Dashboard.ButtonTitle.Settings" = "إعدادات القاعدة الحالية";
+"Dashboard.ButtonTitle.TryItNow" = "جرّبها الآن";
+"Dashboard.ConnectedInformation.MBS" = "م.ب/ث";
+"Dashboard.ConnectedInformation.Ms" = "م.ث";
+"Dashboard.ConnectedInformation.Ping" = "البِنغ";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.ConnectedInformation.PingMs" = "{ping} م.ث";
+"Dashboard.ConnectedInformation.Speed" = "السرعة";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.ConnectedInformation.SpeedKbps" = "{speed} ك.ب/ث";
+"Dashboard.LimitExhausted.Button.Title" = "الترقية الآن";
+"Dashboard.LimitExhausted.Description" = "لقد استهلكت البيانات المجانية. ستتجدد عند إعادة التعيين التالية، أو اشترك في Premium بلا حد لحركة البيانات.";
+"Dashboard.LimitExhausted.Title" = "تم استنفاد الحد";
+"Dashboard.Traffic.Available" = "متاح";
+"Dashboard.Traffic.NextReset" = "إعادة التعيين التالية خلال";
+"Dashboard.Traffic.NextReset.Days" = "أيام";
+"Dashboard.Traffic.NextReset.Today" = "إعادة التعيين التالية اليوم";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.Traffic.NextResetInDays" = "إعادة التعيين التالية خلال {count} {count, plural, zero {يوم} one {يوم} two {يومين} few {أيام} many {يومًا} other {يوم}}";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.Traffic.NextResetInHours" = "إعادة التعيين التالية خلال {count} {count, plural, zero {ساعة} one {ساعة} two {ساعتين} few {ساعات} many {ساعة} other {ساعة}}";
+"Dashboard.Traffic.Used" = "المستخدَم";
+"Dashboard.Welcome.Title" = "مرحبًا بك في Duality VPN";
+
+// MARK: - Debug
+"Debug.appVersion" = "إصدار التطبيق";
+"Debug.buildNumber" = "رقم البناء";
+
+// MARK: - Errors
+"Errors.EmptySecureStorage" = "لم يتم العثور على العنصر في التخزين الآمن";
+"Errors.EmptyServerList" = "لم يتم العثور على خوادم متاحة";
+"Errors.NoVpnPrivacyPolicy" = "لا توجد سياسة خصوصية لـ VPN";
+"Errors.TrafficNotAvailable" = "حركة بيانات VPN غير متاحة";
+
+// MARK: - Fields
+"Fields.Email.Title" = "بريدك الإلكتروني";
+"Fields.Password.Title" = "كلمة المرور";
+"Fields.Password_Confirm.Title" = "أعد إدخال كلمة المرور";
+
+// MARK: - FieldsErrors
+"FieldsErrors.Email.IsEmpty" = "يرجى إدخال بريدك الإلكتروني";
+"FieldsErrors.Email.RegexFailed" = "يرجى إدخال بريد إلكتروني صالح";
+"FieldsErrors.Password.IsEmpty" = "يرجى إدخال كلمة المرور";
+"FieldsErrors.Password.PasswordsDontMatch" = "كلمات المرور غير متطابقة";
+"FieldsErrors.Password.TooLong" = "كلمة المرور طويلة جداً";
+"FieldsErrors.Password.TooLowPrivacy" = "يجب ألا تقل كلمة المرور عن 8 أحرف";
+
+// MARK: - Menu
+"Menu.exit" = "خروج";
+
+// MARK: - Navigation
+"Navigation.Back" = "رجوع";
+
+// MARK: - Network
+"Network.CustomRouting.Description" = "اختر حركة البيانات التي تمر عبر VPN";
+"Network.CustomRouting.Title" = "التوجيه المخصص";
+"Network.Routing.Description" = "عند التفعيل، لا تمر حركة البيانات إلى المواقع والخدمات في بلدك الحالي عبر VPN. تفتح الخدمات المحلية أسرع، وتبقى حركة البيانات إلى البلدان الأخرى عبر VPN.";
+"Network.Routing.Title" = "استثناء حركة البيانات داخل بلدي الحالي من VPN";
+"Network.title" = "الشبكة";
+
+// MARK: - NetworkError
+"NetworkError.Title" = "خطأ في الاتصال";
+"NetworkError.invalidResponse" = "استجابة غير صحيحة من الخادم";
+"NetworkError.noInternet" = "لا يوجد اتصال بالإنترنت.";
+"NetworkError.sslError" = "خطأ في الاتصال بالخادم، يرجى قطع اتصال VPN";
+"NetworkError.timeout" = "استغرق الطلب وقتاً طويلاً. يرجى التحقق من اتصالك بالإنترنت والمحاولة مجدداً";
+"NetworkError.unauthorized" = "هذه الوظيفة متاحة للمستخدمين المسجلين فقط";
+"NetworkError.unknown" = "حدث خطأ ما";
+
+// MARK: - Notification
+"Notification.Message.Server_no_selected" = "يرجى اختيار خادم";
+"Notification.Recommendation.Title" = "ننصحك بشدة بتفعيل الإشعارات للأسباب التالية:";
+"Notification.Switch.Description" = "احصل على تحديثات في الوقت المناسب حول استخدام البيانات وحالة الاتصال والتنبيهات الأمنية المهمة.";
+"Notification.Switch.Title" = "ابقَ على اطلاع بحالة\nحركة بياناتك";
+"Notification.Title" = "Duality VPN";
+
+// MARK: - Paywall
+"Paywall.CTA.Subscribe" = "اشترك";
+"Paywall.CTA.Trial" = "ابدأ التجربة المجانية";
+"Paywall.Feature.1" = "خوادم حول العالم";
+"Paywall.Feature.2" = "لا حد لحركة البيانات";
+/* %1$@ = maxDevices from plans.premium (marketing metadata, not backend-enforced). */
+"Paywall.Feature.3" = "عدد الأجهزة: حتى %1$@";
+"Paywall.Feature.4" = "توجيه ذكي حسب الدولة";
+"Paywall.Onboarding.Title" = "احصل على Duality Premium";
+"Paywall.Plan.Monthly" = "شهري";
+"Paywall.Plan.PerMonth" = "شهرياً";
+"Paywall.Plan.PerYear" = "سنوياً";
+/* Badge on the yearly plan. %1$@ = the saving against twelve monthly payments, formatted by the app (e.g. 45%). */
+"Paywall.Plan.Save" = "وفّر %1$@";
+"Paywall.Plan.Yearly" = "سنوي";
+"Paywall.Privacy" = "سياسة الخصوصية";
+"Paywall.Renewal" = "يتجدد تلقائياً. يمكنك الإلغاء في أي وقت من الإعدادات.";
+"Paywall.Restore" = "استعادة المشتريات";
+"Paywall.Subtitle" = "اختر خطة. يمكنك الإلغاء في أي وقت.";
+"Paywall.Terms" = "شروط الخدمة";
+"Paywall.TrafficOut.Title" = "لقد استهلكت البيانات المجانية";
+/* %1$@ = trial length from the store offer (e.g. 7 days), %2$@ = billed price of the product, %3$@ = Paywall.Plan.PerYear or Paywall.Plan.PerMonth. Empty when the product has no trial in this store. */
+"Paywall.Trial.Line" = "%1$@ مجاناً، ثم %2$@ %3$@";
+
+// MARK: - PaywallBuilder
+/* Purchase button of the Adapty paywall when the selected plan has a free trial. %1$@ = trial length in days, from products.json (the paywall's plans share one length). The wording holds for 5 to 20 days in every locale. */
+"PaywallBuilder.CTA.Trial" = "%1$@ أيام مجاناً";
+
+// MARK: - PolicyAcceptance
+"PolicyAcceptance.Button.accept" = "أوافق";
+"PolicyAcceptance.Error.description" = "يجب قبول جميع السياسات لمتابعة استخدام الخدمة.";
+"PolicyAcceptance.Error.title" = "لم يتم قبول السياسات";
+"PolicyAcceptance.Success.subtitle" = "شكراً لقبولك سياساتنا. يمكنك الآن متابعة استخدام الخدمة.";
+"PolicyAcceptance.Success.title" = "تم قبول جميع السياسات";
+"PolicyAcceptance.Vpn.Title" = "قبول سياسة خصوصية VPN";
+
+// MARK: - RecoverAccount
+"RecoverAccount.Prompt" = "أدخل بريدك الإلكتروني وسنرسل لك رابطاً لإعادة تعيين كلمة المرور";
+"RecoverAccount.Resend.Button" = "إعادة الإرسال";
+"RecoverAccount.Resend.Prompt" = "لم تصلك الرسالة؟";
+"RecoverAccount.Success.Title" = "سنرسل لك رابطاً يمكنك من خلاله تغيير كلمة المرور.";
+"RecoverAccount.TitleButton" = "إعادة تعيين كلمة المرور";
+"RecoverAccount.Welcome" = "إعادة تعيين كلمة المرور";
+
+// MARK: - Referral
+/* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
+"Referral.Free.GB" = "%1$@ GB مجاناً";
+"Referral.Free.Title" = "أوصِ بالتطبيق واحصل على";
+"Referral.Invited.Title" = "لقد دعوت";
+"Referral.QR.Description" = "امسح الرمز لدعوة صديق";
+"Referral.QR.GenerationFailed" = "فشل إنشاء رمز QR";
+"Referral.QR.LinkCopied" = "تم نسخ الرابط";
+"Referral.QR.ReferralLink" = "رابط الإحالة الخاص بك";
+"Referral.QR.Share" = "مشاركة";
+"Referral.QR.Title" = "مشاركة رمز QR";
+"Referral.QR.Unavailable" = "رمز QR غير متاح";
+"Referral.Share.InvitationTitle" = "دعوة إلى Duality VPN";
+"Referral.Share.ShareLink" = "مشاركة الرابط";
+"Referral.Share.ShareQR" = "مشاركة QR";
+"Referral.Share.Subject" = "جرّب Duality VPN";
+"Referral.Share.Title" = "روابط للمشاركة";
+"Referral.Subtitle" = "شارك Duality VPN مع أصدقائك، وستحصلون جميعاً على بيانات مجانية عند تسجيلهم.";
+"Referral.Title" = "ادعُ صديقاً";
+
+// MARK: - Router
+"Router.Computer" = "يُضبط الراوتر من جهاز كمبيوتر. أرسل الرابط إلى نفسك وافتحه هناك.";
+"Router.Description" = "اضبط VPN على الراوتر مرة واحدة، فتمر عبره كل أجهزة المنزل، بما فيها أجهزة التلفزيون وأجهزة الألعاب.";
+"Router.OpenGuide" = "فتح الدليل";
+"Router.SendLink" = "إرسال الرابط إليّ";
+"Router.Supported" = "يعمل حاليًا مع أجهزة الراوتر التي تعمل بنظام OpenWrt.";
+"Router.Title" = "إعداد الراوتر";
+
+// MARK: - Routing
+"Routing.Custom_Routing.Tailor_VPN.Gift.description" = "إذا فعّلت الإشعارات الآن";
+/* %1$@ = free welcome gift GB from plans.free.welcomeGb (1). */
+"Routing.Custom_Routing.Tailor_VPN.Gift.title" = "%1$@ GB هدية";
+"Routing.Custom_Routing.Tailor_VPN.Instantly.description" = "إذا انقطع VPN فجأةً، ستتلقى إشعاراً فورياً";
+"Routing.Custom_Routing.Tailor_VPN.Instantly.title" = "إشعار فوري بالأعطال";
+"Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.description" = "ستعرف دائماً حجم البيانات المتبقية";
+"Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.title" = "مراقبة استهلاك البيانات";
+"Routing.Custom_Routing.Tailor_VPN.Updates.description" = "لا تفوّت تصحيحات أمان أو ميزات جديدة";
+"Routing.Custom_Routing.Tailor_VPN.Updates.title" = "احصل على التحديثات المهمة";
+"Routing.Custom_Routing.create_new_rule" = "إنشاء قاعدة";
+"Routing.Custom_Routing.your_rules.bypass" = "تجاوز:";
+"Routing.Custom_Routing.your_rules.direction" = "الوجهة:";
+"Routing.Custom_Routing.your_rules.main_server" = "الخادم الرئيسي:";
+"Routing.EmptyList" = "القائمة فارغة";
+"Routing.EmptyState.Feature1.description" = "تجاوز VPN لبلدان محددة للوصول إلى المحتوى المحلي مباشرةً";
+"Routing.EmptyState.Feature1.title" = "استثناء البلدان";
+"Routing.EmptyState.Feature2.description" = "وجّه بلداناً معينة عبر خوادم محددة لتحسين الوصول";
+"Routing.EmptyState.Feature2.title" = "توجيه مباشر";
+"Routing.EmptyState.Feature3.description" = "أنشئ ما تحتاجه من قواعد التوجيه لاحتياجات مختلفة";
+"Routing.EmptyState.Feature3.title" = "قواعد متعددة";
+"Routing.EmptyState.Feature4.description" = "تحكّم في كيفية توجيه حركة بيانات VPN لكل وجهة";
+"Routing.EmptyState.Feature4.title" = "تحكم كامل";
+"Routing.UnnamedRule" = "قاعدة بدون اسم";
+"Routing.routing.title" = "التوجيه";
+
+// MARK: - RoutingOnboarding
+"RoutingOnboarding.Button.Title" = "إنشاء قاعدة جديدة";
+"RoutingOnboarding.DirectTraffic.Description" = "قرّب مواردك المفضلة بتوجيهها عبر بلدك";
+"RoutingOnboarding.ExcludeCountries.Description" = "ستمر حركة البيانات المحلية للبلدان المختارة خارج نفق VPN";
+"RoutingOnboarding.ExcludeEverything.Description" = "خصّص الوجهات التي تستخدم VPN";
+"RoutingOnboarding.ExcludeEverything.Title" = "استثناء كل شيء";
+
+// MARK: - SelectedServer
+"SelectedServer.upgradeButton.title" = "الترقية إلى Premium";
+
+// MARK: - Settings
+"Settings.About_Section" = "حول";
+"Settings.KillSwitch.Description" = "يحظر كل حركة البيانات خارج VPN ما دام VPN قيد التشغيل، حتى عند انقطاع الاتصال. تبقى الأجهزة على شبكتك المحلية متاحة.";
+"Settings.KillSwitch.SystemDescription" = "لا يحظر Android حركة البيانات خارج VPN إلا إذا فعّلت «شبكة VPN قيد التشغيل دائمًا» و«حظر الاتصالات بدون VPN» لتطبيق Duality VPN في إعدادات VPN في النظام.";
+"Settings.KillSwitch.Title" = "مفتاح الإيقاف";
+"Settings.New" = "جديد";
+"Settings.Notifications" = "الإشعارات";
+"Settings.PrivacyPolicy" = "سياسة الخصوصية";
+"Settings.Profile_Section" = "إعدادات الملف الشخصي";
+"Settings.RateUs" = "قيِّمنا";
+"Settings.SelectServer" = "اختر خادماً";
+"Settings.Subscriptions" = "الاشتراكات";
+"Settings.TermsOfService" = "شروط الخدمة";
+"Settings.Title" = "الإعدادات";
+
+// MARK: - SigIn
+"SigIn.Continue" = "المتابعة باستخدام";
+"SigIn.Or" = "أو";
+
+// MARK: - SignIn
+"SignIn.ForgotPassword" = "هل نسيت كلمة المرور؟";
+"SignIn.NoAccount.Prompt" = "ليس لديك حساب؟";
+"SignIn.NoAccount.SignUp" = "إنشاء حساب";
+"SignIn.TitleButton" = "تسجيل الدخول";
+"SignIn.Welcome" = "مرحباً بعودتك";
+"SignIn.Welcome.Subtitle" = "سجّل الدخول إلى Duality VPN";
+
+// MARK: - SignUp
+"SignUp.Account.Prompt" = "هل لديك حساب بالفعل؟";
+"SignUp.Account.SignIn" = "تسجيل الدخول";
+"SignUp.Registration.Bandwidth" = "أوافق على %1$@: تُجمع هذه البيانات لتحسين الخدمة والشبكة.";
+"SignUp.Registration.BandwidthPolicy" = "سياسة جمع بيانات النطاق الترددي";
+"SignUp.Registration.Privacy" = "أوافق على %1$@.";
+"SignUp.Registration.PrivacyPolicy" = "سياسة الخصوصية";
+"SignUp.Registration.ToC" = "أوافق على %1$@، وألتزم بعدم مخالفة قوانين البلد الذي أستخدم فيه الخدمة وبالدفع مقابلها.";
+"SignUp.Registration.Welcome" = "التسجيل";
+"SignUp.Subtitle" = "أنشئ حسابًا لاستخدام Duality VPN.";
+"SignUp.TitleButton" = "إنشاء حساب";
+"SignUp.Welcome" = "مرحباً";
+"SignUp.WithApple" = "التسجيل باستخدام Apple";
+"SignUp.WithEmail" = "التسجيل باستخدام البريد الإلكتروني";
+"SignUp.WithGoogle" = "التسجيل باستخدام Google";
+
+// MARK: - Subscriptions
+"Subscriptions.Basic.description" = "الوصول إلى خوادم حول العالم";
+"Subscriptions.Basic.description2" = "سرعة غير محدودة";
+"Subscriptions.Basic.description3" = "عدد محدود من المستخدمين على خادم واحد";
+"Subscriptions.Feature.NoLogs" = "بدون سجلات";
+/* %1$@ = maxDevices from plans (marketing metadata, not backend-enforced). */
+"Subscriptions.Feature.UpTo" = "حتى %1$@ أجهزة";
+"Subscriptions.Free.ActiveUntil" = "نشط حتى:";
+"Subscriptions.Free.LifetimeSubscription" = "اشتراك مدى الحياة:";
+"Subscriptions.Free.RenewalDate" = "تاريخ التجديد:";
+"Subscriptions.Monthly.label" = "شهرياً";
+/* Basic monthly data grant. Paid tiers are unlimited (plans.basic bandwidthModel=unlimited). */
+"Subscriptions.Package.Unlimited" = "غير محدود";
+"Subscriptions.Premium.description" = "جميع ميزات الخطة الأساسية";
+"Subscriptions.Premium.description3" = "توجيه GeoIP";
+"Subscriptions.PurchasePending" = "يتم الآن معالجة عملية الشراء. سيتم تفعيلها فور تأكيد الدفع.";
+/* %1$@ = billed price of the selected subscription, %2$@ = Subscriptions.Monthly.label or Subscriptions.Yearly.label. */
+"Subscriptions.RenewalTerms" = "%1$@ %2$@، يتجدد تلقائياً. يمكنك الإلغاء في أي وقت من الإعدادات.";
+"Subscriptions.Segment.monthly" = "شهري";
+"Subscriptions.Segment.yearly" = "سنوي";
+"Subscriptions.Subscriptions.title" = "الاشتراك";
+"Subscriptions.Yearly.label" = "سنوياً";
+"Subscriptions.button.title" = "شراء";
+"Subscriptions.title" = "الخطط";
+
+// MARK: - VPNError
+"VPNError.configurationVerificationFailed" = "لا يمكننا تقديم خدماتنا الآن بسبب خطأ داخلي.";
+"VPNError.explicitly_cancelled" = "تم إلغاء العملية.";
+"VPNError.file_writing_denied" = "تم رفض إذن الكتابة إلى الملف.";
+
+// MARK: - WindowAction
+"WindowAction.close.noButton.title" = "لا";
+"WindowAction.close.title" = "هل تريد حقاً الخروج من Duality VPN؟ سينقطع اتصال VPN.";
+"WindowAction.close.yesButton.title" = "نعم";
+
+// MARK: - subscription
+"subscription.error_invalid_product" = "معلومات المنتج غير صالحة.";
+/* Subscription error messages */
+"subscription.error_network" = "حدث خطأ في الشبكة. يرجى التحقق من اتصالك.";
+"subscription.error_payment_failed" = "فشل الدفع. يرجى المحاولة مرة أخرى.";
+"subscription.error_product_fetch_failed" = "تعذّر جلب معلومات المنتج.";
+"subscription.error_restore_purchases_failed" = "فشل استعادة المشتريات السابقة.";
+"subscription.error_server" = "حدث خطأ في الخادم. يرجى المحاولة لاحقاً.";
+"subscription.error_validation_failed" = "فشل التحقق. يرجى مراجعة بياناتك.";

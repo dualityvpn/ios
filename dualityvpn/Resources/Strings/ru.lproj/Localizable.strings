@@ -1,0 +1,407 @@
+// Generated from ru.json
+// Language: ru
+// DO NOT EDIT - This file is auto-generated
+
+// MARK: - Account
+"Account.Change_Password" = "Изменить пароль";
+"Account.DeleteAlert.Description" = "Вы действительно хотите удалить свой аккаунт?";
+"Account.DeleteAlert.Title" = "Удалить аккаунт";
+"Account.Delete_Account" = "Удалить аккаунт";
+"Account.LogoutAlert.Buttons.logout" = "Выйти";
+"Account.LogoutAlert.Title" = "Выйти из аккаунта?";
+"Account.NotVerified" = "Аккаунт не подтвержден";
+"Account.RestoreAlert.Title" = "Покупки успешно восстановлены";
+"Account.Restore_Purchases" = "Восстановить покупки";
+"Account.Subscription.Button.Premium" = "Попробовать Premium";
+"Account.Subscription.Description.NextReset" = "Следующий сброс";
+"Account.Subscription.Description.Package" = "Пакет";
+"Account.Subscription.Description.Remaining" = "Осталось";
+"Account.Subscription.Description.RenewalDate" = "Дата продления";
+"Account.Subscription.Description.Status" = "Статус";
+"Account.Subscription.Description.SubscriptionPlan" = "Тариф";
+"Account.Subscription.SubscriptionType.Basic" = "Базовый";
+"Account.Subscription.SubscriptionType.Free" = "Бесплатный";
+"Account.Title" = "Мой аккаунт";
+"Account.Your_Current_Password" = "Ваш текущий пароль";
+"Account.Your_New_Email" = "Ваша новая электронная почта";
+
+// MARK: - Biometric
+"Biometric.buttonTitle.logout" = "Выйти полностью";
+
+// MARK: - ChangeEmail
+"ChangeEmail.Alert.EmailHadChanged.title" = "Ваш адрес электронной почты успешно изменен";
+"ChangeEmail.Title" = "Изменить электронную почту";
+
+// MARK: - ChangeLanguage
+"ChangeLanguage.Arabic" = "Арабский";
+"ChangeLanguage.Armenian" = "Армянский";
+"ChangeLanguage.English" = "Английский";
+"ChangeLanguage.French" = "Французский";
+"ChangeLanguage.German" = "Немецкий";
+"ChangeLanguage.Greek" = "Греческий";
+"ChangeLanguage.Hindi" = "Хинди";
+"ChangeLanguage.Indonesian" = "Индонезийский";
+"ChangeLanguage.Italian" = "Итальянский";
+"ChangeLanguage.Japanese" = "Японский";
+"ChangeLanguage.Kazakh" = "Казахский";
+"ChangeLanguage.Kyrgyz" = "Киргизский";
+"ChangeLanguage.Polish" = "Польский";
+"ChangeLanguage.Portuguese" = "Португальский";
+"ChangeLanguage.RestartRequired.Message" = "Чтобы применить язык %@, нужно перезапустить приложение. Перезапустить сейчас?";
+"ChangeLanguage.RestartRequired.RestartNow" = "Перезапустить сейчас";
+"ChangeLanguage.RestartRequired.Title" = "Требуется перезапуск";
+"ChangeLanguage.Romanian" = "Румынский";
+"ChangeLanguage.Russian" = "Русский";
+"ChangeLanguage.Spanish" = "Испанский";
+"ChangeLanguage.Title" = "Язык";
+"ChangeLanguage.Turkish" = "Турецкий";
+"ChangeLanguage.Ukrainian" = "Украинский";
+"ChangeLanguage.Uzbek" = "Узбекский";
+"ChangeLanguage.Vietnamese" = "Вьетнамский";
+
+// MARK: - ChangePassword
+"ChangePassword.Alert.PasswordHadChanged.title" = "Ваш пароль успешно изменен";
+"ChangePassword.NewPassword" = "Новый пароль";
+"ChangePassword.RepeatPassword" = "Повторите новый пароль";
+"ChangePassword.Title" = "Изменить пароль";
+
+// MARK: - ClientVersion
+"ClientVersion.alert.title" = "Эта версия приложения устарела. \nОбновите приложение.";
+
+// MARK: - Code
+"Code.Description" = "Ключ ваучера, реферальный код друга или промокод: введите его так, как получили.";
+"Code.Error.ActiveSubscription" = "У вас уже есть активная подписка. Сохраните код: его можно будет активировать, когда текущая подписка закончится.";
+"Code.Error.AlreadyRedeemed" = "Этот код уже активирован.";
+"Code.Error.AlreadyUsed" = "Ваш аккаунт уже получил этот бонус.";
+"Code.Error.Expired" = "Срок действия кода истёк, или его уже использовали максимальное число раз.";
+"Code.Error.NotFound" = "Такой код не найден. Проверьте его и попробуйте ещё раз.";
+"Code.Error.OwnCode" = "Это ваш собственный реферальный код. Поделитесь им с друзьями.";
+"Code.Error.TooManyAttempts" = "Слишком много попыток. Попробуйте позже.";
+"Code.Error.Unavailable" = "Сейчас этот код нельзя активировать. Он остаётся действительным: напишите в поддержку, и мы поможем.";
+"Code.Error.UnlimitedTraffic" = "В вашем тарифе уже безлимитный трафик, так что этот код ничего не добавит.";
+"Code.Placeholder" = "Ваш код";
+"Code.Redeem" = "Активировать";
+"Code.Referral.Applied" = "Код применён. Бонусный трафик начислен на ваш аккаунт.";
+"Code.Title" = "Ввести код";
+/* Answer to a redeemed voucher key. %1$@ = the plan's name (Common.Premium or Account.Subscription.SubscriptionType.Basic), %2$@ = the access_until date, formatted by the app. */
+"Code.Voucher.Redeemed" = "Код активирован: %1$@ до %2$@.";
+
+// MARK: - Common
+"Common.Apple" = "Apple";
+"Common.Cancel" = "Отмена";
+"Common.Connected" = "Подключено";
+"Common.Continue" = "Продолжить";
+"Common.Decline" = "Отклонить";
+"Common.Delete" = "Удалить";
+"Common.Disconnected" = "Отключено";
+"Common.Done" = "Готово";
+"Common.Email" = "Электронная почта";
+"Common.GB" = "ГБ";
+"Common.Google" = "Google";
+"Common.MB" = "МБ";
+"Common.Premium" = "Premium";
+"Common.Retry" = "Повторить";
+"Common.Update" = "Обновить";
+
+// MARK: - CustomRouting
+"CustomRouting.FirstStep.Description" = "Мы рекомендуем заполнять поля последовательно при создании правила — начните с названия и основного сервера, затем продолжайте поэтапно";
+"CustomRouting.FirstStep.Title" = "Шаг за шагом";
+"CustomRouting.addAnotherButton.title" = "Добавить ещё";
+"CustomRouting.allcountry" = "Все страны";
+"CustomRouting.bypass.description" = "Выберите страны, трафик которых пойдёт мимо VPN";
+"CustomRouting.bypass.title" = "Обход";
+"CustomRouting.createButton.title" = "Создать";
+"CustomRouting.direction.description" = "Используя функцию «Направление», вы можете выбрать конкретные страны и серверы для их маршрутизации";
+"CustomRouting.direction.title" = "Направление";
+"CustomRouting.direction.toast.description" = "Создайте свои правила: выберите страну и сервер для неё";
+"CustomRouting.exclusion.toast.description" = "Используя функцию «Обход», вы можете выбрать страны, трафик которых будет обходить VPN и идти напрямую";
+"CustomRouting.mainServer.description" = "Выберите основной сервер";
+"CustomRouting.mainServer.excludeAll.title" = "Исключить все";
+"CustomRouting.mainServer.title" = "Основной сервер";
+"CustomRouting.mainServer.toast.description" = "Через основной сервер по умолчанию идут ваши данные.";
+"CustomRouting.name.placeholder" = "Введите название правила";
+"CustomRouting.name.title" = "Название";
+"CustomRouting.rule" = "Правило";
+"CustomRouting.saveButton.title" = "Сохранить изменения";
+"CustomRouting.selectedCountry" = "Выберите страну";
+"CustomRouting.selectedServer" = "Выберите сервер";
+"CustomRouting.settings.Button" = "Настройки";
+"CustomRouting.title" = "Создание правила";
+
+// MARK: - Dashboard
+"Dashboard.ButtonTitle.Change" = "Изменить";
+"Dashboard.ButtonTitle.Connect" = "Подключить";
+"Dashboard.ButtonTitle.Connecting" = "Подключение";
+"Dashboard.ButtonTitle.Disconnect" = "Отключить";
+"Dashboard.ButtonTitle.Disconnecting" = "Отключение";
+"Dashboard.ButtonTitle.Settings" = "Настройки текущего правила";
+"Dashboard.ButtonTitle.TryItNow" = "Попробовать";
+"Dashboard.ConnectedInformation.MBS" = "Мб/с";
+"Dashboard.ConnectedInformation.Ms" = "мс";
+"Dashboard.ConnectedInformation.Ping" = "Пинг";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.ConnectedInformation.PingMs" = "{ping} мс";
+"Dashboard.ConnectedInformation.Speed" = "Скорость";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.ConnectedInformation.SpeedKbps" = "{speed} Кб/с";
+"Dashboard.LimitExhausted.Button.Title" = "Перейти на Premium";
+"Dashboard.LimitExhausted.Description" = "Бесплатный трафик закончился. Он снова появится после следующего сброса, а в Premium лимита трафика нет.";
+"Dashboard.LimitExhausted.Title" = "Лимит исчерпан";
+"Dashboard.Traffic.Available" = "Доступно";
+"Dashboard.Traffic.NextReset" = "Следующий сброс через";
+"Dashboard.Traffic.NextReset.Days" = "дней";
+"Dashboard.Traffic.NextReset.Today" = "Следующий сброс сегодня";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.Traffic.NextResetInDays" = "Следующий сброс через {count} {count, plural, one {день} few {дня} many {дней} other {дня}}";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.Traffic.NextResetInHours" = "Следующий сброс через {count} {count, plural, one {час} few {часа} many {часов} other {часа}}";
+"Dashboard.Traffic.Used" = "Использовано";
+"Dashboard.Welcome.Title" = "Добро пожаловать в Duality VPN";
+
+// MARK: - Debug
+"Debug.appVersion" = "Версия приложения";
+"Debug.buildNumber" = "Номер сборки";
+
+// MARK: - Errors
+"Errors.EmptySecureStorage" = "Объект не найден в защищенном хранилище";
+"Errors.EmptyServerList" = "Доступные серверы не найдены";
+"Errors.NoVpnPrivacyPolicy" = "Нет политики конфиденциальности VPN";
+"Errors.TrafficNotAvailable" = "VPN-трафик недоступен";
+
+// MARK: - Fields
+"Fields.Email.Title" = "Ваша электронная почта";
+"Fields.Password.Title" = "Ваш пароль";
+"Fields.Password_Confirm.Title" = "Повторите пароль";
+
+// MARK: - FieldsErrors
+"FieldsErrors.Email.IsEmpty" = "Пожалуйста, введите свой адрес электронной почты";
+"FieldsErrors.Email.RegexFailed" = "Пожалуйста, введите корректный адрес электронной почты";
+"FieldsErrors.Password.IsEmpty" = "Пожалуйста, введите свой пароль";
+"FieldsErrors.Password.PasswordsDontMatch" = "Пароли не совпадают. Пожалуйста, введите заново";
+"FieldsErrors.Password.TooLong" = "Пароль слишком длинный";
+"FieldsErrors.Password.TooLowPrivacy" = "Пароль должен содержать не менее 8 символов";
+
+// MARK: - Menu
+"Menu.exit" = "Выйти";
+
+// MARK: - Navigation
+"Navigation.Back" = "Назад";
+
+// MARK: - Network
+"Network.CustomRouting.Description" = "Выберите, какой трафик идёт через VPN";
+"Network.CustomRouting.Title" = "Пользовательская маршрутизация";
+"Network.Routing.Description" = "Когда опция включена, трафик внутри страны, где вы находитесь, идёт напрямую, минуя VPN. Местные сайты и сервисы открываются быстрее, а международный трафик по-прежнему защищён VPN.";
+"Network.Routing.Title" = "Не направлять через VPN трафик внутри моей страны";
+"Network.title" = "Сеть";
+
+// MARK: - NetworkError
+"NetworkError.Title" = "Ошибка подключения";
+"NetworkError.invalidResponse" = "Неверный ответ сервера";
+"NetworkError.noInternet" = "Нет подключения к интернету.";
+"NetworkError.sslError" = "Ошибка подключения к серверу. Отключите VPN";
+"NetworkError.timeout" = "Запрос выполнялся слишком долго. Пожалуйста, проверьте подключение к интернету и попробуйте снова";
+"NetworkError.unauthorized" = "Доступно только после входа в аккаунт";
+"NetworkError.unknown" = "Что-то пошло не так";
+
+// MARK: - Notification
+"Notification.Message.Server_no_selected" = "Пожалуйста, выберите сервер";
+"Notification.Recommendation.Title" = "Мы настоятельно рекомендуем включить уведомления, потому что:";
+"Notification.Switch.Description" = "Уведомления о расходе трафика, состоянии подключения и важных событиях безопасности.";
+"Notification.Switch.Title" = "Следите за состоянием\nсвоего трафика";
+"Notification.Title" = "Duality VPN";
+
+// MARK: - Paywall
+"Paywall.CTA.Subscribe" = "Оформить подписку";
+"Paywall.CTA.Trial" = "Попробовать бесплатно";
+"Paywall.Feature.1" = "Серверы по всему миру";
+"Paywall.Feature.2" = "Без лимита трафика";
+/* %1$@ = maxDevices from plans.premium (marketing metadata, not backend-enforced). */
+"Paywall.Feature.3" = "До %1$@ устройств";
+"Paywall.Feature.4" = "Умная маршрутизация по странам";
+"Paywall.Onboarding.Title" = "Оформите Duality Premium";
+"Paywall.Plan.Monthly" = "Месяц";
+"Paywall.Plan.PerMonth" = "в месяц";
+"Paywall.Plan.PerYear" = "в год";
+/* Badge on the yearly plan. %1$@ = the saving against twelve monthly payments, formatted by the app (e.g. 45%). */
+"Paywall.Plan.Save" = "Экономия %1$@";
+"Paywall.Plan.Yearly" = "Год";
+"Paywall.Privacy" = "Политика конфиденциальности";
+"Paywall.Renewal" = "Подписка продлевается автоматически. Отменить можно в любой момент в Настройках.";
+"Paywall.Restore" = "Восстановить покупки";
+"Paywall.Subtitle" = "Выберите тариф. Отменить можно в любой момент.";
+"Paywall.Terms" = "Условия использования";
+"Paywall.TrafficOut.Title" = "Бесплатный трафик закончился";
+/* %1$@ = trial length from the store offer (e.g. 7 days), %2$@ = billed price of the product, %3$@ = Paywall.Plan.PerYear or Paywall.Plan.PerMonth. Empty when the product has no trial in this store. */
+"Paywall.Trial.Line" = "%1$@ бесплатно, затем %2$@ %3$@";
+
+// MARK: - PaywallBuilder
+/* Purchase button of the Adapty paywall when the selected plan has a free trial. %1$@ = trial length in days, from products.json (the paywall's plans share one length). The wording holds for 5 to 20 days in every locale. */
+"PaywallBuilder.CTA.Trial" = "%1$@ дней бесплатно";
+
+// MARK: - PolicyAcceptance
+"PolicyAcceptance.Button.accept" = "Принять";
+"PolicyAcceptance.Error.description" = "Чтобы пользоваться сервисом, примите все документы.";
+"PolicyAcceptance.Error.title" = "Документы не приняты";
+"PolicyAcceptance.Success.subtitle" = "Спасибо, что приняли документы. Теперь можно пользоваться сервисом.";
+"PolicyAcceptance.Success.title" = "Все документы приняты";
+"PolicyAcceptance.Vpn.Title" = "Принять политику конфиденциальности VPN";
+
+// MARK: - RecoverAccount
+"RecoverAccount.Prompt" = "Введите адрес электронной почты, и мы отправим вам ссылку для сброса пароля";
+"RecoverAccount.Resend.Button" = "Отправить повторно";
+"RecoverAccount.Resend.Prompt" = "Не получили письмо?";
+"RecoverAccount.Success.Title" = "Мы отправим вам ссылку, где вы сможете изменить свой пароль.";
+"RecoverAccount.TitleButton" = "Сбросить пароль";
+"RecoverAccount.Welcome" = "Сброс пароля";
+
+// MARK: - Referral
+/* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
+"Referral.Free.GB" = "%1$@ ГБ бесплатно";
+"Referral.Free.Title" = "Рекомендуйте приложение и получите";
+"Referral.Invited.Title" = "Вы пригласили";
+"Referral.QR.Description" = "Отсканируйте, чтобы пригласить друга";
+"Referral.QR.GenerationFailed" = "Не удалось создать QR-код";
+"Referral.QR.LinkCopied" = "Ссылка скопирована";
+"Referral.QR.ReferralLink" = "Ваша реферальная ссылка";
+"Referral.QR.Share" = "Поделиться";
+"Referral.QR.Title" = "Поделиться QR-кодом";
+"Referral.QR.Unavailable" = "QR-код недоступен";
+"Referral.Share.InvitationTitle" = "Приглашение в Duality VPN";
+"Referral.Share.ShareLink" = "Поделиться ссылкой";
+"Referral.Share.ShareQR" = "Поделиться QR";
+"Referral.Share.Subject" = "Попробовать Duality VPN";
+"Referral.Share.Title" = "Ссылки для приглашения";
+"Referral.Subtitle" = "Поделитесь Duality VPN с друзьями, и вы оба получите бесплатный трафик, когда они зарегистрируются.";
+"Referral.Title" = "Пригласить друга";
+
+// MARK: - Router
+"Router.Computer" = "Роутер настраивается с компьютера. Отправьте себе ссылку и откройте её там.";
+"Router.Description" = "Настройте VPN на роутере один раз, и все устройства дома будут работать через него, включая телевизоры и игровые приставки.";
+"Router.OpenGuide" = "Открыть инструкцию";
+"Router.SendLink" = "Отправить ссылку себе";
+"Router.Supported" = "Пока поддерживаются роутеры с OpenWrt.";
+"Router.Title" = "Настроить роутер";
+
+// MARK: - Routing
+"Routing.Custom_Routing.Tailor_VPN.Gift.description" = "Если вы включите уведомления прямо сейчас";
+/* %1$@ = free welcome gift GB from plans.free.welcomeGb (1). */
+"Routing.Custom_Routing.Tailor_VPN.Gift.title" = "%1$@ ГБ в подарок";
+"Routing.Custom_Routing.Tailor_VPN.Instantly.description" = "Если VPN внезапно отключится, вы получите немедленное уведомление";
+"Routing.Custom_Routing.Tailor_VPN.Instantly.title" = "Мгновенно узнавайте о сбоях";
+"Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.description" = "Вы всегда будете знать, сколько трафика осталось";
+"Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.title" = "Контроль трафика";
+"Routing.Custom_Routing.Tailor_VPN.Updates.description" = "Не пропустите обновления безопасности или новые функции";
+"Routing.Custom_Routing.Tailor_VPN.Updates.title" = "Получайте критические обновления";
+"Routing.Custom_Routing.create_new_rule" = "Создать новое";
+"Routing.Custom_Routing.your_rules.bypass" = "Обход:";
+"Routing.Custom_Routing.your_rules.direction" = "Направление:";
+"Routing.Custom_Routing.your_rules.main_server" = "Основной сервер:";
+"Routing.EmptyList" = "Список пуст";
+"Routing.EmptyState.Feature1.description" = "Трафик выбранных стран идёт напрямую, мимо VPN";
+"Routing.EmptyState.Feature1.title" = "Исключить страны";
+"Routing.EmptyState.Feature2.description" = "Трафик выбранных стран идёт через серверы, которые вы укажете";
+"Routing.EmptyState.Feature2.title" = "Направить трафик";
+"Routing.EmptyState.Feature3.description" = "Создавайте сколько угодно правил под разные задачи";
+"Routing.EmptyState.Feature3.title" = "Несколько правил";
+"Routing.EmptyState.Feature4.description" = "Управляйте маршрутизацией вашего VPN-трафика для каждого направления";
+"Routing.EmptyState.Feature4.title" = "Полный контроль";
+"Routing.UnnamedRule" = "Правило без названия";
+"Routing.routing.title" = "Маршрутизация";
+
+// MARK: - RoutingOnboarding
+"RoutingOnboarding.Button.Title" = "Создать новое правило";
+"RoutingOnboarding.DirectTraffic.Description" = "Направляйте трафик к нужным сайтам через свою страну";
+"RoutingOnboarding.ExcludeCountries.Description" = "Локальный трафик из выбранных стран будет идти вне VPN-туннеля";
+"RoutingOnboarding.ExcludeEverything.Description" = "Настройте, какие направления используют VPN";
+"RoutingOnboarding.ExcludeEverything.Title" = "Исключить все";
+
+// MARK: - SelectedServer
+"SelectedServer.upgradeButton.title" = "Перейти на Premium";
+
+// MARK: - Settings
+"Settings.About_Section" = "О приложении";
+"Settings.KillSwitch.Description" = "Блокирует весь трафик мимо VPN, пока VPN включён, в том числе при обрыве соединения. Устройства в локальной сети остаются доступны.";
+"Settings.KillSwitch.SystemDescription" = "Android блокирует трафик мимо VPN, только если в системных настройках VPN для Duality VPN включены «Постоянная VPN» и «Блокировать соединения без VPN».";
+"Settings.KillSwitch.Title" = "Kill switch";
+"Settings.New" = "Новое";
+"Settings.Notifications" = "Уведомления";
+"Settings.PrivacyPolicy" = "Политика конфиденциальности";
+"Settings.Profile_Section" = "Настройки профиля";
+"Settings.RateUs" = "Оценить приложение";
+"Settings.SelectServer" = "Выбрать сервер";
+"Settings.Subscriptions" = "Подписки";
+"Settings.TermsOfService" = "Условия использования";
+"Settings.Title" = "Настройки";
+
+// MARK: - SigIn
+"SigIn.Continue" = "Продолжить с";
+"SigIn.Or" = "Или";
+
+// MARK: - SignIn
+"SignIn.ForgotPassword" = "Забыли пароль?";
+"SignIn.NoAccount.Prompt" = "Нет аккаунта?";
+"SignIn.NoAccount.SignUp" = "Зарегистрироваться";
+"SignIn.TitleButton" = "Войти";
+"SignIn.Welcome" = "С возвращением";
+"SignIn.Welcome.Subtitle" = "Вход в Duality VPN";
+
+// MARK: - SignUp
+"SignUp.Account.Prompt" = "Уже есть аккаунт?";
+"SignUp.Account.SignIn" = "Войти";
+"SignUp.Registration.Bandwidth" = "Я принимаю документ «%1$@»: эти данные собираются, чтобы улучшать сервис и сеть.";
+"SignUp.Registration.BandwidthPolicy" = "Политика сбора данных о пропускной способности";
+"SignUp.Registration.Privacy" = "Я принимаю документ «%1$@».";
+"SignUp.Registration.PrivacyPolicy" = "Политика конфиденциальности";
+"SignUp.Registration.ToC" = "Я принимаю %1$@ и обязуюсь не нарушать законы страны, где пользуюсь сервисом, и оплачивать его.";
+"SignUp.Registration.Welcome" = "Регистрация";
+"SignUp.Subtitle" = "Создайте аккаунт, чтобы пользоваться Duality VPN.";
+"SignUp.TitleButton" = "Зарегистрироваться";
+"SignUp.Welcome" = "Добро пожаловать";
+"SignUp.WithApple" = "Регистрация с Apple";
+"SignUp.WithEmail" = "Регистрация по эл. почте";
+"SignUp.WithGoogle" = "Регистрация через Google";
+
+// MARK: - Subscriptions
+"Subscriptions.Basic.description" = "Серверы по всему миру";
+"Subscriptions.Basic.description2" = "Неограниченная скорость";
+"Subscriptions.Basic.description3" = "Ограниченное количество пользователей на 1 сервер";
+"Subscriptions.Feature.NoLogs" = "Без логов";
+/* %1$@ = maxDevices from plans (marketing metadata, not backend-enforced). */
+"Subscriptions.Feature.UpTo" = "До %1$@ устройств";
+"Subscriptions.Free.ActiveUntil" = "Действует до:";
+"Subscriptions.Free.LifetimeSubscription" = "Пожизненная подписка:";
+"Subscriptions.Free.RenewalDate" = "Дата продления:";
+"Subscriptions.Monthly.label" = "в месяц";
+/* Basic monthly data grant. Paid tiers are unlimited (plans.basic bandwidthModel=unlimited). */
+"Subscriptions.Package.Unlimited" = "Безлимитно";
+"Subscriptions.Premium.description" = "Всё, что есть в Базовом";
+"Subscriptions.Premium.description3" = "Маршрутизация по GeoIP";
+"Subscriptions.PurchasePending" = "Ваша покупка обрабатывается. Она будет активирована, как только платёж подтвердится.";
+/* %1$@ = billed price of the selected subscription, %2$@ = Subscriptions.Monthly.label or Subscriptions.Yearly.label. */
+"Subscriptions.RenewalTerms" = "%1$@ %2$@, продлевается автоматически. Отменить можно в любой момент в Настройках.";
+"Subscriptions.Segment.monthly" = "Месячная";
+"Subscriptions.Segment.yearly" = "Годовая";
+"Subscriptions.Subscriptions.title" = "Подписка";
+"Subscriptions.Yearly.label" = "в год";
+"Subscriptions.button.title" = "Купить";
+"Subscriptions.title" = "Тарифы";
+
+// MARK: - VPNError
+"VPNError.configurationVerificationFailed" = "Сервис временно недоступен из-за внутренней ошибки.";
+"VPNError.explicitly_cancelled" = "Операция отменена.";
+"VPNError.file_writing_denied" = "Отказано в разрешении на запись файла.";
+
+// MARK: - WindowAction
+"WindowAction.close.noButton.title" = "Нет";
+"WindowAction.close.title" = "Вы действительно хотите выйти из Duality VPN? VPN-соединение будет прервано.";
+"WindowAction.close.yesButton.title" = "Да";
+
+// MARK: - subscription
+"subscription.error_invalid_product" = "Информация о продукте недействительна.";
+/* Subscription error messages */
+"subscription.error_network" = "Произошла ошибка сети. Пожалуйста, проверьте соединение.";
+"subscription.error_payment_failed" = "Платеж не прошел. Пожалуйста, попробуйте снова.";
+"subscription.error_product_fetch_failed" = "Не удалось получить информацию о продукте.";
+"subscription.error_restore_purchases_failed" = "Не удалось восстановить предыдущие покупки.";
+"subscription.error_server" = "Произошла ошибка сервера. Пожалуйста, попробуйте позже.";
+"subscription.error_validation_failed" = "Проверка не пройдена. Проверьте введённые данные.";

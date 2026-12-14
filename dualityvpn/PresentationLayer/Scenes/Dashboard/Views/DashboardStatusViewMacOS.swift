@@ -1,0 +1,94 @@
+import SwiftUI
+
+let type = DashboardStatusType.allCases.randomElement()!
+
+
+struct DashboardStatusView: View {
+    @State var currentTimerText = "00:00:00"
+    @Binding var connectionStatus: ConnectionStatus
+    @Binding var limits: NetworkLimits?
+    @Binding var shouldTrafficBeVisible: Bool?
+    @Binding var premiumPresented: Bool
+    
+    let timer = Timer.publish(every: 1, on: .main, in: .common).autoconnect()
+    
+    var body: some View {
+        VStack(alignment: .center, spacing: 0) {
+            Spacer.fixedHeight(50)
+            
+            Spacer.fixedHeight(29)
+                .frame(maxWidth: .infinity)
+                .overlay {
+                    if let limits, shouldTrafficBeVisible ?? true {
+                        LimitsView(viewModel: LimitsViewModel(limits: limits))
+                            .frame(height: 29)
+                    }
+                }
+            Spacer.fixedHeight(24)
+            HStack {
+                OneText(text: currentTimerText, style: .openSansSemiBold65)
+                    .onReceive(timer) { _ in
+                        receiveUpdate()
+                    }
+                    .foregroundStyle(Asset.TextColor.white.swiftUIColor)
+                Spacer()
+                ConnectedInformationView()
+                    .foregroundStyle(Asset.TextColor.white.swiftUIColor)
+            }
+            .padding(.horizontal)
+            Spacer.fixedHeight(21)
+            logo
+            .overlay(alignment: .top) {
+                if let isSuspended = limits?.isSuspended, isSuspended {
+                    limitExhausted
+                }
+            }
+            Spacer()
+        }
+        .onChange(of: connectionStatus) { _ in
+            receiveUpdate()
+        }
+    }
+    
+    var logo: some View {
+        type
+            .image(using: connectionStatus)
+            .swiftUIImage
+            .resizable()
+            .scaledToFit()
+            .frame(minHeight: 300, idealHeight: 349, maxHeight: 349)
+    }
+    
+    private func receiveUpdate() {
+        switch connectionStatus {
+        case .disconnected, .connecting:
+            currentTimerText = "00:00:00"
+        case .connected(let info):
+            let currentDate = Date()
+            let timeInterval = currentDate.timeIntervalSince(info.connectedDate)
+            currentTimerText = timeInterval.asString(style: .positional)
+        }
+    }
+    
+    private var limitExhausted: some View {
+        VStack(alignment: .leading, spacing: 4) {
+            OneText(text: Loc.Dashboard.LimitExhausted.title, style: .openSansSemiBold)
+            OneText(text: Loc.Dashboard.LimitExhausted.description, style: .captureRegular)
+            HStack {
+                Spacer()
+                OneButton(text: "Upgrade now", style: .smallBlack) {
+                    premiumPresented.toggle()
+                }
+                .frame(width: 102)
+            }
+            .padding(.top)
+        }
+        .foregroundStyle(Asset.TextColor.textPrimary.swiftUIColor)
+        .padding()
+        .background {
+            Asset.BackgroundColor.whitePrimary.swiftUIColor
+                .clipShape(RoundedRectangle(cornerRadius: 20))
+        }
+        .padding(.horizontal)
+    }
+}

@@ -1,0 +1,407 @@
+// Generated from hi.json
+// Language: hi
+// DO NOT EDIT - This file is auto-generated
+
+// MARK: - Account
+"Account.Change_Password" = "पासवर्ड बदलें";
+"Account.DeleteAlert.Description" = "क्या आप वाकई अपना खाता हटाना चाहते हैं?";
+"Account.DeleteAlert.Title" = "खाता हटाएँ";
+"Account.Delete_Account" = "खाता हटाएँ";
+"Account.LogoutAlert.Buttons.logout" = "लॉग आउट";
+"Account.LogoutAlert.Title" = "क्या आप लॉग आउट करना चाहते हैं?";
+"Account.NotVerified" = "खाता सत्यापित नहीं है";
+"Account.RestoreAlert.Title" = "ख़रीदारियाँ पुनर्स्थापित हो गईं";
+"Account.Restore_Purchases" = "ख़रीदारियाँ पुनर्स्थापित करें";
+"Account.Subscription.Button.Premium" = "Premium आज़माएँ";
+"Account.Subscription.Description.NextReset" = "अगला रीसेट";
+"Account.Subscription.Description.Package" = "पैकेज";
+"Account.Subscription.Description.Remaining" = "शेष";
+"Account.Subscription.Description.RenewalDate" = "नवीनीकरण की तिथि";
+"Account.Subscription.Description.Status" = "स्थिति";
+"Account.Subscription.Description.SubscriptionPlan" = "सदस्यता योजना";
+"Account.Subscription.SubscriptionType.Basic" = "बेसिक";
+"Account.Subscription.SubscriptionType.Free" = "मुफ़्त";
+"Account.Title" = "मेरा खाता";
+"Account.Your_Current_Password" = "आपका वर्तमान पासवर्ड";
+"Account.Your_New_Email" = "आपका नया ई-मेल";
+
+// MARK: - Biometric
+"Biometric.buttonTitle.logout" = "पूरी तरह लॉग आउट करें";
+
+// MARK: - ChangeEmail
+"ChangeEmail.Alert.EmailHadChanged.title" = "आपका ई-मेल पता सफलतापूर्वक बदला गया";
+"ChangeEmail.Title" = "ई-मेल बदलें";
+
+// MARK: - ChangeLanguage
+"ChangeLanguage.Arabic" = "अरबी";
+"ChangeLanguage.Armenian" = "आर्मेनियाई";
+"ChangeLanguage.English" = "अंग्रेज़ी";
+"ChangeLanguage.French" = "फ़्रेंच";
+"ChangeLanguage.German" = "जर्मन";
+"ChangeLanguage.Greek" = "यूनानी";
+"ChangeLanguage.Hindi" = "हिन्दी";
+"ChangeLanguage.Indonesian" = "इंडोनेशियाई";
+"ChangeLanguage.Italian" = "इतालवी";
+"ChangeLanguage.Japanese" = "जापानी";
+"ChangeLanguage.Kazakh" = "कज़ाख़";
+"ChangeLanguage.Kyrgyz" = "किर्गिज़";
+"ChangeLanguage.Polish" = "पोलिश";
+"ChangeLanguage.Portuguese" = "पुर्तगाली";
+"ChangeLanguage.RestartRequired.Message" = "%@ भाषा लागू करने के लिए ऐप को पुनः आरंभ करना होगा। क्या अभी पुनः आरंभ करें?";
+"ChangeLanguage.RestartRequired.RestartNow" = "अभी पुनः आरंभ करें";
+"ChangeLanguage.RestartRequired.Title" = "पुनः आरंभ आवश्यक";
+"ChangeLanguage.Romanian" = "रोमानियाई";
+"ChangeLanguage.Russian" = "रूसी";
+"ChangeLanguage.Spanish" = "स्पेनिश";
+"ChangeLanguage.Title" = "भाषा";
+"ChangeLanguage.Turkish" = "तुर्की";
+"ChangeLanguage.Ukrainian" = "यूक्रेनी";
+"ChangeLanguage.Uzbek" = "उज़बेक";
+"ChangeLanguage.Vietnamese" = "वियतनामी";
+
+// MARK: - ChangePassword
+"ChangePassword.Alert.PasswordHadChanged.title" = "आपका पासवर्ड सफलतापूर्वक बदला गया";
+"ChangePassword.NewPassword" = "नया पासवर्ड";
+"ChangePassword.RepeatPassword" = "नया पासवर्ड दोहराएँ";
+"ChangePassword.Title" = "पासवर्ड बदलें";
+
+// MARK: - ClientVersion
+"ClientVersion.alert.title" = "आपका ऐप संस्करण पुराना है।\nकृपया अपडेट करें।";
+
+// MARK: - Code
+"Code.Description" = "वाउचर की, किसी मित्र का रेफ़रल कोड या प्रोमो कोड: जैसा मिला है, वैसा ही लिखें।";
+"Code.Error.ActiveSubscription" = "आपके पास पहले से एक सक्रिय सदस्यता है। कोड संभालकर रखें: मौजूदा सदस्यता ख़त्म होने के बाद आप इसे रिडीम कर सकते हैं।";
+"Code.Error.AlreadyRedeemed" = "यह कोड पहले ही रिडीम हो चुका है।";
+"Code.Error.AlreadyUsed" = "आपके खाते को यह बोनस पहले ही मिल चुका है।";
+"Code.Error.Expired" = "इस कोड की अवधि ख़त्म हो गई है या इसके इस्तेमाल की सीमा पूरी हो चुकी है।";
+"Code.Error.NotFound" = "यह कोड नहीं मिला। इसे जाँचकर फिर से कोशिश करें।";
+"Code.Error.OwnCode" = "यह आपका अपना रेफ़रल कोड है। इसे मित्रों के साथ साझा करें।";
+"Code.Error.TooManyAttempts" = "बहुत ज़्यादा कोशिशें हो गईं। कुछ देर बाद फिर कोशिश करें।";
+"Code.Error.Unavailable" = "यह कोड अभी रिडीम नहीं हो सकता। यह मान्य बना रहेगा: सहायता टीम से संपर्क करें, हम मदद करेंगे।";
+"Code.Error.UnlimitedTraffic" = "आपके प्लान में पहले से असीमित ट्रैफ़िक है, इसलिए यह कोड कुछ नहीं जोड़ेगा।";
+"Code.Placeholder" = "आपका कोड";
+"Code.Redeem" = "रिडीम करें";
+"Code.Referral.Applied" = "कोड लागू हो गया। बोनस ट्रैफ़िक आपके खाते में जोड़ दिया गया है।";
+"Code.Title" = "कोड डालें";
+/* Answer to a redeemed voucher key. %1$@ = the plan's name (Common.Premium or Account.Subscription.SubscriptionType.Basic), %2$@ = the access_until date, formatted by the app. */
+"Code.Voucher.Redeemed" = "कोड रिडीम हो गया: %1$@, %2$@ तक।";
+
+// MARK: - Common
+"Common.Apple" = "Apple";
+"Common.Cancel" = "रद्द करें";
+"Common.Connected" = "कनेक्ट हो गया";
+"Common.Continue" = "जारी रखें";
+"Common.Decline" = "अस्वीकार करें";
+"Common.Delete" = "हटाएँ";
+"Common.Disconnected" = "डिस्कनेक्ट हो गया";
+"Common.Done" = "हो गया";
+"Common.Email" = "ई-मेल";
+"Common.GB" = "GB";
+"Common.Google" = "Google";
+"Common.MB" = "MB";
+"Common.Premium" = "Premium";
+"Common.Retry" = "फिर से कोशिश करें";
+"Common.Update" = "अपडेट";
+
+// MARK: - CustomRouting
+"CustomRouting.FirstStep.Description" = "नियम बनाते समय हम चरण-दर-चरण फ़ील्ड भरने की सलाह देते हैं — नाम और मुख्य सर्वर से शुरू करें, फिर क्रम से जारी रखें";
+"CustomRouting.FirstStep.Title" = "चरण-दर-चरण";
+"CustomRouting.addAnotherButton.title" = "एक और जोड़ें";
+"CustomRouting.allcountry" = "सभी देश";
+"CustomRouting.bypass.description" = "उन देशों को चुनें जिनका ट्रैफ़िक VPN से नहीं गुज़रना चाहिए";
+"CustomRouting.bypass.title" = "बायपास";
+"CustomRouting.createButton.title" = "बनाएँ";
+"CustomRouting.direction.description" = "«दिशा» सुविधा से आप रूटिंग के लिए विशिष्ट देश और सर्वर चुन सकते हैं";
+"CustomRouting.direction.title" = "दिशा";
+"CustomRouting.direction.toast.description" = "लक्षित देश और उसका गेटवे चुनकर अपने जियो नियम बनाएँ";
+"CustomRouting.exclusion.toast.description" = "«बायपास» सुविधा से, आप उन देशों को चुन सकते हैं जिनका ट्रैफ़िक VPN को बायपास करके सीधे जाएगा";
+"CustomRouting.mainServer.description" = "डिफ़ॉल्ट गेटवे सर्वर चुनें";
+"CustomRouting.mainServer.excludeAll.title" = "सभी को बाहर रखें";
+"CustomRouting.mainServer.title" = "मुख्य सर्वर";
+"CustomRouting.mainServer.toast.description" = "आपका डिफ़ॉल्ट सर्वर चुनाव डेटा स्थानांतरण के लिए मुख्य कनेक्शन निर्धारित करता है।";
+"CustomRouting.name.placeholder" = "नियम का नाम दर्ज करें";
+"CustomRouting.name.title" = "नाम";
+"CustomRouting.rule" = "नियम";
+"CustomRouting.saveButton.title" = "बदलाव सहेजें";
+"CustomRouting.selectedCountry" = "देश चुनें";
+"CustomRouting.selectedServer" = "सर्वर चुनें";
+"CustomRouting.settings.Button" = "सेटिंग्स";
+"CustomRouting.title" = "नियम बनाना";
+
+// MARK: - Dashboard
+"Dashboard.ButtonTitle.Change" = "बदलें";
+"Dashboard.ButtonTitle.Connect" = "कनेक्ट करें";
+"Dashboard.ButtonTitle.Connecting" = "कनेक्ट हो रहा है";
+"Dashboard.ButtonTitle.Disconnect" = "डिस्कनेक्ट";
+"Dashboard.ButtonTitle.Disconnecting" = "डिस्कनेक्ट हो रहा है";
+"Dashboard.ButtonTitle.Settings" = "वर्तमान नियम की सेटिंग्स";
+"Dashboard.ButtonTitle.TryItNow" = "अभी आज़माएँ";
+"Dashboard.ConnectedInformation.MBS" = "Mb/s";
+"Dashboard.ConnectedInformation.Ms" = "Ms";
+"Dashboard.ConnectedInformation.Ping" = "पिंग";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.ConnectedInformation.PingMs" = "{ping} ms";
+"Dashboard.ConnectedInformation.Speed" = "गति";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.ConnectedInformation.SpeedKbps" = "{speed} Kb/s";
+"Dashboard.LimitExhausted.Button.Title" = "अभी अपग्रेड करें";
+"Dashboard.LimitExhausted.Description" = "आपका मुफ़्त ट्रैफ़िक ख़त्म हो गया। यह अगले रीसेट पर फिर मिलेगा, या Premium लें, जिसमें ट्रैफ़िक की कोई सीमा नहीं है।";
+"Dashboard.LimitExhausted.Title" = "सीमा समाप्त";
+"Dashboard.Traffic.Available" = "उपलब्ध";
+"Dashboard.Traffic.NextReset" = "अगला रीसेट";
+"Dashboard.Traffic.NextReset.Days" = "दिन";
+"Dashboard.Traffic.NextReset.Today" = "अगला रीसेट आज";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.Traffic.NextResetInDays" = "अगला रीसेट {count} {count, plural, one {दिन} other {दिन}} में";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.Traffic.NextResetInHours" = "अगला रीसेट {count} {count, plural, one {घंटे} other {घंटे}} में";
+"Dashboard.Traffic.Used" = "उपयोग किया गया";
+"Dashboard.Welcome.Title" = "Duality VPN में आपका स्वागत है";
+
+// MARK: - Debug
+"Debug.appVersion" = "ऐप संस्करण";
+"Debug.buildNumber" = "बिल्ड नंबर";
+
+// MARK: - Errors
+"Errors.EmptySecureStorage" = "सुरक्षित स्टोरेज में ऑब्जेक्ट नहीं मिला";
+"Errors.EmptyServerList" = "कोई उपलब्ध सर्वर नहीं मिला";
+"Errors.NoVpnPrivacyPolicy" = "कोई VPN गोपनीयता नीति नहीं";
+"Errors.TrafficNotAvailable" = "VPN ट्रैफ़िक उपलब्ध नहीं है";
+
+// MARK: - Fields
+"Fields.Email.Title" = "आपका ई-मेल";
+"Fields.Password.Title" = "आपका पासवर्ड";
+"Fields.Password_Confirm.Title" = "पासवर्ड दोबारा दर्ज करें";
+
+// MARK: - FieldsErrors
+"FieldsErrors.Email.IsEmpty" = "कृपया अपना ई-मेल पता दर्ज करें";
+"FieldsErrors.Email.RegexFailed" = "कृपया मान्य ई-मेल पता दर्ज करें";
+"FieldsErrors.Password.IsEmpty" = "कृपया अपना पासवर्ड दर्ज करें";
+"FieldsErrors.Password.PasswordsDontMatch" = "पासवर्ड मेल नहीं खाते";
+"FieldsErrors.Password.TooLong" = "पासवर्ड बहुत लंबा है";
+"FieldsErrors.Password.TooLowPrivacy" = "पासवर्ड में कम से कम 8 अक्षर होने चाहिए";
+
+// MARK: - Menu
+"Menu.exit" = "बाहर निकलें";
+
+// MARK: - Navigation
+"Navigation.Back" = "वापस";
+
+// MARK: - Network
+"Network.CustomRouting.Description" = "चुनें कि कौन-सा ट्रैफ़िक VPN से होकर जाए";
+"Network.CustomRouting.Title" = "कस्टम रूटिंग";
+"Network.Routing.Description" = "चालू होने पर, आपके मौजूदा देश की साइटों और सेवाओं का ट्रैफ़िक VPN से होकर नहीं जाता। स्थानीय सेवाएँ तेज़ी से खुलती हैं, और दूसरे देशों का ट्रैफ़िक पहले की तरह VPN से होकर जाता है।";
+"Network.Routing.Title" = "मेरे वर्तमान देश का ट्रैफ़िक VPN से बाहर रखें";
+"Network.title" = "नेटवर्क";
+
+// MARK: - NetworkError
+"NetworkError.Title" = "कनेक्शन त्रुटि";
+"NetworkError.invalidResponse" = "सर्वर से ग़लत प्रतिक्रिया";
+"NetworkError.noInternet" = "कोई इंटरनेट कनेक्शन नहीं।";
+"NetworkError.sslError" = "सर्वर कनेक्शन त्रुटि, कृपया VPN डिस्कनेक्ट करें";
+"NetworkError.timeout" = "अनुरोध पूरा होने में बहुत समय लगा। कृपया अपना इंटरनेट कनेक्शन जाँचें और पुनः प्रयास करें";
+"NetworkError.unauthorized" = "यह सुविधा केवल साइन इन किए गए उपयोगकर्ताओं के लिए उपलब्ध है";
+"NetworkError.unknown" = "कुछ ग़लत हो गया";
+
+// MARK: - Notification
+"Notification.Message.Server_no_selected" = "कृपया एक सर्वर चुनें";
+"Notification.Recommendation.Title" = "हम आपको सूचनाएँ चालू करने की दृढ़ता से सलाह देते हैं, क्योंकि:";
+"Notification.Switch.Description" = "डेटा उपयोग, कनेक्शन स्थिति और महत्वपूर्ण सुरक्षा अलर्ट के बारे में समय पर अपडेट प्राप्त करें।";
+"Notification.Switch.Title" = "अपनी ट्रैफ़िक स्थिति के बारे में\nसूचित रहें";
+"Notification.Title" = "Duality VPN";
+
+// MARK: - Paywall
+"Paywall.CTA.Subscribe" = "सब्सक्राइब करें";
+"Paywall.CTA.Trial" = "मुफ़्त ट्रायल शुरू करें";
+"Paywall.Feature.1" = "दुनिया भर में सर्वर";
+"Paywall.Feature.2" = "ट्रैफ़िक की कोई सीमा नहीं";
+/* %1$@ = maxDevices from plans.premium (marketing metadata, not backend-enforced). */
+"Paywall.Feature.3" = "%1$@ डिवाइसों तक";
+"Paywall.Feature.4" = "देश के अनुसार स्मार्ट रूटिंग";
+"Paywall.Onboarding.Title" = "Duality Premium लें";
+"Paywall.Plan.Monthly" = "मासिक";
+"Paywall.Plan.PerMonth" = "प्रति माह";
+"Paywall.Plan.PerYear" = "प्रति वर्ष";
+/* Badge on the yearly plan. %1$@ = the saving against twelve monthly payments, formatted by the app (e.g. 45%). */
+"Paywall.Plan.Save" = "%1$@ की बचत";
+"Paywall.Plan.Yearly" = "वार्षिक";
+"Paywall.Privacy" = "गोपनीयता नीति";
+"Paywall.Renewal" = "अपने आप रिन्यू होता है। सेटिंग्स में कभी भी रद्द करें।";
+"Paywall.Restore" = "ख़रीदारियाँ पुनर्स्थापित करें";
+"Paywall.Subtitle" = "प्लान चुनें। कभी भी रद्द करें।";
+"Paywall.Terms" = "सेवा की शर्तें";
+"Paywall.TrafficOut.Title" = "आपका मुफ़्त ट्रैफ़िक ख़त्म हो गया";
+/* %1$@ = trial length from the store offer (e.g. 7 days), %2$@ = billed price of the product, %3$@ = Paywall.Plan.PerYear or Paywall.Plan.PerMonth. Empty when the product has no trial in this store. */
+"Paywall.Trial.Line" = "%1$@ मुफ़्त, फिर %2$@ %3$@";
+
+// MARK: - PaywallBuilder
+/* Purchase button of the Adapty paywall when the selected plan has a free trial. %1$@ = trial length in days, from products.json (the paywall's plans share one length). The wording holds for 5 to 20 days in every locale. */
+"PaywallBuilder.CTA.Trial" = "%1$@ दिन मुफ़्त";
+
+// MARK: - PolicyAcceptance
+"PolicyAcceptance.Button.accept" = "स्वीकार करें";
+"PolicyAcceptance.Error.description" = "सेवा का उपयोग जारी रखने के लिए आपको सभी नीतियाँ स्वीकार करनी होंगी।";
+"PolicyAcceptance.Error.title" = "नीतियाँ स्वीकार नहीं की गईं";
+"PolicyAcceptance.Success.subtitle" = "हमारी नीतियों को स्वीकार करने के लिए धन्यवाद। आप सेवा का उपयोग जारी रख सकते हैं।";
+"PolicyAcceptance.Success.title" = "सभी नीतियाँ स्वीकार की गईं";
+"PolicyAcceptance.Vpn.Title" = "VPN गोपनीयता नीति स्वीकार करें";
+
+// MARK: - RecoverAccount
+"RecoverAccount.Prompt" = "अपना ई-मेल पता दर्ज करें और हम आपको पासवर्ड रीसेट करने का लिंक भेजेंगे";
+"RecoverAccount.Resend.Button" = "ई-मेल फिर से भेजें";
+"RecoverAccount.Resend.Prompt" = "ई-मेल नहीं मिला?";
+"RecoverAccount.Success.Title" = "हम आपको एक लिंक भेजेंगे जिसके ज़रिए आप अपना पासवर्ड बदल सकते हैं।";
+"RecoverAccount.TitleButton" = "पासवर्ड रीसेट करें";
+"RecoverAccount.Welcome" = "पासवर्ड रीसेट करें";
+
+// MARK: - Referral
+/* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
+"Referral.Free.GB" = "मुफ़्त %1$@ GB";
+"Referral.Free.Title" = "ऐप की सिफ़ारिश करें और पाएँ";
+"Referral.Invited.Title" = "आपने आमंत्रित किया";
+"Referral.QR.Description" = "मित्र को रेफ़र करने के लिए स्कैन करें";
+"Referral.QR.GenerationFailed" = "QR कोड बनाने में विफल";
+"Referral.QR.LinkCopied" = "लिंक कॉपी हो गया";
+"Referral.QR.ReferralLink" = "आपका रेफ़रल लिंक";
+"Referral.QR.Share" = "साझा करें";
+"Referral.QR.Title" = "QR कोड साझा करें";
+"Referral.QR.Unavailable" = "QR कोड उपलब्ध नहीं";
+"Referral.Share.InvitationTitle" = "Duality VPN का आमंत्रण";
+"Referral.Share.ShareLink" = "लिंक साझा करें";
+"Referral.Share.ShareQR" = "QR साझा करें";
+"Referral.Share.Subject" = "Duality VPN आज़माएँ";
+"Referral.Share.Title" = "साझा करने के लिए लिंक";
+"Referral.Subtitle" = "Duality VPN को मित्रों के साथ साझा करें और जब वे साइन अप करेंगे तो दोनों को मुफ़्त ट्रैफ़िक मिलेगा।";
+"Referral.Title" = "मित्र को रेफ़र करें";
+
+// MARK: - Router
+"Router.Computer" = "राउटर कंप्यूटर से सेट अप किया जाता है। लिंक ख़ुद को भेजें और उसे वहाँ खोलें।";
+"Router.Description" = "VPN को अपने राउटर पर एक बार सेट अप करें, फिर घर का हर डिवाइस उसी से चलेगा, टीवी और गेम कंसोल भी।";
+"Router.OpenGuide" = "गाइड खोलें";
+"Router.SendLink" = "लिंक ख़ुद को भेजें";
+"Router.Supported" = "फ़िलहाल यह OpenWrt वाले राउटर पर काम करता है।";
+"Router.Title" = "राउटर सेट अप करें";
+
+// MARK: - Routing
+"Routing.Custom_Routing.Tailor_VPN.Gift.description" = "अगर आप अभी सूचनाएँ चालू करते हैं";
+/* %1$@ = free welcome gift GB from plans.free.welcomeGb (1). */
+"Routing.Custom_Routing.Tailor_VPN.Gift.title" = "%1$@ GB उपहार में";
+"Routing.Custom_Routing.Tailor_VPN.Instantly.description" = "अगर VPN अचानक डिस्कनेक्ट हो जाता है, तो आपको तुरंत सूचना मिलेगी";
+"Routing.Custom_Routing.Tailor_VPN.Instantly.title" = "विफलताओं के बारे में तुरंत जानें";
+"Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.description" = "आप हमेशा जानेंगे कि कितना ट्रैफ़िक बचा है";
+"Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.title" = "ट्रैफ़िक की निगरानी";
+"Routing.Custom_Routing.Tailor_VPN.Updates.description" = "कोई सुरक्षा पैच या नई सुविधा नहीं छूटेगी";
+"Routing.Custom_Routing.Tailor_VPN.Updates.title" = "महत्वपूर्ण अपडेट प्राप्त करें";
+"Routing.Custom_Routing.create_new_rule" = "नया बनाएँ";
+"Routing.Custom_Routing.your_rules.bypass" = "बायपास:";
+"Routing.Custom_Routing.your_rules.direction" = "दिशा:";
+"Routing.Custom_Routing.your_rules.main_server" = "मुख्य सर्वर:";
+"Routing.EmptyList" = "सूची खाली है";
+"Routing.EmptyState.Feature1.description" = "विशिष्ट देशों के लिए VPN को बायपास करें ताकि स्थानीय सामग्री सीधे एक्सेस हो सके";
+"Routing.EmptyState.Feature1.title" = "देशों को बाहर रखें";
+"Routing.EmptyState.Feature2.description" = "अनुकूलित एक्सेस के लिए विशिष्ट देशों को चुने गए सर्वरों के माध्यम से रूट करें";
+"Routing.EmptyState.Feature2.title" = "सीधा ट्रैफ़िक";
+"Routing.EmptyState.Feature3.description" = "विभिन्न आवश्यकताओं के लिए असीमित कस्टम रूटिंग कॉन्फ़िगरेशन बनाएँ";
+"Routing.EmptyState.Feature3.title" = "एकाधिक नियम";
+"Routing.EmptyState.Feature4.description" = "हर गंतव्य के लिए अपने VPN ट्रैफ़िक को कैसे रूट किया जाता है, इसे प्रबंधित करें";
+"Routing.EmptyState.Feature4.title" = "पूर्ण नियंत्रण";
+"Routing.UnnamedRule" = "बिना नाम का नियम";
+"Routing.routing.title" = "रूटिंग";
+
+// MARK: - RoutingOnboarding
+"RoutingOnboarding.Button.Title" = "नया नियम बनाएँ";
+"RoutingOnboarding.DirectTraffic.Description" = "अपने पसंदीदा ऑनलाइन संसाधनों को अपने देश के माध्यम से रूट कर पास लाएँ";
+"RoutingOnboarding.ExcludeCountries.Description" = "चुने गए देशों का स्थानीय ट्रैफ़िक VPN सुरंग के बाहर जाएगा";
+"RoutingOnboarding.ExcludeEverything.Description" = "चुनें कि कौन-सी दिशाएँ VPN का उपयोग करें";
+"RoutingOnboarding.ExcludeEverything.Title" = "सब कुछ बाहर रखें";
+
+// MARK: - SelectedServer
+"SelectedServer.upgradeButton.title" = "Premium में अपग्रेड करें";
+
+// MARK: - Settings
+"Settings.About_Section" = "ऐप के बारे में";
+"Settings.KillSwitch.Description" = "VPN चालू रहने तक VPN के बाहर का सारा ट्रैफ़िक ब्लॉक करता है, कनेक्शन टूटने पर भी। लोकल नेटवर्क के डिवाइस उपलब्ध रहते हैं।";
+"Settings.KillSwitch.SystemDescription" = "Android, VPN के बाहर का ट्रैफ़िक तभी ब्लॉक करता है जब सिस्टम की VPN सेटिंग में Duality VPN के लिए \"हमेशा चालू VPN\" और \"बिना VPN वाले कनेक्शन ब्लॉक करें\" चालू हों।";
+"Settings.KillSwitch.Title" = "किल स्विच";
+"Settings.New" = "नया";
+"Settings.Notifications" = "सूचनाएँ";
+"Settings.PrivacyPolicy" = "गोपनीयता नीति";
+"Settings.Profile_Section" = "प्रोफ़ाइल सेटिंग्स";
+"Settings.RateUs" = "हमें रेट करें";
+"Settings.SelectServer" = "सर्वर चुनें";
+"Settings.Subscriptions" = "सदस्यताएँ";
+"Settings.TermsOfService" = "सेवा की शर्तें";
+"Settings.Title" = "सेटिंग्स";
+
+// MARK: - SigIn
+"SigIn.Continue" = "इसके साथ जारी रखें";
+"SigIn.Or" = "या";
+
+// MARK: - SignIn
+"SignIn.ForgotPassword" = "पासवर्ड भूल गए?";
+"SignIn.NoAccount.Prompt" = "खाता नहीं है?";
+"SignIn.NoAccount.SignUp" = "साइन अप करें";
+"SignIn.TitleButton" = "लॉग इन";
+"SignIn.Welcome" = "वापसी पर स्वागत है";
+"SignIn.Welcome.Subtitle" = "Duality VPN में लॉग इन करें";
+
+// MARK: - SignUp
+"SignUp.Account.Prompt" = "पहले से खाता है?";
+"SignUp.Account.SignIn" = "लॉग इन";
+"SignUp.Registration.Bandwidth" = "मैं %1$@ से सहमत हूँ: सेवा और नेटवर्क को बेहतर बनाने के लिए बैंडविड्थ डेटा एकत्र किया जाता है।";
+"SignUp.Registration.BandwidthPolicy" = "बैंडविड्थ संग्रह नीति";
+"SignUp.Registration.Privacy" = "मैं %1$@ से सहमत हूँ।";
+"SignUp.Registration.PrivacyPolicy" = "गोपनीयता नीति";
+"SignUp.Registration.ToC" = "मैं %1$@ स्वीकार करता हूँ: जिस देश में मैं सेवा का उपयोग करता हूँ, वहाँ के क़ानूनों का उल्लंघन नहीं करूँगा और सेवा के लिए भुगतान करूँगा।";
+"SignUp.Registration.Welcome" = "पंजीकरण";
+"SignUp.Subtitle" = "Duality VPN का उपयोग करने के लिए खाता बनाएँ।";
+"SignUp.TitleButton" = "साइन अप करें";
+"SignUp.Welcome" = "स्वागत है";
+"SignUp.WithApple" = "Apple से साइन अप करें";
+"SignUp.WithEmail" = "ई-मेल से साइन अप करें";
+"SignUp.WithGoogle" = "Google से साइन अप करें";
+
+// MARK: - Subscriptions
+"Subscriptions.Basic.description" = "दुनिया भर के सर्वरों तक पहुँच";
+"Subscriptions.Basic.description2" = "असीमित गति";
+"Subscriptions.Basic.description3" = "1 सर्वर पर सीमित संख्या में उपयोगकर्ता";
+"Subscriptions.Feature.NoLogs" = "कोई लॉग नहीं";
+/* %1$@ = maxDevices from plans (marketing metadata, not backend-enforced). */
+"Subscriptions.Feature.UpTo" = "%1$@ डिवाइसों तक";
+"Subscriptions.Free.ActiveUntil" = "इस तिथि तक सक्रिय:";
+"Subscriptions.Free.LifetimeSubscription" = "आजीवन सदस्यता:";
+"Subscriptions.Free.RenewalDate" = "नवीनीकरण की तिथि:";
+"Subscriptions.Monthly.label" = "प्रति माह";
+/* Basic monthly data grant. Paid tiers are unlimited (plans.basic bandwidthModel=unlimited). */
+"Subscriptions.Package.Unlimited" = "असीमित";
+"Subscriptions.Premium.description" = "सभी बेसिक सुविधाएँ";
+"Subscriptions.Premium.description3" = "GeoIP रूटिंग";
+"Subscriptions.PurchasePending" = "आपकी ख़रीदारी संसाधित हो रही है। भुगतान की पुष्टि होते ही इसे सक्रिय कर दिया जाएगा।";
+/* %1$@ = billed price of the selected subscription, %2$@ = Subscriptions.Monthly.label or Subscriptions.Yearly.label. */
+"Subscriptions.RenewalTerms" = "%1$@ %2$@, अपने आप रिन्यू होता है। सेटिंग्स में कभी भी रद्द करें।";
+"Subscriptions.Segment.monthly" = "मासिक";
+"Subscriptions.Segment.yearly" = "वार्षिक";
+"Subscriptions.Subscriptions.title" = "सदस्यता";
+"Subscriptions.Yearly.label" = "प्रति वर्ष";
+"Subscriptions.button.title" = "ख़रीदें";
+"Subscriptions.title" = "योजनाएँ";
+
+// MARK: - VPNError
+"VPNError.configurationVerificationFailed" = "आंतरिक त्रुटि के कारण हम अभी अपनी सेवाएँ प्रदान नहीं कर सकते।";
+"VPNError.explicitly_cancelled" = "कार्रवाई रद्द कर दी गई।";
+"VPNError.file_writing_denied" = "फ़ाइल लिखने की अनुमति अस्वीकृत है।";
+
+// MARK: - WindowAction
+"WindowAction.close.noButton.title" = "नहीं";
+"WindowAction.close.title" = "क्या आप वाकई Duality VPN से बाहर निकलना चाहते हैं? VPN कनेक्शन समाप्त हो जाएगा।";
+"WindowAction.close.yesButton.title" = "हाँ";
+
+// MARK: - subscription
+"subscription.error_invalid_product" = "उत्पाद की जानकारी अमान्य है।";
+/* Subscription error messages */
+"subscription.error_network" = "नेटवर्क त्रुटि हुई। कृपया अपना कनेक्शन जाँचें।";
+"subscription.error_payment_failed" = "भुगतान विफल। कृपया पुनः प्रयास करें।";
+"subscription.error_product_fetch_failed" = "उत्पाद की जानकारी प्राप्त नहीं की जा सकी।";
+"subscription.error_restore_purchases_failed" = "पिछली ख़रीदारियाँ पुनर्स्थापित करने में विफल।";
+"subscription.error_server" = "सर्वर त्रुटि हुई। कृपया बाद में पुनः प्रयास करें।";
+"subscription.error_validation_failed" = "सत्यापन विफल। कृपया अपनी जानकारी सत्यापित करें।";

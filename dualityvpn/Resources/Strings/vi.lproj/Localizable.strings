@@ -1,0 +1,407 @@
+// Generated from vi.json
+// Language: vi
+// DO NOT EDIT - This file is auto-generated
+
+// MARK: - Account
+"Account.Change_Password" = "Đổi mật khẩu";
+"Account.DeleteAlert.Description" = "Bạn có chắc chắn muốn xóa tài khoản?";
+"Account.DeleteAlert.Title" = "Xóa tài khoản";
+"Account.Delete_Account" = "Xóa tài khoản";
+"Account.LogoutAlert.Buttons.logout" = "Đăng xuất";
+"Account.LogoutAlert.Title" = "Đăng xuất?";
+"Account.NotVerified" = "Tài khoản chưa được xác minh";
+"Account.RestoreAlert.Title" = "Đã khôi phục giao dịch mua";
+"Account.Restore_Purchases" = "Khôi phục giao dịch mua";
+"Account.Subscription.Button.Premium" = "Dùng thử Premium";
+"Account.Subscription.Description.NextReset" = "Lần đặt lại tiếp theo";
+"Account.Subscription.Description.Package" = "Gói";
+"Account.Subscription.Description.Remaining" = "Còn lại";
+"Account.Subscription.Description.RenewalDate" = "Ngày gia hạn";
+"Account.Subscription.Description.Status" = "Trạng thái";
+"Account.Subscription.Description.SubscriptionPlan" = "Gói đăng ký";
+"Account.Subscription.SubscriptionType.Basic" = "Basic";
+"Account.Subscription.SubscriptionType.Free" = "Miễn phí";
+"Account.Title" = "Tài khoản của tôi";
+"Account.Your_Current_Password" = "Mật khẩu hiện tại";
+"Account.Your_New_Email" = "E-mail mới của bạn";
+
+// MARK: - Biometric
+"Biometric.buttonTitle.logout" = "Đăng xuất hoàn toàn";
+
+// MARK: - ChangeEmail
+"ChangeEmail.Alert.EmailHadChanged.title" = "Địa chỉ e-mail đã được đổi thành công";
+"ChangeEmail.Title" = "Đổi e-mail";
+
+// MARK: - ChangeLanguage
+"ChangeLanguage.Arabic" = "Tiếng Ả Rập";
+"ChangeLanguage.Armenian" = "Tiếng Armenia";
+"ChangeLanguage.English" = "Tiếng Anh";
+"ChangeLanguage.French" = "Tiếng Pháp";
+"ChangeLanguage.German" = "Tiếng Đức";
+"ChangeLanguage.Greek" = "Tiếng Hy Lạp";
+"ChangeLanguage.Hindi" = "Tiếng Hindi";
+"ChangeLanguage.Indonesian" = "Tiếng Indonesia";
+"ChangeLanguage.Italian" = "Tiếng Ý";
+"ChangeLanguage.Japanese" = "Tiếng Nhật";
+"ChangeLanguage.Kazakh" = "Tiếng Kazakh";
+"ChangeLanguage.Kyrgyz" = "Tiếng Kyrgyz";
+"ChangeLanguage.Polish" = "Tiếng Ba Lan";
+"ChangeLanguage.Portuguese" = "Tiếng Bồ Đào Nha";
+"ChangeLanguage.RestartRequired.Message" = "Để chuyển sang %@, ứng dụng cần khởi động lại. Khởi động lại ngay?";
+"ChangeLanguage.RestartRequired.RestartNow" = "Khởi động lại ngay";
+"ChangeLanguage.RestartRequired.Title" = "Cần khởi động lại";
+"ChangeLanguage.Romanian" = "Tiếng Romania";
+"ChangeLanguage.Russian" = "Tiếng Nga";
+"ChangeLanguage.Spanish" = "Tiếng Tây Ban Nha";
+"ChangeLanguage.Title" = "Ngôn ngữ";
+"ChangeLanguage.Turkish" = "Tiếng Thổ Nhĩ Kỳ";
+"ChangeLanguage.Ukrainian" = "Tiếng Ukraine";
+"ChangeLanguage.Uzbek" = "Tiếng Uzbek";
+"ChangeLanguage.Vietnamese" = "Tiếng Việt";
+
+// MARK: - ChangePassword
+"ChangePassword.Alert.PasswordHadChanged.title" = "Mật khẩu đã được đổi thành công";
+"ChangePassword.NewPassword" = "Mật khẩu mới";
+"ChangePassword.RepeatPassword" = "Nhập lại mật khẩu mới";
+"ChangePassword.Title" = "Đổi mật khẩu";
+
+// MARK: - ClientVersion
+"ClientVersion.alert.title" = "Phiên bản ứng dụng của bạn đã cũ.\nVui lòng cập nhật.";
+
+// MARK: - Code
+"Code.Description" = "Mã voucher, mã giới thiệu của bạn bè hoặc mã khuyến mãi: nhập đúng như bạn nhận được.";
+"Code.Error.ActiveSubscription" = "Bạn đang có gói đăng ký còn hiệu lực. Hãy giữ mã này: bạn có thể đổi khi gói hiện tại kết thúc.";
+"Code.Error.AlreadyRedeemed" = "Mã này đã được sử dụng.";
+"Code.Error.AlreadyUsed" = "Tài khoản của bạn đã nhận ưu đãi này rồi.";
+"Code.Error.Expired" = "Mã này đã hết hạn hoặc đã hết lượt sử dụng.";
+"Code.Error.NotFound" = "Không tìm thấy mã này. Hãy kiểm tra lại và thử lần nữa.";
+"Code.Error.OwnCode" = "Đây là mã giới thiệu của chính bạn. Hãy chia sẻ mã này với bạn bè.";
+"Code.Error.TooManyAttempts" = "Bạn đã thử quá nhiều lần. Hãy thử lại sau.";
+"Code.Error.Unavailable" = "Hiện chưa thể đổi mã này. Mã vẫn còn hiệu lực: hãy liên hệ bộ phận hỗ trợ để được giúp đỡ.";
+"Code.Error.UnlimitedTraffic" = "Gói của bạn đã có lưu lượng không giới hạn nên mã này không bổ sung thêm gì.";
+"Code.Placeholder" = "Mã của bạn";
+"Code.Redeem" = "Đổi mã";
+"Code.Referral.Applied" = "Đã áp dụng mã. Lưu lượng thưởng đã được cộng vào tài khoản của bạn.";
+"Code.Title" = "Nhập mã";
+/* Answer to a redeemed voucher key. %1$@ = the plan's name (Common.Premium or Account.Subscription.SubscriptionType.Basic), %2$@ = the access_until date, formatted by the app. */
+"Code.Voucher.Redeemed" = "Đã đổi mã: %1$@ đến %2$@.";
+
+// MARK: - Common
+"Common.Apple" = "Apple";
+"Common.Cancel" = "Hủy";
+"Common.Connected" = "Đã kết nối";
+"Common.Continue" = "Tiếp tục";
+"Common.Decline" = "Từ chối";
+"Common.Delete" = "Xóa";
+"Common.Disconnected" = "Đã ngắt kết nối";
+"Common.Done" = "Xong";
+"Common.Email" = "E-mail";
+"Common.GB" = "GB";
+"Common.Google" = "Google";
+"Common.MB" = "MB";
+"Common.Premium" = "Premium";
+"Common.Retry" = "Thử lại";
+"Common.Update" = "Cập nhật";
+
+// MARK: - CustomRouting
+"CustomRouting.FirstStep.Description" = "Chúng tôi khuyến nghị điền các trường theo từng bước khi tạo quy tắc — bắt đầu với tên và máy chủ chính, sau đó tiếp tục theo thứ tự";
+"CustomRouting.FirstStep.Title" = "Từng bước";
+"CustomRouting.addAnotherButton.title" = "Thêm mục khác";
+"CustomRouting.allcountry" = "Tất cả quốc gia";
+"CustomRouting.bypass.description" = "Chọn các quốc gia không cần định tuyến qua VPN";
+"CustomRouting.bypass.title" = "Bỏ qua";
+"CustomRouting.createButton.title" = "Tạo";
+"CustomRouting.direction.description" = "Với tính năng «Hướng», bạn có thể chọn các quốc gia và máy chủ cụ thể để định tuyến";
+"CustomRouting.direction.title" = "Hướng";
+"CustomRouting.direction.toast.description" = "Tạo quy tắc địa lý của riêng bạn: chọn quốc gia và máy chủ mà lưu lượng của quốc gia đó sẽ đi qua";
+"CustomRouting.exclusion.toast.description" = "Với tính năng «Bỏ qua», bạn có thể chọn các quốc gia có lưu lượng không đi qua VPN mà kết nối trực tiếp";
+"CustomRouting.mainServer.description" = "Chọn máy chủ mặc định";
+"CustomRouting.mainServer.excludeAll.title" = "Loại trừ tất cả";
+"CustomRouting.mainServer.title" = "Máy chủ chính";
+"CustomRouting.mainServer.toast.description" = "Lựa chọn máy chủ mặc định xác định kết nối chính cho việc truyền dữ liệu.";
+"CustomRouting.name.placeholder" = "Nhập tên quy tắc";
+"CustomRouting.name.title" = "Tên";
+"CustomRouting.rule" = "Quy tắc";
+"CustomRouting.saveButton.title" = "Lưu thay đổi";
+"CustomRouting.selectedCountry" = "Chọn quốc gia";
+"CustomRouting.selectedServer" = "Chọn máy chủ";
+"CustomRouting.settings.Button" = "Cài đặt";
+"CustomRouting.title" = "Tạo quy tắc";
+
+// MARK: - Dashboard
+"Dashboard.ButtonTitle.Change" = "Đổi";
+"Dashboard.ButtonTitle.Connect" = "Kết nối";
+"Dashboard.ButtonTitle.Connecting" = "Đang kết nối";
+"Dashboard.ButtonTitle.Disconnect" = "Ngắt kết nối";
+"Dashboard.ButtonTitle.Disconnecting" = "Đang ngắt kết nối";
+"Dashboard.ButtonTitle.Settings" = "Cài đặt cho quy tắc hiện tại";
+"Dashboard.ButtonTitle.TryItNow" = "Dùng thử ngay";
+"Dashboard.ConnectedInformation.MBS" = "Mb/s";
+"Dashboard.ConnectedInformation.Ms" = "ms";
+"Dashboard.ConnectedInformation.Ping" = "Ping";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.ConnectedInformation.PingMs" = "{ping} ms";
+"Dashboard.ConnectedInformation.Speed" = "Tốc độ";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.ConnectedInformation.SpeedKbps" = "{speed} Kb/s";
+"Dashboard.LimitExhausted.Button.Title" = "Nâng cấp ngay";
+"Dashboard.LimitExhausted.Description" = "Bạn đã dùng hết lưu lượng miễn phí. Lưu lượng sẽ được làm mới ở lần đặt lại tiếp theo, hoặc nâng cấp Premium để không có hạn mức lưu lượng.";
+"Dashboard.LimitExhausted.Title" = "Đã hết hạn mức lưu lượng";
+"Dashboard.Traffic.Available" = "Khả dụng";
+"Dashboard.Traffic.NextReset" = "Đặt lại sau";
+"Dashboard.Traffic.NextReset.Days" = "Ngày";
+"Dashboard.Traffic.NextReset.Today" = "Đặt lại hôm nay";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.Traffic.NextResetInDays" = "Đặt lại sau {count} {count, plural, other {ngày}}";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.Traffic.NextResetInHours" = "Đặt lại sau {count} {count, plural, other {giờ}}";
+"Dashboard.Traffic.Used" = "Đã dùng";
+"Dashboard.Welcome.Title" = "Chào mừng bạn đến với Duality VPN";
+
+// MARK: - Debug
+"Debug.appVersion" = "Phiên bản ứng dụng";
+"Debug.buildNumber" = "Số bản dựng";
+
+// MARK: - Errors
+"Errors.EmptySecureStorage" = "Không tìm thấy đối tượng trong bộ nhớ bảo mật";
+"Errors.EmptyServerList" = "Không tìm thấy máy chủ khả dụng";
+"Errors.NoVpnPrivacyPolicy" = "Không có chính sách quyền riêng tư VPN";
+"Errors.TrafficNotAvailable" = "Lưu lượng VPN không khả dụng";
+
+// MARK: - Fields
+"Fields.Email.Title" = "E-mail của bạn";
+"Fields.Password.Title" = "Mật khẩu của bạn";
+"Fields.Password_Confirm.Title" = "Nhập lại mật khẩu";
+
+// MARK: - FieldsErrors
+"FieldsErrors.Email.IsEmpty" = "Vui lòng nhập địa chỉ e-mail";
+"FieldsErrors.Email.RegexFailed" = "Vui lòng nhập e-mail hợp lệ";
+"FieldsErrors.Password.IsEmpty" = "Vui lòng nhập mật khẩu";
+"FieldsErrors.Password.PasswordsDontMatch" = "Mật khẩu không khớp";
+"FieldsErrors.Password.TooLong" = "Mật khẩu quá dài";
+"FieldsErrors.Password.TooLowPrivacy" = "Mật khẩu phải có ít nhất 8 ký tự";
+
+// MARK: - Menu
+"Menu.exit" = "Thoát";
+
+// MARK: - Navigation
+"Navigation.Back" = "Quay lại";
+
+// MARK: - Network
+"Network.CustomRouting.Description" = "Chọn lưu lượng nào đi qua VPN";
+"Network.CustomRouting.Title" = "Định tuyến tùy chỉnh";
+"Network.Routing.Description" = "Khi bật, lưu lượng đến các trang web và dịch vụ trong quốc gia hiện tại của bạn sẽ không đi qua VPN. Dịch vụ trong nước mở nhanh hơn, còn lưu lượng đến các quốc gia khác vẫn đi qua VPN.";
+"Network.Routing.Title" = "Không dùng VPN cho lưu lượng trong quốc gia hiện tại";
+"Network.title" = "Mạng";
+
+// MARK: - NetworkError
+"NetworkError.Title" = "Lỗi kết nối";
+"NetworkError.invalidResponse" = "Phản hồi máy chủ không hợp lệ";
+"NetworkError.noInternet" = "Không có kết nối internet.";
+"NetworkError.sslError" = "Lỗi kết nối máy chủ, vui lòng ngắt VPN";
+"NetworkError.timeout" = "Yêu cầu mất quá nhiều thời gian. Vui lòng kiểm tra kết nối internet và thử lại";
+"NetworkError.unauthorized" = "Chỉ người dùng đã đăng nhập mới dùng được tính năng này";
+"NetworkError.unknown" = "Đã có lỗi xảy ra";
+
+// MARK: - Notification
+"Notification.Message.Server_no_selected" = "Vui lòng chọn máy chủ";
+"Notification.Recommendation.Title" = "Chúng tôi đặc biệt khuyên bạn bật thông báo vì:";
+"Notification.Switch.Description" = "Nhận thông báo kịp thời về mức sử dụng lưu lượng, trạng thái kết nối và cảnh báo bảo mật quan trọng.";
+"Notification.Switch.Title" = "Luôn nắm rõ trạng thái\nlưu lượng của bạn";
+"Notification.Title" = "Duality VPN";
+
+// MARK: - Paywall
+"Paywall.CTA.Subscribe" = "Đăng ký";
+"Paywall.CTA.Trial" = "Dùng thử miễn phí";
+"Paywall.Feature.1" = "Máy chủ trên toàn thế giới";
+"Paywall.Feature.2" = "Không có hạn mức lưu lượng";
+/* %1$@ = maxDevices from plans.premium (marketing metadata, not backend-enforced). */
+"Paywall.Feature.3" = "Lên đến %1$@ thiết bị";
+"Paywall.Feature.4" = "Định tuyến thông minh theo quốc gia";
+"Paywall.Onboarding.Title" = "Nâng cấp lên Duality Premium";
+"Paywall.Plan.Monthly" = "Hàng tháng";
+"Paywall.Plan.PerMonth" = "mỗi tháng";
+"Paywall.Plan.PerYear" = "mỗi năm";
+/* Badge on the yearly plan. %1$@ = the saving against twelve monthly payments, formatted by the app (e.g. 45%). */
+"Paywall.Plan.Save" = "Tiết kiệm %1$@";
+"Paywall.Plan.Yearly" = "Hàng năm";
+"Paywall.Privacy" = "Chính sách quyền riêng tư";
+"Paywall.Renewal" = "Tự động gia hạn. Hủy bất cứ lúc nào trong Cài đặt.";
+"Paywall.Restore" = "Khôi phục giao dịch mua";
+"Paywall.Subtitle" = "Chọn gói. Hủy bất cứ lúc nào.";
+"Paywall.Terms" = "Điều khoản dịch vụ";
+"Paywall.TrafficOut.Title" = "Bạn đã dùng hết lưu lượng miễn phí";
+/* %1$@ = trial length from the store offer (e.g. 7 days), %2$@ = billed price of the product, %3$@ = Paywall.Plan.PerYear or Paywall.Plan.PerMonth. Empty when the product has no trial in this store. */
+"Paywall.Trial.Line" = "Miễn phí %1$@, sau đó %2$@ %3$@";
+
+// MARK: - PaywallBuilder
+/* Purchase button of the Adapty paywall when the selected plan has a free trial. %1$@ = trial length in days, from products.json (the paywall's plans share one length). The wording holds for 5 to 20 days in every locale. */
+"PaywallBuilder.CTA.Trial" = "Dùng thử miễn phí %1$@ ngày";
+
+// MARK: - PolicyAcceptance
+"PolicyAcceptance.Button.accept" = "Chấp nhận";
+"PolicyAcceptance.Error.description" = "Bạn cần chấp nhận tất cả chính sách để tiếp tục sử dụng dịch vụ.";
+"PolicyAcceptance.Error.title" = "Chính sách chưa được chấp nhận";
+"PolicyAcceptance.Success.subtitle" = "Cảm ơn bạn đã chấp nhận các chính sách của chúng tôi. Bạn có thể tiếp tục sử dụng dịch vụ.";
+"PolicyAcceptance.Success.title" = "Đã chấp nhận tất cả chính sách";
+"PolicyAcceptance.Vpn.Title" = "Chấp nhận chính sách quyền riêng tư VPN";
+
+// MARK: - RecoverAccount
+"RecoverAccount.Prompt" = "Nhập địa chỉ e-mail và chúng tôi sẽ gửi bạn liên kết để đặt lại mật khẩu";
+"RecoverAccount.Resend.Button" = "Gửi lại e-mail";
+"RecoverAccount.Resend.Prompt" = "Không nhận được e-mail?";
+"RecoverAccount.Success.Title" = "Chúng tôi sẽ gửi cho bạn liên kết để đổi mật khẩu.";
+"RecoverAccount.TitleButton" = "Đặt lại mật khẩu";
+"RecoverAccount.Welcome" = "Đặt lại mật khẩu";
+
+// MARK: - Referral
+/* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
+"Referral.Free.GB" = "%1$@ GB miễn phí";
+"Referral.Free.Title" = "Giới thiệu ứng dụng và nhận";
+"Referral.Invited.Title" = "Bạn đã mời";
+"Referral.QR.Description" = "Quét để giới thiệu bạn bè";
+"Referral.QR.GenerationFailed" = "Không tạo được mã QR";
+"Referral.QR.LinkCopied" = "Đã sao chép liên kết";
+"Referral.QR.ReferralLink" = "Liên kết giới thiệu của bạn";
+"Referral.QR.Share" = "Chia sẻ";
+"Referral.QR.Title" = "Chia sẻ mã QR";
+"Referral.QR.Unavailable" = "Mã QR không khả dụng";
+"Referral.Share.InvitationTitle" = "Lời mời dùng Duality VPN";
+"Referral.Share.ShareLink" = "Chia sẻ liên kết";
+"Referral.Share.ShareQR" = "Chia sẻ QR";
+"Referral.Share.Subject" = "Dùng thử Duality VPN";
+"Referral.Share.Title" = "Liên kết để chia sẻ";
+"Referral.Subtitle" = "Chia sẻ Duality VPN với bạn bè. Khi họ đăng ký, cả hai đều nhận được lưu lượng miễn phí.";
+"Referral.Title" = "Giới thiệu bạn bè";
+
+// MARK: - Router
+"Router.Computer" = "Router được thiết lập từ máy tính. Hãy gửi liên kết cho chính bạn và mở trên máy tính.";
+"Router.Description" = "Thiết lập VPN trên router một lần, mọi thiết bị trong nhà sẽ đi qua VPN, kể cả TV và máy chơi game.";
+"Router.OpenGuide" = "Mở hướng dẫn";
+"Router.SendLink" = "Gửi liên kết cho tôi";
+"Router.Supported" = "Hiện tại hỗ trợ router chạy OpenWrt.";
+"Router.Title" = "Thiết lập router";
+
+// MARK: - Routing
+"Routing.Custom_Routing.Tailor_VPN.Gift.description" = "Nếu bạn bật thông báo ngay bây giờ";
+/* %1$@ = free welcome gift GB from plans.free.welcomeGb (1). */
+"Routing.Custom_Routing.Tailor_VPN.Gift.title" = "Tặng %1$@ GB";
+"Routing.Custom_Routing.Tailor_VPN.Instantly.description" = "Nếu VPN đột ngột ngắt, bạn sẽ nhận được thông báo ngay";
+"Routing.Custom_Routing.Tailor_VPN.Instantly.title" = "Biết ngay khi có sự cố";
+"Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.description" = "Bạn luôn biết còn bao nhiêu lưu lượng";
+"Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.title" = "Theo dõi lưu lượng";
+"Routing.Custom_Routing.Tailor_VPN.Updates.description" = "Không bỏ lỡ bản vá bảo mật hay tính năng mới nào";
+"Routing.Custom_Routing.Tailor_VPN.Updates.title" = "Nhận cập nhật quan trọng";
+"Routing.Custom_Routing.create_new_rule" = "Tạo mới";
+"Routing.Custom_Routing.your_rules.bypass" = "Bỏ qua:";
+"Routing.Custom_Routing.your_rules.direction" = "Hướng:";
+"Routing.Custom_Routing.your_rules.main_server" = "Máy chủ chính:";
+"Routing.EmptyList" = "Danh sách trống";
+"Routing.EmptyState.Feature1.description" = "Bỏ qua VPN cho các quốc gia cụ thể để truy cập trực tiếp nội dung địa phương";
+"Routing.EmptyState.Feature1.title" = "Loại trừ quốc gia";
+"Routing.EmptyState.Feature2.description" = "Định tuyến quốc gia cụ thể qua máy chủ đã chọn để truy cập tối ưu";
+"Routing.EmptyState.Feature2.title" = "Định hướng lưu lượng";
+"Routing.EmptyState.Feature3.description" = "Tạo cấu hình định tuyến tùy chỉnh không giới hạn cho các nhu cầu khác nhau";
+"Routing.EmptyState.Feature3.title" = "Nhiều quy tắc";
+"Routing.EmptyState.Feature4.description" = "Quản lý cách lưu lượng VPN được định tuyến cho từng đích đến";
+"Routing.EmptyState.Feature4.title" = "Toàn quyền kiểm soát";
+"Routing.UnnamedRule" = "Quy tắc chưa đặt tên";
+"Routing.routing.title" = "Định tuyến";
+
+// MARK: - RoutingOnboarding
+"RoutingOnboarding.Button.Title" = "Tạo quy tắc mới";
+"RoutingOnboarding.DirectTraffic.Description" = "Đưa các tài nguyên trực tuyến yêu thích lại gần hơn bằng cách định tuyến qua quốc gia của bạn";
+"RoutingOnboarding.ExcludeCountries.Description" = "Lưu lượng nội địa từ các quốc gia đã chọn sẽ không đi qua đường hầm VPN";
+"RoutingOnboarding.ExcludeEverything.Description" = "Tùy chỉnh hướng nào sẽ dùng VPN";
+"RoutingOnboarding.ExcludeEverything.Title" = "Loại trừ mọi thứ";
+
+// MARK: - SelectedServer
+"SelectedServer.upgradeButton.title" = "Nâng cấp lên Premium";
+
+// MARK: - Settings
+"Settings.About_Section" = "Giới thiệu";
+"Settings.KillSwitch.Description" = "Chặn mọi lưu lượng ngoài VPN khi VPN đang bật, kể cả khi kết nối bị ngắt. Các thiết bị trong mạng cục bộ của bạn vẫn truy cập được.";
+"Settings.KillSwitch.SystemDescription" = "Android chỉ chặn lưu lượng ngoài VPN khi bạn bật \"VPN luôn bật\" và \"Chặn các kết nối không có VPN\" cho Duality VPN trong cài đặt VPN của hệ thống.";
+"Settings.KillSwitch.Title" = "Kill switch";
+"Settings.New" = "Mới";
+"Settings.Notifications" = "Thông báo";
+"Settings.PrivacyPolicy" = "Chính sách quyền riêng tư";
+"Settings.Profile_Section" = "Cài đặt hồ sơ";
+"Settings.RateUs" = "Đánh giá ứng dụng";
+"Settings.SelectServer" = "Chọn máy chủ";
+"Settings.Subscriptions" = "Gói đăng ký";
+"Settings.TermsOfService" = "Điều khoản dịch vụ";
+"Settings.Title" = "Cài đặt";
+
+// MARK: - SigIn
+"SigIn.Continue" = "Tiếp tục với";
+"SigIn.Or" = "Hoặc";
+
+// MARK: - SignIn
+"SignIn.ForgotPassword" = "Quên mật khẩu?";
+"SignIn.NoAccount.Prompt" = "Chưa có tài khoản?";
+"SignIn.NoAccount.SignUp" = "Đăng ký";
+"SignIn.TitleButton" = "Đăng nhập";
+"SignIn.Welcome" = "Chào mừng trở lại";
+"SignIn.Welcome.Subtitle" = "Hãy đăng nhập vào Duality VPN";
+
+// MARK: - SignUp
+"SignUp.Account.Prompt" = "Đã có tài khoản?";
+"SignUp.Account.SignIn" = "Đăng nhập";
+"SignUp.Registration.Bandwidth" = "Tôi đồng ý với %1$@: dữ liệu băng thông được thu thập để cải thiện dịch vụ và mạng.";
+"SignUp.Registration.BandwidthPolicy" = "Chính sách thu thập băng thông";
+"SignUp.Registration.Privacy" = "Tôi đồng ý với %1$@.";
+"SignUp.Registration.PrivacyPolicy" = "Chính sách quyền riêng tư";
+"SignUp.Registration.ToC" = "Tôi đồng ý với %1$@: tôi sẽ không vi phạm pháp luật của quốc gia nơi tôi sử dụng dịch vụ và sẽ thanh toán cho dịch vụ.";
+"SignUp.Registration.Welcome" = "Đăng ký";
+"SignUp.Subtitle" = "Tạo tài khoản để sử dụng Duality VPN.";
+"SignUp.TitleButton" = "Đăng ký";
+"SignUp.Welcome" = "Chào mừng";
+"SignUp.WithApple" = "Đăng ký bằng Apple";
+"SignUp.WithEmail" = "Đăng ký bằng e-mail";
+"SignUp.WithGoogle" = "Đăng ký bằng Google";
+
+// MARK: - Subscriptions
+"Subscriptions.Basic.description" = "Máy chủ trên toàn thế giới";
+"Subscriptions.Basic.description2" = "Tốc độ không giới hạn";
+"Subscriptions.Basic.description3" = "Giới hạn số người dùng trên mỗi máy chủ";
+"Subscriptions.Feature.NoLogs" = "Không lưu nhật ký";
+/* %1$@ = maxDevices from plans (marketing metadata, not backend-enforced). */
+"Subscriptions.Feature.UpTo" = "Lên đến %1$@ thiết bị";
+"Subscriptions.Free.ActiveUntil" = "Hoạt động đến:";
+"Subscriptions.Free.LifetimeSubscription" = "Gói trọn đời:";
+"Subscriptions.Free.RenewalDate" = "Ngày gia hạn:";
+"Subscriptions.Monthly.label" = "mỗi tháng";
+/* Basic monthly data grant. Paid tiers are unlimited (plans.basic bandwidthModel=unlimited). */
+"Subscriptions.Package.Unlimited" = "Không giới hạn";
+"Subscriptions.Premium.description" = "Tất cả tính năng của gói Basic";
+"Subscriptions.Premium.description3" = "Định tuyến GeoIP";
+"Subscriptions.PurchasePending" = "Giao dịch mua của bạn đang được xử lý. Gói sẽ được kích hoạt ngay khi thanh toán được xác nhận.";
+/* %1$@ = billed price of the selected subscription, %2$@ = Subscriptions.Monthly.label or Subscriptions.Yearly.label. */
+"Subscriptions.RenewalTerms" = "%1$@ %2$@, tự động gia hạn. Hủy bất cứ lúc nào trong Cài đặt.";
+"Subscriptions.Segment.monthly" = "Hàng tháng";
+"Subscriptions.Segment.yearly" = "Hàng năm";
+"Subscriptions.Subscriptions.title" = "Gói đăng ký";
+"Subscriptions.Yearly.label" = "mỗi năm";
+"Subscriptions.button.title" = "Mua";
+"Subscriptions.title" = "Gói";
+
+// MARK: - VPNError
+"VPNError.configurationVerificationFailed" = "Hiện không thể cung cấp dịch vụ do lỗi nội bộ.";
+"VPNError.explicitly_cancelled" = "Thao tác đã bị hủy.";
+"VPNError.file_writing_denied" = "Quyền ghi tệp bị từ chối.";
+
+// MARK: - WindowAction
+"WindowAction.close.noButton.title" = "Không";
+"WindowAction.close.title" = "Bạn có chắc muốn thoát Duality VPN? Kết nối VPN sẽ bị ngắt.";
+"WindowAction.close.yesButton.title" = "Có";
+
+// MARK: - subscription
+"subscription.error_invalid_product" = "Thông tin sản phẩm không hợp lệ.";
+/* Subscription error messages */
+"subscription.error_network" = "Đã xảy ra lỗi mạng. Vui lòng kiểm tra kết nối.";
+"subscription.error_payment_failed" = "Thanh toán thất bại. Vui lòng thử lại.";
+"subscription.error_product_fetch_failed" = "Không thể lấy thông tin sản phẩm.";
+"subscription.error_restore_purchases_failed" = "Không thể khôi phục các giao dịch mua trước đó.";
+"subscription.error_server" = "Đã xảy ra lỗi máy chủ. Vui lòng thử lại sau.";
+"subscription.error_validation_failed" = "Xác thực thất bại. Vui lòng kiểm tra thông tin.";

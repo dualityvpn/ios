@@ -1,0 +1,407 @@
+// Generated from el.json
+// Language: el
+// DO NOT EDIT - This file is auto-generated
+
+// MARK: - Account
+"Account.Change_Password" = "Αλλαγή κωδικού";
+"Account.DeleteAlert.Description" = "Θέλετε πραγματικά να διαγράψετε τον λογαριασμό σας;";
+"Account.DeleteAlert.Title" = "Διαγραφή λογαριασμού";
+"Account.Delete_Account" = "Διαγραφή λογαριασμού";
+"Account.LogoutAlert.Buttons.logout" = "Αποσύνδεση";
+"Account.LogoutAlert.Title" = "Αποσύνδεση από τον λογαριασμό;";
+"Account.NotVerified" = "Ο λογαριασμός δεν έχει επαληθευτεί";
+"Account.RestoreAlert.Title" = "Οι αγορές επαναφέρθηκαν με επιτυχία";
+"Account.Restore_Purchases" = "Επαναφορά αγορών";
+"Account.Subscription.Button.Premium" = "Δοκιμή Premium";
+"Account.Subscription.Description.NextReset" = "Επόμενη επαναφορά";
+"Account.Subscription.Description.Package" = "Πακέτο";
+"Account.Subscription.Description.Remaining" = "Υπόλοιπο";
+"Account.Subscription.Description.RenewalDate" = "Ημερομηνία ανανέωσης";
+"Account.Subscription.Description.Status" = "Κατάσταση";
+"Account.Subscription.Description.SubscriptionPlan" = "Πρόγραμμα συνδρομής";
+"Account.Subscription.SubscriptionType.Basic" = "Βασικό";
+"Account.Subscription.SubscriptionType.Free" = "Δωρεάν";
+"Account.Title" = "Ο λογαριασμός μου";
+"Account.Your_Current_Password" = "Τρέχων κωδικός";
+"Account.Your_New_Email" = "Νέο e-mail";
+
+// MARK: - Biometric
+"Biometric.buttonTitle.logout" = "Πλήρης αποσύνδεση";
+
+// MARK: - ChangeEmail
+"ChangeEmail.Alert.EmailHadChanged.title" = "Η διεύθυνση e-mail σας άλλαξε με επιτυχία";
+"ChangeEmail.Title" = "Αλλαγή e-mail";
+
+// MARK: - ChangeLanguage
+"ChangeLanguage.Arabic" = "Αραβικά";
+"ChangeLanguage.Armenian" = "Αρμενικά";
+"ChangeLanguage.English" = "Αγγλικά";
+"ChangeLanguage.French" = "Γαλλικά";
+"ChangeLanguage.German" = "Γερμανικά";
+"ChangeLanguage.Greek" = "Ελληνικά";
+"ChangeLanguage.Hindi" = "Χίντι";
+"ChangeLanguage.Indonesian" = "Ινδονησιακά";
+"ChangeLanguage.Italian" = "Ιταλικά";
+"ChangeLanguage.Japanese" = "Ιαπωνικά";
+"ChangeLanguage.Kazakh" = "Καζακικά";
+"ChangeLanguage.Kyrgyz" = "Κιργιζικά";
+"ChangeLanguage.Polish" = "Πολωνικά";
+"ChangeLanguage.Portuguese" = "Πορτογαλικά";
+"ChangeLanguage.RestartRequired.Message" = "Για να εφαρμοστεί η γλώσσα %@, η εφαρμογή χρειάζεται επανεκκίνηση. Επανεκκίνηση τώρα;";
+"ChangeLanguage.RestartRequired.RestartNow" = "Επανεκκίνηση τώρα";
+"ChangeLanguage.RestartRequired.Title" = "Απαιτείται επανεκκίνηση";
+"ChangeLanguage.Romanian" = "Ρουμανικά";
+"ChangeLanguage.Russian" = "Ρωσικά";
+"ChangeLanguage.Spanish" = "Ισπανικά";
+"ChangeLanguage.Title" = "Γλώσσα";
+"ChangeLanguage.Turkish" = "Τουρκικά";
+"ChangeLanguage.Ukrainian" = "Ουκρανικά";
+"ChangeLanguage.Uzbek" = "Ουζμπεκικά";
+"ChangeLanguage.Vietnamese" = "Βιετναμέζικα";
+
+// MARK: - ChangePassword
+"ChangePassword.Alert.PasswordHadChanged.title" = "Ο κωδικός σας άλλαξε με επιτυχία";
+"ChangePassword.NewPassword" = "Νέος κωδικός";
+"ChangePassword.RepeatPassword" = "Επαναλάβετε νέο κωδικό";
+"ChangePassword.Title" = "Αλλαγή κωδικού";
+
+// MARK: - ClientVersion
+"ClientVersion.alert.title" = "Αυτή η έκδοση της εφαρμογής είναι παλιά. \nΕνημερώστε την εφαρμογή.";
+
+// MARK: - Code
+"Code.Description" = "Κλειδί κουπονιού, κωδικός σύστασης από φίλο ή κωδικός προσφοράς: πληκτρολογήστε τον όπως τον λάβατε.";
+"Code.Error.ActiveSubscription" = "Έχετε ήδη ενεργή συνδρομή. Κρατήστε τον κωδικό: μπορείτε να τον εξαργυρώσετε όταν λήξει η τρέχουσα συνδρομή σας.";
+"Code.Error.AlreadyRedeemed" = "Αυτός ο κωδικός έχει ήδη εξαργυρωθεί.";
+"Code.Error.AlreadyUsed" = "Ο λογαριασμός σας έχει ήδη λάβει αυτό το μπόνους.";
+"Code.Error.Expired" = "Αυτός ο κωδικός έχει λήξει ή έχει εξαντλήσει τις χρήσεις του.";
+"Code.Error.NotFound" = "Δεν βρήκαμε αυτόν τον κωδικό. Ελέγξτε τον και δοκιμάστε ξανά.";
+"Code.Error.OwnCode" = "Αυτός είναι ο δικός σας κωδικός σύστασης. Μοιραστείτε τον με φίλους.";
+"Code.Error.TooManyAttempts" = "Πάρα πολλές προσπάθειες. Δοκιμάστε ξανά αργότερα.";
+"Code.Error.Unavailable" = "Αυτός ο κωδικός δεν μπορεί να εξαργυρωθεί αυτή τη στιγμή. Παραμένει έγκυρος: επικοινωνήστε με την υποστήριξη και θα σας βοηθήσουμε.";
+"Code.Error.UnlimitedTraffic" = "Το πρόγραμμά σας έχει ήδη απεριόριστη κίνηση, οπότε αυτός ο κωδικός δεν προσθέτει κάτι.";
+"Code.Placeholder" = "Ο κωδικός σας";
+"Code.Redeem" = "Εξαργύρωση";
+"Code.Referral.Applied" = "Ο κωδικός εφαρμόστηκε. Η επιπλέον κίνηση προστέθηκε στον λογαριασμό σας.";
+"Code.Title" = "Εισαγωγή κωδικού";
+/* Answer to a redeemed voucher key. %1$@ = the plan's name (Common.Premium or Account.Subscription.SubscriptionType.Basic), %2$@ = the access_until date, formatted by the app. */
+"Code.Voucher.Redeemed" = "Ο κωδικός εξαργυρώθηκε: %1$@ έως %2$@.";
+
+// MARK: - Common
+"Common.Apple" = "Apple";
+"Common.Cancel" = "Ακύρωση";
+"Common.Connected" = "Συνδεδεμένο";
+"Common.Continue" = "Συνέχεια";
+"Common.Decline" = "Απόρριψη";
+"Common.Delete" = "Διαγραφή";
+"Common.Disconnected" = "Αποσυνδεδεμένο";
+"Common.Done" = "Τέλος";
+"Common.Email" = "E-mail";
+"Common.GB" = "GB";
+"Common.Google" = "Google";
+"Common.MB" = "MB";
+"Common.Premium" = "Premium";
+"Common.Retry" = "Επανάληψη";
+"Common.Update" = "Ενημέρωση";
+
+// MARK: - CustomRouting
+"CustomRouting.FirstStep.Description" = "Συνιστούμε να συμπληρώνετε τα πεδία βήμα προς βήμα κατά τη δημιουργία κανόνα — ξεκινήστε με το όνομα και τον κύριο διακομιστή και συνεχίστε σταδιακά";
+"CustomRouting.FirstStep.Title" = "Βήμα προς βήμα";
+"CustomRouting.addAnotherButton.title" = "Προσθήκη ακόμη ενός";
+"CustomRouting.allcountry" = "Όλες οι χώρες";
+"CustomRouting.bypass.description" = "Επιλέξτε χώρες των οποίων η κίνηση δεν θα δρομολογηθεί μέσω VPN";
+"CustomRouting.bypass.title" = "Παράκαμψη";
+"CustomRouting.createButton.title" = "Δημιουργία";
+"CustomRouting.direction.description" = "Με τη λειτουργία «Κατεύθυνση», μπορείτε να επιλέξετε συγκεκριμένες χώρες και διακομιστές για τη δρομολόγησή τους";
+"CustomRouting.direction.title" = "Κατεύθυνση";
+"CustomRouting.direction.toast.description" = "Δημιουργήστε δικούς σας κανόνες: επιλέξτε χώρα και διακομιστή για αυτήν";
+"CustomRouting.exclusion.toast.description" = "Με τη λειτουργία «Παράκαμψη», μπορείτε να επιλέξετε χώρες των οποίων η κίνηση θα παρακάμψει το VPN και θα πάει απευθείας";
+"CustomRouting.mainServer.description" = "Επιλέξτε τον κύριο διακομιστή";
+"CustomRouting.mainServer.excludeAll.title" = "Εξαίρεση όλων";
+"CustomRouting.mainServer.title" = "Κύριος διακομιστής";
+"CustomRouting.mainServer.toast.description" = "Από τον κύριο διακομιστή περνούν τα δεδομένα σας από προεπιλογή.";
+"CustomRouting.name.placeholder" = "Εισαγάγετε όνομα κανόνα";
+"CustomRouting.name.title" = "Όνομα";
+"CustomRouting.rule" = "Κανόνας";
+"CustomRouting.saveButton.title" = "Αποθήκευση αλλαγών";
+"CustomRouting.selectedCountry" = "Επιλέξτε χώρα";
+"CustomRouting.selectedServer" = "Επιλέξτε διακομιστή";
+"CustomRouting.settings.Button" = "Ρυθμίσεις";
+"CustomRouting.title" = "Δημιουργία κανόνα";
+
+// MARK: - Dashboard
+"Dashboard.ButtonTitle.Change" = "Αλλαγή";
+"Dashboard.ButtonTitle.Connect" = "Σύνδεση";
+"Dashboard.ButtonTitle.Connecting" = "Σύνδεση…";
+"Dashboard.ButtonTitle.Disconnect" = "Αποσύνδεση";
+"Dashboard.ButtonTitle.Disconnecting" = "Αποσύνδεση…";
+"Dashboard.ButtonTitle.Settings" = "Ρυθμίσεις του τρέχοντος κανόνα";
+"Dashboard.ButtonTitle.TryItNow" = "Δοκιμάστε";
+"Dashboard.ConnectedInformation.MBS" = "Mb/s";
+"Dashboard.ConnectedInformation.Ms" = "ms";
+"Dashboard.ConnectedInformation.Ping" = "Ping";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.ConnectedInformation.PingMs" = "{ping} ms";
+"Dashboard.ConnectedInformation.Speed" = "Ταχύτητα";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.ConnectedInformation.SpeedKbps" = "{speed} Kb/s";
+"Dashboard.LimitExhausted.Button.Title" = "Αναβάθμιση σε Premium";
+"Dashboard.LimitExhausted.Description" = "Η δωρεάν κίνηση εξαντλήθηκε. Θα ανανεωθεί στην επόμενη επαναφορά, ή αποκτήστε Premium χωρίς όριο κίνησης.";
+"Dashboard.LimitExhausted.Title" = "Το όριο εξαντλήθηκε";
+"Dashboard.Traffic.Available" = "Διαθέσιμα";
+"Dashboard.Traffic.NextReset" = "Επόμενη επαναφορά σε";
+"Dashboard.Traffic.NextReset.Days" = "ημέρες";
+"Dashboard.Traffic.NextReset.Today" = "Επόμενη επαναφορά σήμερα";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.Traffic.NextResetInDays" = "Επόμενη επαναφορά σε {count} {count, plural, one {ημέρα} other {ημέρες}}";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.Traffic.NextResetInHours" = "Επόμενη επαναφορά σε {count} {count, plural, one {ώρα} other {ώρες}}";
+"Dashboard.Traffic.Used" = "Χρησιμοποιήθηκε";
+"Dashboard.Welcome.Title" = "Καλώς ήρθατε στο Duality VPN";
+
+// MARK: - Debug
+"Debug.appVersion" = "Έκδοση εφαρμογής";
+"Debug.buildNumber" = "Αριθμός build";
+
+// MARK: - Errors
+"Errors.EmptySecureStorage" = "Το αντικείμενο δεν βρέθηκε στον ασφαλή χώρο αποθήκευσης";
+"Errors.EmptyServerList" = "Δεν βρέθηκαν διαθέσιμοι διακομιστές";
+"Errors.NoVpnPrivacyPolicy" = "Δεν υπάρχει πολιτική απορρήτου VPN";
+"Errors.TrafficNotAvailable" = "Η κίνηση VPN δεν είναι διαθέσιμη";
+
+// MARK: - Fields
+"Fields.Email.Title" = "Το e-mail σας";
+"Fields.Password.Title" = "Ο κωδικός σας";
+"Fields.Password_Confirm.Title" = "Επαναλάβετε τον κωδικό";
+
+// MARK: - FieldsErrors
+"FieldsErrors.Email.IsEmpty" = "Το e-mail δεν μπορεί να είναι κενό";
+"FieldsErrors.Email.RegexFailed" = "Εισαγάγετε έγκυρη διεύθυνση e-mail";
+"FieldsErrors.Password.IsEmpty" = "Ο κωδικός δεν μπορεί να είναι κενός";
+"FieldsErrors.Password.PasswordsDontMatch" = "Οι κωδικοί δεν ταιριάζουν";
+"FieldsErrors.Password.TooLong" = "Ο κωδικός είναι πολύ μεγάλος";
+"FieldsErrors.Password.TooLowPrivacy" = "Ο κωδικός πρέπει να έχει τουλάχιστον 8 χαρακτήρες";
+
+// MARK: - Menu
+"Menu.exit" = "Έξοδος";
+
+// MARK: - Navigation
+"Navigation.Back" = "Πίσω";
+
+// MARK: - Network
+"Network.CustomRouting.Description" = "Επιλέξτε ποια κίνηση περνά από το VPN";
+"Network.CustomRouting.Title" = "Προσαρμοσμένη δρομολόγηση";
+"Network.Routing.Description" = "Όταν είναι ενεργό, η κίνηση εντός της χώρας όπου βρίσκεστε πηγαίνει απευθείας, χωρίς VPN. Οι τοπικές υπηρεσίες ανοίγουν πιο γρήγορα, ενώ η διεθνής κίνηση συνεχίζει να προστατεύεται από το VPN.";
+"Network.Routing.Title" = "Χωρίς VPN για την κίνηση εντός της χώρας μου";
+"Network.title" = "Δίκτυο";
+
+// MARK: - NetworkError
+"NetworkError.Title" = "Σφάλμα σύνδεσης";
+"NetworkError.invalidResponse" = "Μη έγκυρη απόκριση διακομιστή";
+"NetworkError.noInternet" = "Δεν υπάρχει σύνδεση στο διαδίκτυο.";
+"NetworkError.sslError" = "Σφάλμα σύνδεσης με τον διακομιστή. Απενεργοποιήστε το VPN";
+"NetworkError.timeout" = "Το αίτημα διήρκεσε πολύ. Ελέγξτε τη σύνδεσή σας και προσπαθήστε ξανά";
+"NetworkError.unauthorized" = "Η λειτουργία είναι διαθέσιμη μόνο σε συνδεδεμένους χρήστες";
+"NetworkError.unknown" = "Κάτι πήγε στραβά";
+
+// MARK: - Notification
+"Notification.Message.Server_no_selected" = "Παρακαλώ επιλέξτε διακομιστή";
+"Notification.Recommendation.Title" = "Σας συνιστούμε ανεπιφύλακτα να ενεργοποιήσετε τις ειδοποιήσεις επειδή:";
+"Notification.Switch.Description" = "Ειδοποιήσεις για τη χρήση κίνησης, την κατάσταση σύνδεσης και σημαντικά θέματα ασφαλείας.";
+"Notification.Switch.Title" = "Μείνετε ενήμεροι για την\nκατάσταση της κίνησής σας";
+"Notification.Title" = "Duality VPN";
+
+// MARK: - Paywall
+"Paywall.CTA.Subscribe" = "Συνδρομή";
+"Paywall.CTA.Trial" = "Δοκιμάστε δωρεάν";
+"Paywall.Feature.1" = "Διακομιστές σε όλο τον κόσμο";
+"Paywall.Feature.2" = "Χωρίς όριο κίνησης";
+/* %1$@ = maxDevices from plans.premium (marketing metadata, not backend-enforced). */
+"Paywall.Feature.3" = "Έως %1$@ συσκευές";
+"Paywall.Feature.4" = "Έξυπνη δρομολόγηση ανά χώρα";
+"Paywall.Onboarding.Title" = "Αποκτήστε το Duality Premium";
+"Paywall.Plan.Monthly" = "Μηνιαίο";
+"Paywall.Plan.PerMonth" = "ανά μήνα";
+"Paywall.Plan.PerYear" = "ανά έτος";
+/* Badge on the yearly plan. %1$@ = the saving against twelve monthly payments, formatted by the app (e.g. 45%). */
+"Paywall.Plan.Save" = "Εξοικονόμηση %1$@";
+"Paywall.Plan.Yearly" = "Ετήσιο";
+"Paywall.Privacy" = "Πολιτική απορρήτου";
+"Paywall.Renewal" = "Ανανεώνεται αυτόματα. Ακυρώστε οποτεδήποτε από τις Ρυθμίσεις.";
+"Paywall.Restore" = "Επαναφορά αγορών";
+"Paywall.Subtitle" = "Επιλέξτε πρόγραμμα. Ακυρώστε οποτεδήποτε.";
+"Paywall.Terms" = "Όροι χρήσης";
+"Paywall.TrafficOut.Title" = "Η δωρεάν κίνηση εξαντλήθηκε";
+/* %1$@ = trial length from the store offer (e.g. 7 days), %2$@ = billed price of the product, %3$@ = Paywall.Plan.PerYear or Paywall.Plan.PerMonth. Empty when the product has no trial in this store. */
+"Paywall.Trial.Line" = "%1$@ δωρεάν, μετά %2$@ %3$@";
+
+// MARK: - PaywallBuilder
+/* Purchase button of the Adapty paywall when the selected plan has a free trial. %1$@ = trial length in days, from products.json (the paywall's plans share one length). The wording holds for 5 to 20 days in every locale. */
+"PaywallBuilder.CTA.Trial" = "%1$@ ημέρες δωρεάν";
+
+// MARK: - PolicyAcceptance
+"PolicyAcceptance.Button.accept" = "Αποδοχή";
+"PolicyAcceptance.Error.description" = "Πρέπει να αποδεχτείτε όλες τις πολιτικές για να συνεχίσετε.";
+"PolicyAcceptance.Error.title" = "Οι πολιτικές δεν έγιναν αποδεκτές";
+"PolicyAcceptance.Success.subtitle" = "Ευχαριστούμε. Μπορείτε να συνεχίσετε να χρησιμοποιείτε την υπηρεσία.";
+"PolicyAcceptance.Success.title" = "Όλες οι πολιτικές έγιναν αποδεκτές";
+"PolicyAcceptance.Vpn.Title" = "Αποδοχή πολιτικής απορρήτου VPN";
+
+// MARK: - RecoverAccount
+"RecoverAccount.Prompt" = "Εισαγάγετε τη διεύθυνση e-mail σας και θα σας στείλουμε σύνδεσμο για επαναφορά του κωδικού σας";
+"RecoverAccount.Resend.Button" = "Επαναποστολή e-mail";
+"RecoverAccount.Resend.Prompt" = "Δεν λάβατε το e-mail;";
+"RecoverAccount.Success.Title" = "Θα σας στείλουμε σύνδεσμο όπου μπορείτε να αλλάξετε τον κωδικό σας.";
+"RecoverAccount.TitleButton" = "Επαναφορά κωδικού";
+"RecoverAccount.Welcome" = "Επαναφορά κωδικού";
+
+// MARK: - Referral
+/* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
+"Referral.Free.GB" = "%1$@ GB δωρεάν";
+"Referral.Free.Title" = "Συστήστε την εφαρμογή και κερδίστε";
+"Referral.Invited.Title" = "Έχετε προσκαλέσει";
+"Referral.QR.Description" = "Σαρώστε για πρόσκληση φίλου";
+"Referral.QR.GenerationFailed" = "Αποτυχία δημιουργίας κωδικού QR";
+"Referral.QR.LinkCopied" = "Ο σύνδεσμος αντιγράφηκε";
+"Referral.QR.ReferralLink" = "Ο σύνδεσμος πρόσκλησής σας";
+"Referral.QR.Share" = "Κοινοποίηση";
+"Referral.QR.Title" = "Κοινοποίηση κωδικού QR";
+"Referral.QR.Unavailable" = "Ο κωδικός QR δεν είναι διαθέσιμος";
+"Referral.Share.InvitationTitle" = "Πρόσκληση στο Duality VPN";
+"Referral.Share.ShareLink" = "Κοινοποίηση συνδέσμου";
+"Referral.Share.ShareQR" = "Κοινοποίηση QR";
+"Referral.Share.Subject" = "Δοκιμάστε το Duality VPN";
+"Referral.Share.Title" = "Σύνδεσμοι για κοινή χρήση";
+"Referral.Subtitle" = "Μοιραστείτε το Duality VPN με φίλους και θα λάβετε δωρεάν κίνηση και οι δύο όταν εγγραφούν.";
+"Referral.Title" = "Πρόσκληση φίλου";
+
+// MARK: - Router
+"Router.Computer" = "Το router ρυθμίζεται από υπολογιστή. Στείλτε στον εαυτό σας τον σύνδεσμο και ανοίξτε τον εκεί.";
+"Router.Description" = "Ρυθμίστε το VPN μία φορά στο router σας και όλες οι συσκευές του σπιτιού θα το χρησιμοποιούν, μαζί με τις τηλεοράσεις και τις κονσόλες παιχνιδιών.";
+"Router.OpenGuide" = "Άνοιγμα οδηγού";
+"Router.SendLink" = "Αποστολή συνδέσμου στον εαυτό μου";
+"Router.Supported" = "Προς το παρόν λειτουργεί με routers που έχουν OpenWrt.";
+"Router.Title" = "Ρύθμιση router";
+
+// MARK: - Routing
+"Routing.Custom_Routing.Tailor_VPN.Gift.description" = "Αν ενεργοποιήσετε τις ειδοποιήσεις τώρα";
+/* %1$@ = free welcome gift GB from plans.free.welcomeGb (1). */
+"Routing.Custom_Routing.Tailor_VPN.Gift.title" = "%1$@ GB δώρο";
+"Routing.Custom_Routing.Tailor_VPN.Instantly.description" = "Αν το VPN αποσυνδεθεί ξαφνικά, θα λάβετε άμεση ειδοποίηση";
+"Routing.Custom_Routing.Tailor_VPN.Instantly.title" = "Άμεση ειδοποίηση για διακοπές";
+"Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.description" = "Θα γνωρίζετε πάντα πόση κίνηση απομένει";
+"Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.title" = "Παρακολούθηση κίνησης";
+"Routing.Custom_Routing.Tailor_VPN.Updates.description" = "Δεν θα χάσετε ενημερώσεις ασφαλείας ή νέες λειτουργίες";
+"Routing.Custom_Routing.Tailor_VPN.Updates.title" = "Λάβετε κρίσιμες ενημερώσεις";
+"Routing.Custom_Routing.create_new_rule" = "Δημιουργία νέου";
+"Routing.Custom_Routing.your_rules.bypass" = "Παράκαμψη:";
+"Routing.Custom_Routing.your_rules.direction" = "Κατεύθυνση:";
+"Routing.Custom_Routing.your_rules.main_server" = "Κύριος διακομιστής:";
+"Routing.EmptyList" = "Η λίστα είναι κενή";
+"Routing.EmptyState.Feature1.description" = "Η κίνηση προς επιλεγμένες χώρες πηγαίνει απευθείας, χωρίς VPN";
+"Routing.EmptyState.Feature1.title" = "Εξαίρεση χωρών";
+"Routing.EmptyState.Feature2.description" = "Η κίνηση προς επιλεγμένες χώρες περνά από διακομιστές της επιλογής σας";
+"Routing.EmptyState.Feature2.title" = "Κατεύθυνση κίνησης";
+"Routing.EmptyState.Feature3.description" = "Δημιουργήστε όσους κανόνες χρειάζεστε για διαφορετικές ανάγκες";
+"Routing.EmptyState.Feature3.title" = "Πολλαπλοί κανόνες";
+"Routing.EmptyState.Feature4.description" = "Διαχειριστείτε πώς δρομολογείται η κίνηση VPN για κάθε προορισμό";
+"Routing.EmptyState.Feature4.title" = "Πλήρης έλεγχος";
+"Routing.UnnamedRule" = "Κανόνας χωρίς όνομα";
+"Routing.routing.title" = "Δρομολόγηση";
+
+// MARK: - RoutingOnboarding
+"RoutingOnboarding.Button.Title" = "Δημιουργία νέου κανόνα";
+"RoutingOnboarding.DirectTraffic.Description" = "Κατευθύνετε την κίνηση προς τους αγαπημένους σας ιστότοπους μέσω της χώρας σας";
+"RoutingOnboarding.ExcludeCountries.Description" = "Η τοπική κίνηση από επιλεγμένες χώρες θα περνά έξω από τη σήραγγα VPN";
+"RoutingOnboarding.ExcludeEverything.Description" = "Προσαρμόστε ποιες κατευθύνσεις χρησιμοποιούν VPN";
+"RoutingOnboarding.ExcludeEverything.Title" = "Εξαίρεση όλων";
+
+// MARK: - SelectedServer
+"SelectedServer.upgradeButton.title" = "Αναβάθμιση σε Premium";
+
+// MARK: - Settings
+"Settings.About_Section" = "Σχετικά";
+"Settings.KillSwitch.Description" = "Μπλοκάρει όλη την κίνηση εκτός VPN όσο το VPN είναι ενεργό, ακόμη κι αν η σύνδεση διακοπεί. Οι συσκευές του τοπικού σας δικτύου παραμένουν προσβάσιμες.";
+"Settings.KillSwitch.SystemDescription" = "Το Android μπλοκάρει την κίνηση εκτός VPN μόνο αν ενεργοποιήσετε τα «VPN μόνιμα ενεργό» και «Αποκλεισμός συνδέσεων χωρίς VPN» για το Duality VPN στις ρυθμίσεις VPN του συστήματος.";
+"Settings.KillSwitch.Title" = "Kill switch";
+"Settings.New" = "Νέο";
+"Settings.Notifications" = "Ειδοποιήσεις";
+"Settings.PrivacyPolicy" = "Πολιτική απορρήτου";
+"Settings.Profile_Section" = "Ρυθμίσεις προφίλ";
+"Settings.RateUs" = "Αξιολογήστε μας";
+"Settings.SelectServer" = "Επιλέξτε διακομιστή";
+"Settings.Subscriptions" = "Συνδρομές";
+"Settings.TermsOfService" = "Όροι χρήσης";
+"Settings.Title" = "Ρυθμίσεις";
+
+// MARK: - SigIn
+"SigIn.Continue" = "Συνεχίστε με";
+"SigIn.Or" = "Ή";
+
+// MARK: - SignIn
+"SignIn.ForgotPassword" = "Ξεχάσατε τον κωδικό;";
+"SignIn.NoAccount.Prompt" = "Δεν έχετε λογαριασμό;";
+"SignIn.NoAccount.SignUp" = "Εγγραφή";
+"SignIn.TitleButton" = "Σύνδεση";
+"SignIn.Welcome" = "Καλώς ήρθατε ξανά";
+"SignIn.Welcome.Subtitle" = "Συνδεθείτε στο Duality VPN";
+
+// MARK: - SignUp
+"SignUp.Account.Prompt" = "Έχετε ήδη λογαριασμό;";
+"SignUp.Account.SignIn" = "Σύνδεση";
+"SignUp.Registration.Bandwidth" = "Αποδέχομαι την %1$@: τα δεδομένα εύρους ζώνης συλλέγονται για τη βελτίωση της υπηρεσίας και του δικτύου.";
+"SignUp.Registration.BandwidthPolicy" = "Πολιτική συλλογής εύρους ζώνης";
+"SignUp.Registration.Privacy" = "Αποδέχομαι την %1$@.";
+"SignUp.Registration.PrivacyPolicy" = "Πολιτική απορρήτου";
+"SignUp.Registration.ToC" = "Αποδέχομαι το έγγραφο «%1$@»: δεν θα παραβιάζω τους νόμους της χώρας όπου χρησιμοποιώ την υπηρεσία και θα πληρώνω για αυτήν.";
+"SignUp.Registration.Welcome" = "Εγγραφή";
+"SignUp.Subtitle" = "Δημιουργήστε λογαριασμό για να χρησιμοποιήσετε το Duality VPN.";
+"SignUp.TitleButton" = "Εγγραφή";
+"SignUp.Welcome" = "Καλώς ήρθατε";
+"SignUp.WithApple" = "Εγγραφή με Apple";
+"SignUp.WithEmail" = "Εγγραφή με e-mail";
+"SignUp.WithGoogle" = "Εγγραφή με Google";
+
+// MARK: - Subscriptions
+"Subscriptions.Basic.description" = "Διακομιστές σε όλο τον κόσμο";
+"Subscriptions.Basic.description2" = "Απεριόριστη ταχύτητα";
+"Subscriptions.Basic.description3" = "Περιορισμένος αριθμός χρηστών σε 1 διακομιστή";
+"Subscriptions.Feature.NoLogs" = "Χωρίς αρχεία καταγραφής";
+/* %1$@ = maxDevices from plans (marketing metadata, not backend-enforced). */
+"Subscriptions.Feature.UpTo" = "Έως %1$@ συσκευές";
+"Subscriptions.Free.ActiveUntil" = "Ενεργό έως:";
+"Subscriptions.Free.LifetimeSubscription" = "Συνδρομή εφ' όρου ζωής:";
+"Subscriptions.Free.RenewalDate" = "Ημερομηνία ανανέωσης:";
+"Subscriptions.Monthly.label" = "ανά μήνα";
+/* Basic monthly data grant. Paid tiers are unlimited (plans.basic bandwidthModel=unlimited). */
+"Subscriptions.Package.Unlimited" = "Απεριόριστο";
+"Subscriptions.Premium.description" = "Όλα όσα έχει το Βασικό";
+"Subscriptions.Premium.description3" = "Δρομολόγηση GeoIP";
+"Subscriptions.PurchasePending" = "Η αγορά σας βρίσκεται σε επεξεργασία. Θα ενεργοποιηθεί μόλις επιβεβαιωθεί η πληρωμή.";
+/* %1$@ = billed price of the selected subscription, %2$@ = Subscriptions.Monthly.label or Subscriptions.Yearly.label. */
+"Subscriptions.RenewalTerms" = "%1$@ %2$@, ανανεώνεται αυτόματα. Ακυρώστε οποτεδήποτε από τις Ρυθμίσεις.";
+"Subscriptions.Segment.monthly" = "Μηνιαίο";
+"Subscriptions.Segment.yearly" = "Ετήσιο";
+"Subscriptions.Subscriptions.title" = "Συνδρομή";
+"Subscriptions.Yearly.label" = "ανά έτος";
+"Subscriptions.button.title" = "Αγορά";
+"Subscriptions.title" = "Προγράμματα";
+
+// MARK: - VPNError
+"VPNError.configurationVerificationFailed" = "Η υπηρεσία δεν είναι διαθέσιμη προσωρινά λόγω εσωτερικού σφάλματος.";
+"VPNError.explicitly_cancelled" = "Η λειτουργία ακυρώθηκε.";
+"VPNError.file_writing_denied" = "Η άδεια εγγραφής αρχείου απορρίφθηκε.";
+
+// MARK: - WindowAction
+"WindowAction.close.noButton.title" = "Όχι";
+"WindowAction.close.title" = "Θέλετε πραγματικά να βγείτε από το Duality VPN; Η σύνδεση VPN θα τερματιστεί.";
+"WindowAction.close.yesButton.title" = "Ναι";
+
+// MARK: - subscription
+"subscription.error_invalid_product" = "Οι πληροφορίες προϊόντος δεν είναι έγκυρες.";
+/* Subscription error messages */
+"subscription.error_network" = "Παρουσιάστηκε σφάλμα δικτύου. Ελέγξτε τη σύνδεσή σας.";
+"subscription.error_payment_failed" = "Η πληρωμή απέτυχε. Παρακαλώ προσπαθήστε ξανά.";
+"subscription.error_product_fetch_failed" = "Δεν είναι δυνατή η λήψη πληροφοριών προϊόντος.";
+"subscription.error_restore_purchases_failed" = "Αποτυχία επαναφοράς προηγούμενων αγορών.";
+"subscription.error_server" = "Παρουσιάστηκε σφάλμα διακομιστή. Παρακαλώ προσπαθήστε αργότερα.";
+"subscription.error_validation_failed" = "Η επικύρωση απέτυχε. Επαληθεύστε τα στοιχεία σας.";

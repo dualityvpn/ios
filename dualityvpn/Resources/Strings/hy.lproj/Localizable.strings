@@ -1,0 +1,407 @@
+// Generated from hy.json
+// Language: hy
+// DO NOT EDIT - This file is auto-generated
+
+// MARK: - Account
+"Account.Change_Password" = "Փոխել գաղտնաբառը";
+"Account.DeleteAlert.Description" = "Իսկապե՞ս ցանկանում եք ջնջել ձեր հաշիվը։";
+"Account.DeleteAlert.Title" = "Ջնջել հաշիվը";
+"Account.Delete_Account" = "Ջնջել հաշիվը";
+"Account.LogoutAlert.Buttons.logout" = "Դուրս գալ";
+"Account.LogoutAlert.Title" = "Դուրս գա՞լ հաշվից";
+"Account.NotVerified" = "Հաշիվը հաստատված չէ";
+"Account.RestoreAlert.Title" = "Գնումները հաջողությամբ վերականգնվել են";
+"Account.Restore_Purchases" = "Վերականգնել գնումները";
+"Account.Subscription.Button.Premium" = "Փորձել Premium";
+"Account.Subscription.Description.NextReset" = "Հաջորդ թարմացում";
+"Account.Subscription.Description.Package" = "Փաթեթ";
+"Account.Subscription.Description.Remaining" = "Մնացորդ";
+"Account.Subscription.Description.RenewalDate" = "Թարմացման ամսաթիվ";
+"Account.Subscription.Description.Status" = "Կարգավիճակ";
+"Account.Subscription.Description.SubscriptionPlan" = "Բաժանորդագրության պլան";
+"Account.Subscription.SubscriptionType.Basic" = "Հիմնական";
+"Account.Subscription.SubscriptionType.Free" = "Անվճար";
+"Account.Title" = "Իմ հաշիվը";
+"Account.Your_Current_Password" = "Ձեր ընթացիկ գաղտնաբառը";
+"Account.Your_New_Email" = "Ձեր նոր էլ. փոստը";
+
+// MARK: - Biometric
+"Biometric.buttonTitle.logout" = "Ամբողջովին դուրս գալ";
+
+// MARK: - ChangeEmail
+"ChangeEmail.Alert.EmailHadChanged.title" = "Ձեր էլ. փոստի հասցեն հաջողությամբ փոխվել է";
+"ChangeEmail.Title" = "Փոխել էլ. փոստը";
+
+// MARK: - ChangeLanguage
+"ChangeLanguage.Arabic" = "Արաբերեն";
+"ChangeLanguage.Armenian" = "Հայերեն";
+"ChangeLanguage.English" = "Անգլերեն";
+"ChangeLanguage.French" = "Ֆրանսերեն";
+"ChangeLanguage.German" = "Գերմաներեն";
+"ChangeLanguage.Greek" = "Հունարեն";
+"ChangeLanguage.Hindi" = "Հինդի";
+"ChangeLanguage.Indonesian" = "Ինդոնեզերեն";
+"ChangeLanguage.Italian" = "Իտալերեն";
+"ChangeLanguage.Japanese" = "Ճապոներեն";
+"ChangeLanguage.Kazakh" = "Ղազախերեն";
+"ChangeLanguage.Kyrgyz" = "Ղրղզերեն";
+"ChangeLanguage.Polish" = "Լեհերեն";
+"ChangeLanguage.Portuguese" = "Պորտուգալերեն";
+"ChangeLanguage.RestartRequired.Message" = "%@ լեզուն կիրառելու համար անհրաժեշտ է վերագործարկել հավելվածը։ Վերագործարկե՞լ հիմա։";
+"ChangeLanguage.RestartRequired.RestartNow" = "Վերագործարկել հիմա";
+"ChangeLanguage.RestartRequired.Title" = "Անհրաժեշտ է վերագործարկում";
+"ChangeLanguage.Romanian" = "Ռումիներեն";
+"ChangeLanguage.Russian" = "Ռուսերեն";
+"ChangeLanguage.Spanish" = "Իսպաներեն";
+"ChangeLanguage.Title" = "Լեզու";
+"ChangeLanguage.Turkish" = "Թուրքերեն";
+"ChangeLanguage.Ukrainian" = "Ուկրաիներեն";
+"ChangeLanguage.Uzbek" = "Ուզբեկերեն";
+"ChangeLanguage.Vietnamese" = "Վիետնամերեն";
+
+// MARK: - ChangePassword
+"ChangePassword.Alert.PasswordHadChanged.title" = "Ձեր գաղտնաբառը հաջողությամբ փոխվել է";
+"ChangePassword.NewPassword" = "Նոր գաղտնաբառ";
+"ChangePassword.RepeatPassword" = "Կրկնեք նոր գաղտնաբառը";
+"ChangePassword.Title" = "Փոխել գաղտնաբառը";
+
+// MARK: - ClientVersion
+"ClientVersion.alert.title" = "Ձեր հավելվածի տարբերակը հնացած է։\nԽնդրում ենք թարմացնել։";
+
+// MARK: - Code
+"Code.Description" = "Վաուչերի բանալի, ընկերոջ ուղղորդման կոդ կամ պրոմոկոդ․ մուտքագրեք այնպես, ինչպես ստացել եք։";
+"Code.Error.ActiveSubscription" = "Դուք արդեն ունեք ակտիվ բաժանորդագրություն։ Պահեք կոդը․ այն կարող եք ակտիվացնել, երբ ընթացիկ բաժանորդագրությունն ավարտվի։";
+"Code.Error.AlreadyRedeemed" = "Այս կոդն արդեն ակտիվացվել է։";
+"Code.Error.AlreadyUsed" = "Ձեր հաշիվն արդեն ստացել է այս բոնուսը։";
+"Code.Error.Expired" = "Այս կոդի ժամկետն անցել է, կամ դրա օգտագործումների սահմանաչափը սպառվել է։";
+"Code.Error.NotFound" = "Այդ կոդը չի գտնվել։ Ստուգեք այն և փորձեք կրկին։";
+"Code.Error.OwnCode" = "Սա ձեր սեփական ուղղորդման կոդն է։ Կիսվեք դրանով ընկերների հետ։";
+"Code.Error.TooManyAttempts" = "Չափազանց շատ փորձեր։ Փորձեք ավելի ուշ։";
+"Code.Error.Unavailable" = "Այս կոդը հիմա հնարավոր չէ ակտիվացնել։ Այն մնում է վավեր․ գրեք աջակցության թիմին, և մենք կօգնենք։";
+"Code.Error.UnlimitedTraffic" = "Ձեր պլանն արդեն ներառում է անսահմանափակ թրաֆիկ, ուստի այս կոդը ոչինչ չի ավելացնի։";
+"Code.Placeholder" = "Ձեր կոդը";
+"Code.Redeem" = "Ակտիվացնել";
+"Code.Referral.Applied" = "Կոդը կիրառվեց։ Բոնուսային թրաֆիկն ավելացվեց ձեր հաշվին։";
+"Code.Title" = "Մուտքագրել կոդը";
+/* Answer to a redeemed voucher key. %1$@ = the plan's name (Common.Premium or Account.Subscription.SubscriptionType.Basic), %2$@ = the access_until date, formatted by the app. */
+"Code.Voucher.Redeemed" = "Կոդն ակտիվացվեց՝ %1$@ մինչև %2$@։";
+
+// MARK: - Common
+"Common.Apple" = "Apple";
+"Common.Cancel" = "Չեղարկել";
+"Common.Connected" = "Միացված է";
+"Common.Continue" = "Շարունակել";
+"Common.Decline" = "Մերժել";
+"Common.Delete" = "Ջնջել";
+"Common.Disconnected" = "Անջատված է";
+"Common.Done" = "Պատրաստ է";
+"Common.Email" = "Էլ. փոստ";
+"Common.GB" = "ԳԲ";
+"Common.Google" = "Google";
+"Common.MB" = "ՄԲ";
+"Common.Premium" = "Premium";
+"Common.Retry" = "Կրկին փորձել";
+"Common.Update" = "Թարմացնել";
+
+// MARK: - CustomRouting
+"CustomRouting.FirstStep.Description" = "Կանոն ստեղծելիս խորհուրդ ենք տալիս դաշտերը լրացնել քայլ առ քայլ՝ սկսելով անունից և հիմնական սերվերից, այնուհետև շարունակել հաջորդաբար";
+"CustomRouting.FirstStep.Title" = "Քայլ առ քայլ";
+"CustomRouting.addAnotherButton.title" = "Ավելացնել ևս մեկը";
+"CustomRouting.allcountry" = "Բոլոր երկրները";
+"CustomRouting.bypass.description" = "Ընտրեք երկրները, որոնց թրաֆիկը չպետք է ուղղվի VPN-ի միջով";
+"CustomRouting.bypass.title" = "Շրջանցել";
+"CustomRouting.createButton.title" = "Ստեղծել";
+"CustomRouting.direction.description" = "«Ուղղություն» գործառույթի օգնությամբ կարող եք ընտրել կոնկրետ երկրներ և սերվերներ դրանց երթուղավորման համար";
+"CustomRouting.direction.title" = "Ուղղություն";
+"CustomRouting.direction.toast.description" = "Ստեղծեք ձեր սեփական աշխարհագրական կանոնները՝ ընտրելով նպատակային երկիրը և նրա նշանակված դարպասը";
+"CustomRouting.exclusion.toast.description" = "«Շրջանցել» գործառույթի օգնությամբ կարող եք ընտրել երկրները, որոնց թրաֆիկը կշրջանցի VPN-ը և կուղևորվի անմիջապես";
+"CustomRouting.mainServer.description" = "Ընտրեք լռելյայն դարպասի սերվերը";
+"CustomRouting.mainServer.excludeAll.title" = "Բացառել բոլորը";
+"CustomRouting.mainServer.title" = "Հիմնական սերվեր";
+"CustomRouting.mainServer.toast.description" = "Ձեր լռելյայն սերվերի ընտրությունը որոշում է տվյալների փոխանցման հիմնական կապը։";
+"CustomRouting.name.placeholder" = "Մուտքագրեք կանոնի անունը";
+"CustomRouting.name.title" = "Անուն";
+"CustomRouting.rule" = "Կանոն";
+"CustomRouting.saveButton.title" = "Պահպանել փոփոխությունները";
+"CustomRouting.selectedCountry" = "Ընտրեք երկիր";
+"CustomRouting.selectedServer" = "Ընտրեք սերվեր";
+"CustomRouting.settings.Button" = "Կարգավորումներ";
+"CustomRouting.title" = "Կանոնի ստեղծում";
+
+// MARK: - Dashboard
+"Dashboard.ButtonTitle.Change" = "Փոխել";
+"Dashboard.ButtonTitle.Connect" = "Միանալ";
+"Dashboard.ButtonTitle.Connecting" = "Միանում է";
+"Dashboard.ButtonTitle.Disconnect" = "Անջատել";
+"Dashboard.ButtonTitle.Disconnecting" = "Անջատվում է";
+"Dashboard.ButtonTitle.Settings" = "Ընթացիկ կանոնի կարգավորումներ";
+"Dashboard.ButtonTitle.TryItNow" = "Փորձեք հիմա";
+"Dashboard.ConnectedInformation.MBS" = "ՄԲ/վրկ";
+"Dashboard.ConnectedInformation.Ms" = "մվ";
+"Dashboard.ConnectedInformation.Ping" = "Պինգ";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.ConnectedInformation.PingMs" = "{ping} մվ";
+"Dashboard.ConnectedInformation.Speed" = "Արագություն";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.ConnectedInformation.SpeedKbps" = "{speed} ԿԲ/վրկ";
+"Dashboard.LimitExhausted.Button.Title" = "Արդիականացնել հիմա";
+"Dashboard.LimitExhausted.Description" = "Անվճար թրաֆիկը սպառվել է։ Այն կվերականգնվի հաջորդ թարմացմամբ, կամ ընտրեք Premium՝ առանց թրաֆիկի սահմանաչափի։";
+"Dashboard.LimitExhausted.Title" = "Սահմանաչափը սպառվել է";
+"Dashboard.Traffic.Available" = "Հասանելի է";
+"Dashboard.Traffic.NextReset" = "Հաջորդ թարմացումը";
+"Dashboard.Traffic.NextReset.Days" = "Օրեր";
+"Dashboard.Traffic.NextReset.Today" = "Հաջորդ թարմացումն այսօր";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.Traffic.NextResetInDays" = "Հաջորդ թարմացումը {count} {count, plural, one {օրից} other {օրից}}";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.Traffic.NextResetInHours" = "Հաջորդ թարմացումը {count} {count, plural, one {ժամից} other {ժամից}}";
+"Dashboard.Traffic.Used" = "Օգտագործված";
+"Dashboard.Welcome.Title" = "Բարի գալուստ Duality VPN";
+
+// MARK: - Debug
+"Debug.appVersion" = "Հավելվածի տարբերակ";
+"Debug.buildNumber" = "Բիլդի համար";
+
+// MARK: - Errors
+"Errors.EmptySecureStorage" = "Օբյեկտը չի գտնվել անվտանգ պահոցում";
+"Errors.EmptyServerList" = "Հասանելի սերվերներ չեն գտնվել";
+"Errors.NoVpnPrivacyPolicy" = "VPN-ի գաղտնիության քաղաքականություն չկա";
+"Errors.TrafficNotAvailable" = "VPN թրաֆիկը հասանելի չէ";
+
+// MARK: - Fields
+"Fields.Email.Title" = "Ձեր էլ. փոստը";
+"Fields.Password.Title" = "Ձեր գաղտնաբառը";
+"Fields.Password_Confirm.Title" = "Կրկնեք գաղտնաբառը";
+
+// MARK: - FieldsErrors
+"FieldsErrors.Email.IsEmpty" = "Մուտքագրեք ձեր էլ. փոստի հասցեն";
+"FieldsErrors.Email.RegexFailed" = "Մուտքագրեք վավեր էլ. փոստի հասցե";
+"FieldsErrors.Password.IsEmpty" = "Մուտքագրեք ձեր գաղտնաբառը";
+"FieldsErrors.Password.PasswordsDontMatch" = "Գաղտնաբառերը չեն համընկնում";
+"FieldsErrors.Password.TooLong" = "Գաղտնաբառը շատ երկար է";
+"FieldsErrors.Password.TooLowPrivacy" = "Գաղտնաբառը պետք է ունենա առնվազն 8 նիշ";
+
+// MARK: - Menu
+"Menu.exit" = "Ելք";
+
+// MARK: - Navigation
+"Navigation.Back" = "Հետ";
+
+// MARK: - Network
+"Network.CustomRouting.Description" = "Ընտրեք, թե որ թրաֆիկն անցնի VPN-ով";
+"Network.CustomRouting.Title" = "Հատուկ երթուղավորում";
+"Network.Routing.Description" = "Միացված լինելու դեպքում ձեր ընթացիկ երկրի կայքերի և ծառայությունների թրաֆիկը չի անցնում VPN-ով։ Տեղական ծառայություններն ավելի արագ են բացվում, իսկ այլ երկրների թրաֆիկը շարունակում է անցնել VPN-ով։";
+"Network.Routing.Title" = "Իմ երկրի ներսում թրաֆիկը չուղարկել VPN-ով";
+"Network.title" = "Ցանց";
+
+// MARK: - NetworkError
+"NetworkError.Title" = "Կապի սխալ";
+"NetworkError.invalidResponse" = "Սերվերի սխալ պատասխան";
+"NetworkError.noInternet" = "Ինտերնետ կապ չկա։";
+"NetworkError.sslError" = "Սերվերի կապի սխալ, անջատեք VPN-ը";
+"NetworkError.timeout" = "Հարցումը շատ երկար տևեց։ Ստուգեք ինտերնետ կապը և կրկին փորձեք";
+"NetworkError.unauthorized" = "Գործողությունը հասանելի է միայն մուտք գործած օգտատերերին";
+"NetworkError.unknown" = "Ինչ-որ բան սխալ ընթացավ";
+
+// MARK: - Notification
+"Notification.Message.Server_no_selected" = "Ընտրեք սերվեր";
+"Notification.Recommendation.Title" = "Խստորեն խորհուրդ ենք տալիս միացնել ծանուցումները, քանի որ՝";
+"Notification.Switch.Description" = "Ստացեք ժամանակին թարմացումներ տվյալների օգտագործման, կապի կարգավիճակի և կարևոր անվտանգության ծանուցումների մասին։";
+"Notification.Switch.Title" = "Տեղեկացված մնացեք\nձեր թրաֆիկի կարգավիճակի մասին";
+"Notification.Title" = "Duality VPN";
+
+// MARK: - Paywall
+"Paywall.CTA.Subscribe" = "Բաժանորդագրվել";
+"Paywall.CTA.Trial" = "Փորձել անվճար";
+"Paywall.Feature.1" = "Սերվերներ ամբողջ աշխարհում";
+"Paywall.Feature.2" = "Թրաֆիկի սահմանաչափ չկա";
+/* %1$@ = maxDevices from plans.premium (marketing metadata, not backend-enforced). */
+"Paywall.Feature.3" = "Մինչև %1$@ սարք";
+"Paywall.Feature.4" = "Խելացի երթուղավորում ըստ երկրների";
+"Paywall.Onboarding.Title" = "Ստացեք Duality Premium";
+"Paywall.Plan.Monthly" = "Ամսական";
+"Paywall.Plan.PerMonth" = "ամսական";
+"Paywall.Plan.PerYear" = "տարեկան";
+/* Badge on the yearly plan. %1$@ = the saving against twelve monthly payments, formatted by the app (e.g. 45%). */
+"Paywall.Plan.Save" = "Խնայեք %1$@";
+"Paywall.Plan.Yearly" = "Տարեկան";
+"Paywall.Privacy" = "Գաղտնիության քաղաքականություն";
+"Paywall.Renewal" = "Երկարաձգվում է ավտոմատ։ Չեղարկեք ցանկացած պահի Կարգավորումներում։";
+"Paywall.Restore" = "Վերականգնել գնումները";
+"Paywall.Subtitle" = "Ընտրեք պլանը։ Չեղարկեք ցանկացած պահի։";
+"Paywall.Terms" = "Ծառայության պայմաններ";
+"Paywall.TrafficOut.Title" = "Անվճար թրաֆիկը սպառվել է";
+/* %1$@ = trial length from the store offer (e.g. 7 days), %2$@ = billed price of the product, %3$@ = Paywall.Plan.PerYear or Paywall.Plan.PerMonth. Empty when the product has no trial in this store. */
+"Paywall.Trial.Line" = "%1$@ անվճար, ապա %3$@ %2$@";
+
+// MARK: - PaywallBuilder
+/* Purchase button of the Adapty paywall when the selected plan has a free trial. %1$@ = trial length in days, from products.json (the paywall's plans share one length). The wording holds for 5 to 20 days in every locale. */
+"PaywallBuilder.CTA.Trial" = "%1$@ օր անվճար";
+
+// MARK: - PolicyAcceptance
+"PolicyAcceptance.Button.accept" = "Ընդունել";
+"PolicyAcceptance.Error.description" = "Ծառայությունից օգտվելը շարունակելու համար անհրաժեշտ է ընդունել բոլոր քաղաքականությունները։";
+"PolicyAcceptance.Error.title" = "Քաղաքականությունները ընդունված չեն";
+"PolicyAcceptance.Success.subtitle" = "Շնորհակալություն մեր քաղաքականությունները ընդունելու համար։ Այժմ կարող եք շարունակել օգտվել ծառայությունից։";
+"PolicyAcceptance.Success.title" = "Բոլոր քաղաքականությունները ընդունված են";
+"PolicyAcceptance.Vpn.Title" = "Ընդունել VPN-ի գաղտնիության քաղաքականությունը";
+
+// MARK: - RecoverAccount
+"RecoverAccount.Prompt" = "Մուտքագրեք ձեր էլ. փոստի հասցեն, և մենք կուղարկենք ձեզ գաղտնաբառը վերականգնելու հղում";
+"RecoverAccount.Resend.Button" = "Կրկին ուղարկել";
+"RecoverAccount.Resend.Prompt" = "Նամակը չե՞ք ստացել";
+"RecoverAccount.Success.Title" = "Մենք կուղարկենք ձեզ հղում, որով կարող եք փոխել ձեր գաղտնաբառը։";
+"RecoverAccount.TitleButton" = "Վերականգնել գաղտնաբառը";
+"RecoverAccount.Welcome" = "Վերականգնել գաղտնաբառը";
+
+// MARK: - Referral
+/* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
+"Referral.Free.GB" = "Անվճար %1$@ ԳԲ";
+"Referral.Free.Title" = "Խորհուրդ տվեք հավելվածը և ստացեք";
+"Referral.Invited.Title" = "Դուք հրավիրել եք";
+"Referral.QR.Description" = "Սկանավորեք ընկեր հրավիրելու համար";
+"Referral.QR.GenerationFailed" = "Չհաջողվեց ստեղծել QR ծածկագիրը";
+"Referral.QR.LinkCopied" = "Հղումը պատճենվեց";
+"Referral.QR.ReferralLink" = "Ձեր հրավերի հղումը";
+"Referral.QR.Share" = "Կիսվել";
+"Referral.QR.Title" = "Կիսվել QR ծածկագրով";
+"Referral.QR.Unavailable" = "QR ծածկագիրը հասանելի չէ";
+"Referral.Share.InvitationTitle" = "Հրավեր Duality VPN-ին";
+"Referral.Share.ShareLink" = "Կիսվել հղումով";
+"Referral.Share.ShareQR" = "Կիսվել QR-ով";
+"Referral.Share.Subject" = "Փորձեք Duality VPN-ը";
+"Referral.Share.Title" = "Կիսվելու հղումներ";
+"Referral.Subtitle" = "Կիսվեք Duality VPN-ով ձեր ընկերների հետ, և երբ նրանք գրանցվեն, երկուսդ էլ կստանաք անվճար թրաֆիկ։";
+"Referral.Title" = "Ընկեր հրավիրել";
+
+// MARK: - Router
+"Router.Computer" = "Երթուղիչը կարգավորվում է համակարգչից։ Ուղարկեք հղումն ինքներդ ձեզ և բացեք այնտեղ։";
+"Router.Description" = "Մեկ անգամ կարգավորեք VPN-ը երթուղիչի վրա, և տան բոլոր սարքերը կաշխատեն դրա միջոցով, այդ թվում՝ հեռուստացույցներն ու խաղային կոնսոլները։";
+"Router.OpenGuide" = "Բացել ուղեցույցը";
+"Router.SendLink" = "Ուղարկել հղումն ինձ";
+"Router.Supported" = "Առայժմ աշխատում է OpenWrt-ով երթուղիչների հետ։";
+"Router.Title" = "Կարգավորել երթուղիչը";
+
+// MARK: - Routing
+"Routing.Custom_Routing.Tailor_VPN.Gift.description" = "Եթե հիմա միացնեք ծանուցումները";
+/* %1$@ = free welcome gift GB from plans.free.welcomeGb (1). */
+"Routing.Custom_Routing.Tailor_VPN.Gift.title" = "%1$@ ԳԲ նվեր";
+"Routing.Custom_Routing.Tailor_VPN.Instantly.description" = "Եթե VPN-ը հանկարծ անջատվի, դուք անհապաղ ծանուցում կստանաք";
+"Routing.Custom_Routing.Tailor_VPN.Instantly.title" = "Անհապաղ իմացեք խափանումների մասին";
+"Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.description" = "Միշտ կիմանաք, թե որքան թրաֆիկ է մնացել";
+"Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.title" = "Հետևել թրաֆիկին";
+"Routing.Custom_Routing.Tailor_VPN.Updates.description" = "Բաց չեք թողնի անվտանգության թարմացումներն ու նոր գործառույթները";
+"Routing.Custom_Routing.Tailor_VPN.Updates.title" = "Ստացեք կարևոր թարմացումներ";
+"Routing.Custom_Routing.create_new_rule" = "Ստեղծել նոր";
+"Routing.Custom_Routing.your_rules.bypass" = "Շրջանցել՝";
+"Routing.Custom_Routing.your_rules.direction" = "Ուղղություն՝";
+"Routing.Custom_Routing.your_rules.main_server" = "Հիմնական սերվեր՝";
+"Routing.EmptyList" = "Ցանկը դատարկ է";
+"Routing.EmptyState.Feature1.description" = "Շրջանցեք VPN-ը կոնկրետ երկրների համար՝ տեղական բովանդակությանը ուղղակիորեն մուտք գործելու համար";
+"Routing.EmptyState.Feature1.title" = "Բացառել երկրները";
+"Routing.EmptyState.Feature2.description" = "Ուղղեք կոնկրետ երկրները ընտրված սերվերների միջով՝ օպտիմիզացված մուտքի համար";
+"Routing.EmptyState.Feature2.title" = "Ուղղորդված թրաֆիկ";
+"Routing.EmptyState.Feature3.description" = "Ստեղծեք անսահմանափակ հատուկ երթուղավորման կազմաձևեր տարբեր կարիքների համար";
+"Routing.EmptyState.Feature3.title" = "Բազմաթիվ կանոններ";
+"Routing.EmptyState.Feature4.description" = "Կառավարեք, թե ինչպես է երթուղավորվում ձեր VPN թրաֆիկը յուրաքանչյուր նպատակակետի համար";
+"Routing.EmptyState.Feature4.title" = "Լիարժեք վերահսկողություն";
+"Routing.UnnamedRule" = "Անանուն կանոն";
+"Routing.routing.title" = "Երթուղավորում";
+
+// MARK: - RoutingOnboarding
+"RoutingOnboarding.Button.Title" = "Ստեղծել նոր կանոն";
+"RoutingOnboarding.DirectTraffic.Description" = "Մոտեցրեք ձեր սիրելի առցանց ռեսուրսները՝ ուղղորդելով ձեր սեփական երկրի միջով";
+"RoutingOnboarding.ExcludeCountries.Description" = "Ընտրված երկրների տեղական թրաֆիկը կանցնի VPN թունելից դուրս";
+"RoutingOnboarding.ExcludeEverything.Description" = "Ընտրեք, թե որ ուղղություններն օգտագործեն VPN-ը";
+"RoutingOnboarding.ExcludeEverything.Title" = "Բացառել ամեն ինչ";
+
+// MARK: - SelectedServer
+"SelectedServer.upgradeButton.title" = "Անցնել Premium-ի";
+
+// MARK: - Settings
+"Settings.About_Section" = "Մասին";
+"Settings.KillSwitch.Description" = "Քանի դեռ VPN-ը միացված է, արգելափակում է VPN-ից դուրս ամբողջ թրաֆիկը, նաև կապի խզման դեպքում։ Տեղական ցանցի սարքերը մնում են հասանելի։";
+"Settings.KillSwitch.SystemDescription" = "Android-ը VPN-ից դուրս թրաֆիկը արգելափակում է միայն այն դեպքում, երբ համակարգի VPN կարգավորումներում Duality VPN-ի համար միացված են «Միշտ միացված VPN» և «Արգելափակել կապերն առանց VPN-ի»։";
+"Settings.KillSwitch.Title" = "Kill switch";
+"Settings.New" = "Նոր";
+"Settings.Notifications" = "Ծանուցումներ";
+"Settings.PrivacyPolicy" = "Գաղտնիության քաղաքականություն";
+"Settings.Profile_Section" = "Պրոֆիլի կարգավորումներ";
+"Settings.RateUs" = "Գնահատեք մեզ";
+"Settings.SelectServer" = "Ընտրել սերվեր";
+"Settings.Subscriptions" = "Բաժանորդագրություններ";
+"Settings.TermsOfService" = "Ծառայության պայմաններ";
+"Settings.Title" = "Կարգավորումներ";
+
+// MARK: - SigIn
+"SigIn.Continue" = "Շարունակել՝";
+"SigIn.Or" = "Կամ";
+
+// MARK: - SignIn
+"SignIn.ForgotPassword" = "Մոռացե՞լ եք գաղտնաբառը";
+"SignIn.NoAccount.Prompt" = "Հաշիվ չունե՞ք";
+"SignIn.NoAccount.SignUp" = "Գրանցվել";
+"SignIn.TitleButton" = "Մուտք";
+"SignIn.Welcome" = "Բարի վերադարձ";
+"SignIn.Welcome.Subtitle" = "Մուտք գործեք Duality VPN";
+
+// MARK: - SignUp
+"SignUp.Account.Prompt" = "Արդեն ունե՞ք հաշիվ";
+"SignUp.Account.SignIn" = "Մուտք";
+"SignUp.Registration.Bandwidth" = "Ընդունում եմ %1$@ը։ Այս տվյալները հավաքվում են ծառայությունն ու ցանցը բարելավելու համար։";
+"SignUp.Registration.BandwidthPolicy" = "Թողունակության հավաքագրման քաղաքականություն";
+"SignUp.Registration.Privacy" = "Ընդունում եմ %1$@ը։";
+"SignUp.Registration.PrivacyPolicy" = "Գաղտնիության քաղաքականություն";
+"SignUp.Registration.ToC" = "Ընդունում եմ %1$@ը և պարտավորվում եմ չխախտել այն երկրի օրենքները, որտեղ օգտվում եմ ծառայությունից, և վճարել դրա համար։";
+"SignUp.Registration.Welcome" = "Գրանցում";
+"SignUp.Subtitle" = "Ստեղծեք հաշիվ՝ Duality VPN-ից օգտվելու համար։";
+"SignUp.TitleButton" = "Գրանցվել";
+"SignUp.Welcome" = "Բարի գալուստ";
+"SignUp.WithApple" = "Գրանցվել Apple-ով";
+"SignUp.WithEmail" = "Գրանցվել էլ. փոստով";
+"SignUp.WithGoogle" = "Գրանցվել Google-ով";
+
+// MARK: - Subscriptions
+"Subscriptions.Basic.description" = "Սերվերներ ամբողջ աշխարհում";
+"Subscriptions.Basic.description2" = "Անսահմանափակ արագություն";
+"Subscriptions.Basic.description3" = "Սահմանափակ թվով օգտատերեր 1 սերվերի վրա";
+"Subscriptions.Feature.NoLogs" = "Առանց լոգերի";
+/* %1$@ = maxDevices from plans (marketing metadata, not backend-enforced). */
+"Subscriptions.Feature.UpTo" = "Մինչև %1$@ սարք";
+"Subscriptions.Free.ActiveUntil" = "Ակտիվ մինչև՝";
+"Subscriptions.Free.LifetimeSubscription" = "Ցմահ բաժանորդագրություն՝";
+"Subscriptions.Free.RenewalDate" = "Թարմացման ամսաթիվ՝";
+"Subscriptions.Monthly.label" = "ամսական";
+/* Basic monthly data grant. Paid tiers are unlimited (plans.basic bandwidthModel=unlimited). */
+"Subscriptions.Package.Unlimited" = "Անսահմանափակ";
+"Subscriptions.Premium.description" = "Հիմնական պլանի բոլոր գործառույթները";
+"Subscriptions.Premium.description3" = "GeoIP երթուղավորում";
+"Subscriptions.PurchasePending" = "Ձեր գնումը մշակվում է։ Այն կակտիվացվի վճարումը հաստատվելուն պես։";
+/* %1$@ = billed price of the selected subscription, %2$@ = Subscriptions.Monthly.label or Subscriptions.Yearly.label. */
+"Subscriptions.RenewalTerms" = "%1$@ %2$@, երկարաձգվում է ավտոմատ։ Չեղարկեք ցանկացած պահի Կարգավորումներում։";
+"Subscriptions.Segment.monthly" = "Ամսական";
+"Subscriptions.Segment.yearly" = "Տարեկան";
+"Subscriptions.Subscriptions.title" = "Բաժանորդագրություն";
+"Subscriptions.Yearly.label" = "տարեկան";
+"Subscriptions.button.title" = "Գնել";
+"Subscriptions.title" = "Պլաններ";
+
+// MARK: - VPNError
+"VPNError.configurationVerificationFailed" = "Ներքին սխալի պատճառով այս պահին չենք կարող մատուցել մեր ծառայությունները։";
+"VPNError.explicitly_cancelled" = "Գործողությունը չեղարկվել է։";
+"VPNError.file_writing_denied" = "Ֆայլի գրման թույլտվությունը մերժված է։";
+
+// MARK: - WindowAction
+"WindowAction.close.noButton.title" = "Ոչ";
+"WindowAction.close.title" = "Իսկապե՞ս ցանկանում եք դուրս գալ Duality VPN-ից։ VPN կապը կդադարեցվի։";
+"WindowAction.close.yesButton.title" = "Այո";
+
+// MARK: - subscription
+"subscription.error_invalid_product" = "Ապրանքի տեղեկությունները անվավեր են։";
+/* Subscription error messages */
+"subscription.error_network" = "Տեղի է ունեցել ցանցային սխալ։ Ստուգեք ձեր կապը։";
+"subscription.error_payment_failed" = "Վճարումը ձախողվեց։ Կրկին փորձեք։";
+"subscription.error_product_fetch_failed" = "Հնարավոր չէ ստանալ ապրանքի տեղեկությունները։";
+"subscription.error_restore_purchases_failed" = "Չհաջողվեց վերականգնել նախորդ գնումները։";
+"subscription.error_server" = "Տեղի է ունեցել սերվերի սխալ։ Կրկին փորձեք ավելի ուշ։";
+"subscription.error_validation_failed" = "Վավերացումը ձախողվեց։ Ստուգեք ձեր տեղեկությունները։";

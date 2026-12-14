@@ -1,0 +1,27 @@
+// The identity the app is registered and signed with: bundle ids, app group, Apple team and the
+// domains of its universal links. Base configuration of the project, so every target and
+// configuration takes it; a target's own settings still come first.
+//
+// The values below are examples, so a clone of the public repository builds (unsigned, or signed
+// with your own team). The operator's values are in Identity.private.xcconfig, next to this file:
+// not in git, put in place by scripts/fetch.sh from the private assets (see README.md). Without
+// it an archive or a Release build stops (build phase "Put assets in place"). To build with
+// your own identity, write that file yourself with the settings of this one.
+//
+// Derived from these:
+//   PRODUCT_BUNDLE_IDENTIFIER   $(APP_BUNDLE_ID), the tunnel extensions
+//                               $(APP_BUNDLE_ID).DualityPacketTunnelProvider[Mac], the tests
+//                               $(APP_BUNDLE_ID).tests and .uitests
+//   Info.plist                  DualityAppBundleID, DualityAppGroup (read by GlobalConstants)
+//   entitlements                application group, associated domains
+
+APP_BUNDLE_ID = com.example.duality
+APP_GROUP_ID = group.com.example.duality
+DEVELOPMENT_TEAM =
+// Universal links (applinks:) of the app: the link-attribution domain and the invite domain.
+ASSOCIATED_DOMAIN_ONELINK = links.example.com
+ASSOCIATED_DOMAIN_INVITE = invite.example.com
+// YES while the values above are in effect; the private file sets NO.
+IDENTITY_IS_EXAMPLE = YES
+
+#include? "Identity.private.xcconfig"

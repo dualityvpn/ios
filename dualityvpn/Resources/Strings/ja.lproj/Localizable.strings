@@ -1,0 +1,407 @@
+// Generated from ja.json
+// Language: ja
+// DO NOT EDIT - This file is auto-generated
+
+// MARK: - Account
+"Account.Change_Password" = "パスワードを変更";
+"Account.DeleteAlert.Description" = "本当にアカウントを削除しますか？";
+"Account.DeleteAlert.Title" = "アカウントを削除";
+"Account.Delete_Account" = "アカウントを削除";
+"Account.LogoutAlert.Buttons.logout" = "ログアウト";
+"Account.LogoutAlert.Title" = "ログアウトしますか？";
+"Account.NotVerified" = "アカウントが確認されていません";
+"Account.RestoreAlert.Title" = "購入が正常に復元されました";
+"Account.Restore_Purchases" = "購入を復元";
+"Account.Subscription.Button.Premium" = "プレミアムを試す";
+"Account.Subscription.Description.NextReset" = "次回リセット";
+"Account.Subscription.Description.Package" = "パッケージ";
+"Account.Subscription.Description.Remaining" = "残量";
+"Account.Subscription.Description.RenewalDate" = "更新日";
+"Account.Subscription.Description.Status" = "ステータス";
+"Account.Subscription.Description.SubscriptionPlan" = "サブスクリプションプラン";
+"Account.Subscription.SubscriptionType.Basic" = "ベーシック";
+"Account.Subscription.SubscriptionType.Free" = "無料";
+"Account.Title" = "マイアカウント";
+"Account.Your_Current_Password" = "現在のパスワード";
+"Account.Your_New_Email" = "新しいメールアドレス";
+
+// MARK: - Biometric
+"Biometric.buttonTitle.logout" = "完全にログアウト";
+
+// MARK: - ChangeEmail
+"ChangeEmail.Alert.EmailHadChanged.title" = "メールアドレスが正常に変更されました";
+"ChangeEmail.Title" = "メールアドレスを変更";
+
+// MARK: - ChangeLanguage
+"ChangeLanguage.Arabic" = "アラビア語";
+"ChangeLanguage.Armenian" = "アルメニア語";
+"ChangeLanguage.English" = "英語";
+"ChangeLanguage.French" = "フランス語";
+"ChangeLanguage.German" = "ドイツ語";
+"ChangeLanguage.Greek" = "ギリシャ語";
+"ChangeLanguage.Hindi" = "ヒンディー語";
+"ChangeLanguage.Indonesian" = "インドネシア語";
+"ChangeLanguage.Italian" = "イタリア語";
+"ChangeLanguage.Japanese" = "日本語";
+"ChangeLanguage.Kazakh" = "カザフ語";
+"ChangeLanguage.Kyrgyz" = "キルギス語";
+"ChangeLanguage.Polish" = "ポーランド語";
+"ChangeLanguage.Portuguese" = "ポルトガル語";
+"ChangeLanguage.RestartRequired.Message" = "%@に切り替えるには、アプリの再起動が必要です。今すぐ再起動しますか？";
+"ChangeLanguage.RestartRequired.RestartNow" = "今すぐ再起動";
+"ChangeLanguage.RestartRequired.Title" = "再起動が必要です";
+"ChangeLanguage.Romanian" = "ルーマニア語";
+"ChangeLanguage.Russian" = "ロシア語";
+"ChangeLanguage.Spanish" = "スペイン語";
+"ChangeLanguage.Title" = "言語";
+"ChangeLanguage.Turkish" = "トルコ語";
+"ChangeLanguage.Ukrainian" = "ウクライナ語";
+"ChangeLanguage.Uzbek" = "ウズベク語";
+"ChangeLanguage.Vietnamese" = "ベトナム語";
+
+// MARK: - ChangePassword
+"ChangePassword.Alert.PasswordHadChanged.title" = "パスワードが正常に変更されました";
+"ChangePassword.NewPassword" = "新しいパスワード";
+"ChangePassword.RepeatPassword" = "新しいパスワードを再入力";
+"ChangePassword.Title" = "パスワードを変更";
+
+// MARK: - ClientVersion
+"ClientVersion.alert.title" = "アプリのバージョンが古くなっています。\nアップデートしてください。";
+
+// MARK: - Code
+"Code.Description" = "バウチャーキー、友達の招待コード、プロモーションコードのいずれかを、受け取ったとおりに入力してください。";
+"Code.Error.ActiveSubscription" = "すでに有効なサブスクリプションがあります。コードは保管しておき、現在のサブスクリプションが終了した後にご利用ください。";
+"Code.Error.AlreadyRedeemed" = "このコードはすでに使用されています。";
+"Code.Error.AlreadyUsed" = "このアカウントはすでにこの特典を受け取っています。";
+"Code.Error.Expired" = "このコードは有効期限が切れているか、利用回数の上限に達しています。";
+"Code.Error.NotFound" = "このコードは見つかりませんでした。確認してもう一度お試しください。";
+"Code.Error.OwnCode" = "これはご自身の招待コードです。友達に共有してください。";
+"Code.Error.TooManyAttempts" = "試行回数が多すぎます。しばらくしてからもう一度お試しください。";
+"Code.Error.Unavailable" = "このコードは現在ご利用いただけません。コードは引き続き有効ですので、サポートまでお問い合わせください。";
+"Code.Error.UnlimitedTraffic" = "ご利用のプランはすでに通信量無制限のため、このコードで追加されるものはありません。";
+"Code.Placeholder" = "コード";
+"Code.Redeem" = "適用";
+"Code.Referral.Applied" = "コードを適用しました。ボーナスの通信量がアカウントに追加されました。";
+"Code.Title" = "コードを入力";
+/* Answer to a redeemed voucher key. %1$@ = the plan's name (Common.Premium or Account.Subscription.SubscriptionType.Basic), %2$@ = the access_until date, formatted by the app. */
+"Code.Voucher.Redeemed" = "コードを適用しました：%2$@まで%1$@をご利用いただけます。";
+
+// MARK: - Common
+"Common.Apple" = "Apple";
+"Common.Cancel" = "キャンセル";
+"Common.Connected" = "接続済み";
+"Common.Continue" = "続ける";
+"Common.Decline" = "同意しない";
+"Common.Delete" = "削除";
+"Common.Disconnected" = "切断済み";
+"Common.Done" = "完了";
+"Common.Email" = "メールアドレス";
+"Common.GB" = "GB";
+"Common.Google" = "Google";
+"Common.MB" = "MB";
+"Common.Premium" = "プレミアム";
+"Common.Retry" = "再試行";
+"Common.Update" = "更新";
+
+// MARK: - CustomRouting
+"CustomRouting.FirstStep.Description" = "ルールを作成する際は、フィールドをステップバイステップで入力することをお勧めします。名前とメインサーバーから始めて、順番に続けてください";
+"CustomRouting.FirstStep.Title" = "ステップバイステップ";
+"CustomRouting.addAnotherButton.title" = "もう1つ追加";
+"CustomRouting.allcountry" = "すべての国";
+"CustomRouting.bypass.description" = "VPNを経由しない国を選択";
+"CustomRouting.bypass.title" = "バイパス";
+"CustomRouting.createButton.title" = "作成";
+"CustomRouting.direction.description" = "「方向」機能を使用すると、特定の国とそのルーティング用のサーバーを選択できます";
+"CustomRouting.direction.title" = "方向";
+"CustomRouting.direction.toast.description" = "対象国と指定されたゲートウェイを選択して、独自のジオルールを作成します";
+"CustomRouting.exclusion.toast.description" = "「バイパス」機能を使用すると、VPNをバイパスして直接接続される国を選択できます";
+"CustomRouting.mainServer.description" = "デフォルトゲートウェイサーバーを選択";
+"CustomRouting.mainServer.excludeAll.title" = "すべて除外";
+"CustomRouting.mainServer.title" = "メインサーバー";
+"CustomRouting.mainServer.toast.description" = "デフォルトサーバーの選択により、データ転送の主要な接続が決定されます。";
+"CustomRouting.name.placeholder" = "ルール名を入力";
+"CustomRouting.name.title" = "名前";
+"CustomRouting.rule" = "ルール";
+"CustomRouting.saveButton.title" = "変更を保存";
+"CustomRouting.selectedCountry" = "国を選択";
+"CustomRouting.selectedServer" = "サーバーを選択";
+"CustomRouting.settings.Button" = "設定";
+"CustomRouting.title" = "ルール作成";
+
+// MARK: - Dashboard
+"Dashboard.ButtonTitle.Change" = "変更";
+"Dashboard.ButtonTitle.Connect" = "接続";
+"Dashboard.ButtonTitle.Connecting" = "接続中";
+"Dashboard.ButtonTitle.Disconnect" = "切断";
+"Dashboard.ButtonTitle.Disconnecting" = "切断中";
+"Dashboard.ButtonTitle.Settings" = "現在のルールの設定";
+"Dashboard.ButtonTitle.TryItNow" = "今すぐ試す";
+"Dashboard.ConnectedInformation.MBS" = "Mb/s";
+"Dashboard.ConnectedInformation.Ms" = "ms";
+"Dashboard.ConnectedInformation.Ping" = "Ping";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.ConnectedInformation.PingMs" = "{ping} ms";
+"Dashboard.ConnectedInformation.Speed" = "速度";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.ConnectedInformation.SpeedKbps" = "{speed} Kb/s";
+"Dashboard.LimitExhausted.Button.Title" = "今すぐアップグレード";
+"Dashboard.LimitExhausted.Description" = "無料の通信量を使い切りました。次回リセットで再び使えるようになります。プレミアムなら通信量の上限はありません。";
+"Dashboard.LimitExhausted.Title" = "通信量の上限に達しました";
+"Dashboard.Traffic.Available" = "利用可能";
+"Dashboard.Traffic.NextReset" = "次回リセットまで";
+"Dashboard.Traffic.NextReset.Days" = "日";
+"Dashboard.Traffic.NextReset.Today" = "本日リセット";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.Traffic.NextResetInDays" = "次のリセットまで{count}{count, plural, one {日} other {日}}";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.Traffic.NextResetInHours" = "次のリセットまで{count}{count, plural, one {時間} other {時間}}";
+"Dashboard.Traffic.Used" = "使用済み";
+"Dashboard.Welcome.Title" = "Duality VPNへようこそ";
+
+// MARK: - Debug
+"Debug.appVersion" = "アプリバージョン";
+"Debug.buildNumber" = "ビルド番号";
+
+// MARK: - Errors
+"Errors.EmptySecureStorage" = "セキュアストレージにオブジェクトが見つかりません";
+"Errors.EmptyServerList" = "利用可能なサーバーが見つかりません";
+"Errors.NoVpnPrivacyPolicy" = "VPNプライバシーポリシーがありません";
+"Errors.TrafficNotAvailable" = "VPNトラフィックを利用できません";
+
+// MARK: - Fields
+"Fields.Email.Title" = "メールアドレス";
+"Fields.Password.Title" = "パスワード";
+"Fields.Password_Confirm.Title" = "パスワードを再入力";
+
+// MARK: - FieldsErrors
+"FieldsErrors.Email.IsEmpty" = "メールアドレスを入力してください";
+"FieldsErrors.Email.RegexFailed" = "有効なメールアドレスを入力してください";
+"FieldsErrors.Password.IsEmpty" = "パスワードを入力してください";
+"FieldsErrors.Password.PasswordsDontMatch" = "パスワードが一致しません。再入力してください";
+"FieldsErrors.Password.TooLong" = "パスワードが長すぎます";
+"FieldsErrors.Password.TooLowPrivacy" = "パスワードは8文字以上である必要があります";
+
+// MARK: - Menu
+"Menu.exit" = "終了";
+
+// MARK: - Navigation
+"Navigation.Back" = "戻る";
+
+// MARK: - Network
+"Network.CustomRouting.Description" = "VPNを経由させる通信を選択";
+"Network.CustomRouting.Title" = "カスタムルーティング";
+"Network.Routing.Description" = "オンにすると、現在いる国のサイトやサービスへの通信はVPNを経由しません。国内のサービスは速く開き、他の国への通信は引き続きVPNを経由します。";
+"Network.Routing.Title" = "現在いる国の通信にはVPNを使わない";
+"Network.title" = "ネットワーク";
+
+// MARK: - NetworkError
+"NetworkError.Title" = "接続エラー";
+"NetworkError.invalidResponse" = "サーバーの応答が正しくありません";
+"NetworkError.noInternet" = "インターネットに接続されていません。";
+"NetworkError.sslError" = "サーバー接続エラーです。VPNを切断してください";
+"NetworkError.timeout" = "リクエストの完了に時間がかかりすぎました。インターネット接続を確認して再試行してください";
+"NetworkError.unauthorized" = "ログインしているユーザーのみ利用できます";
+"NetworkError.unknown" = "問題が発生しました";
+
+// MARK: - Notification
+"Notification.Message.Server_no_selected" = "サーバーを選択してください";
+"Notification.Recommendation.Title" = "通知を有効にすることを強くお勧めします。理由：";
+"Notification.Switch.Description" = "通信量、接続状態、重要なセキュリティ情報をすぐにお知らせします。";
+"Notification.Switch.Title" = "トラフィックの状態を\n常に把握しましょう";
+"Notification.Title" = "Duality VPN";
+
+// MARK: - Paywall
+"Paywall.CTA.Subscribe" = "登録する";
+"Paywall.CTA.Trial" = "無料で試す";
+"Paywall.Feature.1" = "世界各地のサーバー";
+"Paywall.Feature.2" = "通信量の上限なし";
+/* %1$@ = maxDevices from plans.premium (marketing metadata, not backend-enforced). */
+"Paywall.Feature.3" = "最大%1$@台のデバイス";
+"Paywall.Feature.4" = "国別のスマートルーティング";
+"Paywall.Onboarding.Title" = "Duality Premiumにアップグレード";
+"Paywall.Plan.Monthly" = "月額プラン";
+"Paywall.Plan.PerMonth" = "/月";
+"Paywall.Plan.PerYear" = "/年";
+/* Badge on the yearly plan. %1$@ = the saving against twelve monthly payments, formatted by the app (e.g. 45%). */
+"Paywall.Plan.Save" = "%1$@お得";
+"Paywall.Plan.Yearly" = "年額プラン";
+"Paywall.Privacy" = "プライバシーポリシー";
+"Paywall.Renewal" = "自動更新されます。「設定」からいつでも解約できます。";
+"Paywall.Restore" = "購入を復元";
+"Paywall.Subtitle" = "プランを選択。いつでも解約できます。";
+"Paywall.Terms" = "利用規約";
+"Paywall.TrafficOut.Title" = "無料の通信量を使い切りました";
+/* %1$@ = trial length from the store offer (e.g. 7 days), %2$@ = billed price of the product, %3$@ = Paywall.Plan.PerYear or Paywall.Plan.PerMonth. Empty when the product has no trial in this store. */
+"Paywall.Trial.Line" = "%1$@無料、その後%2$@%3$@";
+
+// MARK: - PaywallBuilder
+/* Purchase button of the Adapty paywall when the selected plan has a free trial. %1$@ = trial length in days, from products.json (the paywall's plans share one length). The wording holds for 5 to 20 days in every locale. */
+"PaywallBuilder.CTA.Trial" = "%1$@日間無料で試す";
+
+// MARK: - PolicyAcceptance
+"PolicyAcceptance.Button.accept" = "同意する";
+"PolicyAcceptance.Error.description" = "サービスを利用するには、すべてのポリシーに同意する必要があります。";
+"PolicyAcceptance.Error.title" = "ポリシーに同意されていません";
+"PolicyAcceptance.Success.subtitle" = "ポリシーに同意いただきありがとうございます。サービスのご利用を続けられます。";
+"PolicyAcceptance.Success.title" = "すべてのポリシーに同意しました";
+"PolicyAcceptance.Vpn.Title" = "VPNプライバシーポリシーに同意";
+
+// MARK: - RecoverAccount
+"RecoverAccount.Prompt" = "メールアドレスを入力してください。パスワードをリセットするためのリンクをお送りします";
+"RecoverAccount.Resend.Button" = "メールを再送信";
+"RecoverAccount.Resend.Prompt" = "メールが届きませんか？";
+"RecoverAccount.Success.Title" = "パスワード変更用のリンクをお送りします。";
+"RecoverAccount.TitleButton" = "パスワードをリセット";
+"RecoverAccount.Welcome" = "パスワードをリセット";
+
+// MARK: - Referral
+/* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
+"Referral.Free.GB" = "無料%1$@ GB";
+"Referral.Free.Title" = "アプリを紹介して獲得";
+"Referral.Invited.Title" = "招待した人数";
+"Referral.QR.Description" = "スキャンして友達を紹介";
+"Referral.QR.GenerationFailed" = "QRコードの生成に失敗しました";
+"Referral.QR.LinkCopied" = "リンクをコピーしました";
+"Referral.QR.ReferralLink" = "あなたの紹介リンク";
+"Referral.QR.Share" = "共有";
+"Referral.QR.Title" = "QRコードを共有";
+"Referral.QR.Unavailable" = "QRコードは利用できません";
+"Referral.Share.InvitationTitle" = "Duality VPNへの招待";
+"Referral.Share.ShareLink" = "リンクを共有";
+"Referral.Share.ShareQR" = "QRコードを共有";
+"Referral.Share.Subject" = "Duality VPNを試す";
+"Referral.Share.Title" = "共有用リンク";
+"Referral.Subtitle" = "Duality VPNを友達と共有しましょう。友達が登録すると、お互いに無料の通信量がもらえます。";
+"Referral.Title" = "友達を招待";
+
+// MARK: - Router
+"Router.Computer" = "ルーターの設定はパソコンから行います。リンクを自分に送って、パソコンで開いてください。";
+"Router.Description" = "ルーターにVPNを一度設定すれば、テレビやゲーム機を含め、家のすべてのデバイスがVPN経由になります。";
+"Router.OpenGuide" = "ガイドを開く";
+"Router.SendLink" = "リンクを自分に送る";
+"Router.Supported" = "現在はOpenWrtを搭載したルーターに対応しています。";
+"Router.Title" = "ルーターを設定";
+
+// MARK: - Routing
+"Routing.Custom_Routing.Tailor_VPN.Gift.description" = "今すぐ通知をオンにすると";
+/* %1$@ = free welcome gift GB from plans.free.welcomeGb (1). */
+"Routing.Custom_Routing.Tailor_VPN.Gift.title" = "%1$@GBのギフト";
+"Routing.Custom_Routing.Tailor_VPN.Instantly.description" = "VPNが突然切断された場合、即座に通知を受け取ります";
+"Routing.Custom_Routing.Tailor_VPN.Instantly.title" = "障害を即座に把握";
+"Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.description" = "残りの通信量をいつでも確認できます";
+"Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.title" = "トラフィックを監視";
+"Routing.Custom_Routing.Tailor_VPN.Updates.description" = "セキュリティパッチや新機能を見逃しません";
+"Routing.Custom_Routing.Tailor_VPN.Updates.title" = "重要な更新を受信";
+"Routing.Custom_Routing.create_new_rule" = "新規作成";
+"Routing.Custom_Routing.your_rules.bypass" = "バイパス：";
+"Routing.Custom_Routing.your_rules.direction" = "方向：";
+"Routing.Custom_Routing.your_rules.main_server" = "メインサーバー：";
+"Routing.EmptyList" = "リストが空です";
+"Routing.EmptyState.Feature1.description" = "特定の国でVPNをバイパスして、ローカルコンテンツに直接アクセス";
+"Routing.EmptyState.Feature1.title" = "国を除外";
+"Routing.EmptyState.Feature2.description" = "特定の国を選択したサーバー経由でルーティングして最適化されたアクセスを実現";
+"Routing.EmptyState.Feature2.title" = "トラフィックを誘導";
+"Routing.EmptyState.Feature3.description" = "さまざまなニーズに合わせて無制限のカスタムルーティング設定を作成";
+"Routing.EmptyState.Feature3.title" = "複数のルール";
+"Routing.EmptyState.Feature4.description" = "各宛先に対してVPNトラフィックのルーティング方法を管理";
+"Routing.EmptyState.Feature4.title" = "完全な制御";
+"Routing.UnnamedRule" = "名前のないルール";
+"Routing.routing.title" = "ルーティング";
+
+// MARK: - RoutingOnboarding
+"RoutingOnboarding.Button.Title" = "新しいルールを作成";
+"RoutingOnboarding.DirectTraffic.Description" = "自国を経由してルーティングすることで、お気に入りのオンラインリソースを近づけます";
+"RoutingOnboarding.ExcludeCountries.Description" = "選択した国からのローカルトラフィックはVPNトンネルの外を通ります";
+"RoutingOnboarding.ExcludeEverything.Description" = "VPNを使用する方向をカスタマイズ";
+"RoutingOnboarding.ExcludeEverything.Title" = "すべてを除外";
+
+// MARK: - SelectedServer
+"SelectedServer.upgradeButton.title" = "プレミアムにアップグレード";
+
+// MARK: - Settings
+"Settings.About_Section" = "情報";
+"Settings.KillSwitch.Description" = "VPNがオンの間は、接続が切れたときも含め、VPNを通らない通信をすべてブロックします。ローカルネットワーク上のデバイスには引き続きアクセスできます。";
+"Settings.KillSwitch.SystemDescription" = "Androidでは、システムのVPN設定でDuality VPNの「常時接続VPN」と「VPNなしの接続をブロック」をオンにした場合にのみ、VPNを通らない通信がブロックされます。";
+"Settings.KillSwitch.Title" = "キルスイッチ";
+"Settings.New" = "新規";
+"Settings.Notifications" = "通知";
+"Settings.PrivacyPolicy" = "プライバシーポリシー";
+"Settings.Profile_Section" = "プロフィール設定";
+"Settings.RateUs" = "評価する";
+"Settings.SelectServer" = "サーバーを選択";
+"Settings.Subscriptions" = "サブスクリプション";
+"Settings.TermsOfService" = "利用規約";
+"Settings.Title" = "設定";
+
+// MARK: - SigIn
+"SigIn.Continue" = "次の方法で続ける";
+"SigIn.Or" = "または";
+
+// MARK: - SignIn
+"SignIn.ForgotPassword" = "パスワードを忘れた場合";
+"SignIn.NoAccount.Prompt" = "アカウントをお持ちでない方は";
+"SignIn.NoAccount.SignUp" = "新規登録";
+"SignIn.TitleButton" = "ログイン";
+"SignIn.Welcome" = "おかえりなさい";
+"SignIn.Welcome.Subtitle" = "Duality VPNにログインしましょう";
+
+// MARK: - SignUp
+"SignUp.Account.Prompt" = "すでにアカウントをお持ちの方は";
+"SignUp.Account.SignIn" = "ログイン";
+"SignUp.Registration.Bandwidth" = "%1$@に同意します。帯域幅データは、サービスとネットワークの改善のために収集されます。";
+"SignUp.Registration.BandwidthPolicy" = "帯域幅収集ポリシー";
+"SignUp.Registration.Privacy" = "%1$@に同意します。";
+"SignUp.Registration.PrivacyPolicy" = "プライバシーポリシー";
+"SignUp.Registration.ToC" = "%1$@に同意します。利用する国の法律に違反せず、サービスの料金を支払います。";
+"SignUp.Registration.Welcome" = "新規登録";
+"SignUp.Subtitle" = "Duality VPNを使うにはアカウントを作成してください。";
+"SignUp.TitleButton" = "新規登録";
+"SignUp.Welcome" = "ようこそ";
+"SignUp.WithApple" = "Appleで登録";
+"SignUp.WithEmail" = "メールで登録";
+"SignUp.WithGoogle" = "Googleで登録";
+
+// MARK: - Subscriptions
+"Subscriptions.Basic.description" = "世界中のサーバー";
+"Subscriptions.Basic.description2" = "速度無制限";
+"Subscriptions.Basic.description3" = "1台のサーバーを利用できるユーザー数に上限あり";
+"Subscriptions.Feature.NoLogs" = "ログなし";
+/* %1$@ = maxDevices from plans (marketing metadata, not backend-enforced). */
+"Subscriptions.Feature.UpTo" = "最大%1$@台のデバイス";
+"Subscriptions.Free.ActiveUntil" = "有効期限：";
+"Subscriptions.Free.LifetimeSubscription" = "買い切りプラン：";
+"Subscriptions.Free.RenewalDate" = "更新日：";
+"Subscriptions.Monthly.label" = "月額";
+/* Basic monthly data grant. Paid tiers are unlimited (plans.basic bandwidthModel=unlimited). */
+"Subscriptions.Package.Unlimited" = "無制限";
+"Subscriptions.Premium.description" = "ベーシックのすべての機能";
+"Subscriptions.Premium.description3" = "GeoIPルーティング";
+"Subscriptions.PurchasePending" = "購入を処理中です。お支払いが確認され次第、有効になります。";
+/* %1$@ = billed price of the selected subscription, %2$@ = Subscriptions.Monthly.label or Subscriptions.Yearly.label. */
+"Subscriptions.RenewalTerms" = "%2$@ %1$@、自動更新。「設定」からいつでも解約できます。";
+"Subscriptions.Segment.monthly" = "月額";
+"Subscriptions.Segment.yearly" = "年額";
+"Subscriptions.Subscriptions.title" = "サブスクリプション";
+"Subscriptions.Yearly.label" = "年額";
+"Subscriptions.button.title" = "購入";
+"Subscriptions.title" = "プラン";
+
+// MARK: - VPNError
+"VPNError.configurationVerificationFailed" = "内部エラーのため、現在サービスを提供できません。";
+"VPNError.explicitly_cancelled" = "操作が明示的にキャンセルされました。";
+"VPNError.file_writing_denied" = "ファイル書き込み権限が拒否されました。";
+
+// MARK: - WindowAction
+"WindowAction.close.noButton.title" = "いいえ";
+"WindowAction.close.title" = "本当にDuality VPNを終了しますか？VPN接続は切断されます。";
+"WindowAction.close.yesButton.title" = "はい";
+
+// MARK: - subscription
+"subscription.error_invalid_product" = "製品情報が無効です。";
+/* Subscription error messages */
+"subscription.error_network" = "ネットワークエラーが発生しました。接続を確認してください。";
+"subscription.error_payment_failed" = "支払いに失敗しました。もう一度お試しください。";
+"subscription.error_product_fetch_failed" = "製品情報を取得できません。";
+"subscription.error_restore_purchases_failed" = "以前の購入を復元できませんでした。";
+"subscription.error_server" = "サーバーエラーが発生しました。後でもう一度お試しください。";
+"subscription.error_validation_failed" = "検証に失敗しました。情報を確認してください。";

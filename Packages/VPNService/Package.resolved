@@ -1,0 +1,32 @@
+{
+  "pins" : [
+    {
+      "identity" : "pulse",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/kean/Pulse",
+      "state" : {
+        "branch" : "4.0.1",
+        "revision" : "f41d4d9597cd6e4611bb87bab70e23013c251177"
+      }
+    },
+    {
+      "identity" : "swift-log",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-log",
+      "state" : {
+        "branch" : "1.4.2",
+        "revision" : "5d66f7ba25daf4f94100e7022febf3c75e37a6c7"
+      }
+    },
+    {
+      "identity" : "tun2sockskit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/EbrahimTahernejad/Tun2SocksKit.git",
+      "state" : {
+        "revision" : "04e607172ac03a728f74dc08e1f0a737cb0528d4",
+        "version" : "4.11.0"
+      }
+    }
+  ],
+  "version" : 2
+}

@@ -1,0 +1,407 @@
+// Generated from tr.json
+// Language: tr
+// DO NOT EDIT - This file is auto-generated
+
+// MARK: - Account
+"Account.Change_Password" = "Şifreyi değiştir";
+"Account.DeleteAlert.Description" = "Hesabınızı silmek istediğinize emin misiniz?";
+"Account.DeleteAlert.Title" = "Hesabı sil";
+"Account.Delete_Account" = "Hesabı sil";
+"Account.LogoutAlert.Buttons.logout" = "Çıkış yap";
+"Account.LogoutAlert.Title" = "Çıkış yapmak istiyor musunuz?";
+"Account.NotVerified" = "Hesap doğrulanmadı";
+"Account.RestoreAlert.Title" = "Satın almalar başarıyla geri yüklendi";
+"Account.Restore_Purchases" = "Satın almaları geri yükle";
+"Account.Subscription.Button.Premium" = "Premium'u dene";
+"Account.Subscription.Description.NextReset" = "Sonraki sıfırlama";
+"Account.Subscription.Description.Package" = "Paket";
+"Account.Subscription.Description.Remaining" = "Kalan";
+"Account.Subscription.Description.RenewalDate" = "Yenileme tarihi";
+"Account.Subscription.Description.Status" = "Durum";
+"Account.Subscription.Description.SubscriptionPlan" = "Abonelik planı";
+"Account.Subscription.SubscriptionType.Basic" = "Temel";
+"Account.Subscription.SubscriptionType.Free" = "Ücretsiz";
+"Account.Title" = "Hesabım";
+"Account.Your_Current_Password" = "Mevcut şifreniz";
+"Account.Your_New_Email" = "Yeni e-posta adresiniz";
+
+// MARK: - Biometric
+"Biometric.buttonTitle.logout" = "Tamamen çıkış yap";
+
+// MARK: - ChangeEmail
+"ChangeEmail.Alert.EmailHadChanged.title" = "E-posta adresiniz başarıyla değiştirildi";
+"ChangeEmail.Title" = "E-postayı değiştir";
+
+// MARK: - ChangeLanguage
+"ChangeLanguage.Arabic" = "Arapça";
+"ChangeLanguage.Armenian" = "Ermenice";
+"ChangeLanguage.English" = "İngilizce";
+"ChangeLanguage.French" = "Fransızca";
+"ChangeLanguage.German" = "Almanca";
+"ChangeLanguage.Greek" = "Yunanca";
+"ChangeLanguage.Hindi" = "Hintçe";
+"ChangeLanguage.Indonesian" = "Endonezce";
+"ChangeLanguage.Italian" = "İtalyanca";
+"ChangeLanguage.Japanese" = "Japonca";
+"ChangeLanguage.Kazakh" = "Kazakça";
+"ChangeLanguage.Kyrgyz" = "Kırgızca";
+"ChangeLanguage.Polish" = "Lehçe";
+"ChangeLanguage.Portuguese" = "Portekizce";
+"ChangeLanguage.RestartRequired.Message" = "%@ dilini uygulamak için uygulamanın yeniden başlatılması gerekir. Şimdi yeniden başlatmak ister misiniz?";
+"ChangeLanguage.RestartRequired.RestartNow" = "Şimdi yeniden başlat";
+"ChangeLanguage.RestartRequired.Title" = "Yeniden başlatma gerekli";
+"ChangeLanguage.Romanian" = "Rumence";
+"ChangeLanguage.Russian" = "Rusça";
+"ChangeLanguage.Spanish" = "İspanyolca";
+"ChangeLanguage.Title" = "Dil";
+"ChangeLanguage.Turkish" = "Türkçe";
+"ChangeLanguage.Ukrainian" = "Ukraynaca";
+"ChangeLanguage.Uzbek" = "Özbekçe";
+"ChangeLanguage.Vietnamese" = "Vietnamca";
+
+// MARK: - ChangePassword
+"ChangePassword.Alert.PasswordHadChanged.title" = "Şifreniz başarıyla değiştirildi";
+"ChangePassword.NewPassword" = "Yeni şifre";
+"ChangePassword.RepeatPassword" = "Yeni şifreyi tekrar girin";
+"ChangePassword.Title" = "Şifreyi değiştir";
+
+// MARK: - ClientVersion
+"ClientVersion.alert.title" = "Uygulama sürümünüz güncel değil.\nLütfen güncelleyin.";
+
+// MARK: - Code
+"Code.Description" = "Kupon anahtarı, bir arkadaşınızın davet kodu ya da promosyon kodu: size geldiği gibi yazın.";
+"Code.Error.ActiveSubscription" = "Zaten aktif bir aboneliğiniz var. Kodu saklayın: mevcut aboneliğiniz bittiğinde kullanabilirsiniz.";
+"Code.Error.AlreadyRedeemed" = "Bu kod daha önce kullanılmış.";
+"Code.Error.AlreadyUsed" = "Hesabınız bu bonusu zaten aldı.";
+"Code.Error.Expired" = "Bu kodun süresi dolmuş veya kullanım hakkı kalmamış.";
+"Code.Error.NotFound" = "Bu kodu bulamadık. Kontrol edip tekrar deneyin.";
+"Code.Error.OwnCode" = "Bu sizin kendi davet kodunuz. Arkadaşlarınızla paylaşın.";
+"Code.Error.TooManyAttempts" = "Çok fazla deneme yapıldı. Daha sonra tekrar deneyin.";
+"Code.Error.Unavailable" = "Bu kod şu anda kullanılamıyor. Kod geçerliliğini koruyor: destek ekibine yazın, yardımcı olalım.";
+"Code.Error.UnlimitedTraffic" = "Planınızda zaten sınırsız trafik var, bu kod bir şey eklemez.";
+"Code.Placeholder" = "Kodunuz";
+"Code.Redeem" = "Kullan";
+"Code.Referral.Applied" = "Kod uygulandı. Bonus trafik hesabınıza eklendi.";
+"Code.Title" = "Kod girin";
+/* Answer to a redeemed voucher key. %1$@ = the plan's name (Common.Premium or Account.Subscription.SubscriptionType.Basic), %2$@ = the access_until date, formatted by the app. */
+"Code.Voucher.Redeemed" = "Kod kullanıldı: %1$@, %2$@ tarihine kadar geçerli.";
+
+// MARK: - Common
+"Common.Apple" = "Apple";
+"Common.Cancel" = "İptal";
+"Common.Connected" = "Bağlandı";
+"Common.Continue" = "Devam et";
+"Common.Decline" = "Reddet";
+"Common.Delete" = "Sil";
+"Common.Disconnected" = "Bağlantı kesildi";
+"Common.Done" = "Tamam";
+"Common.Email" = "E-posta";
+"Common.GB" = "GB";
+"Common.Google" = "Google";
+"Common.MB" = "MB";
+"Common.Premium" = "Premium";
+"Common.Retry" = "Tekrar dene";
+"Common.Update" = "Güncelle";
+
+// MARK: - CustomRouting
+"CustomRouting.FirstStep.Description" = "Kural oluştururken alanları adım adım doldurmanızı öneririz — adı ve ana sunucuyla başlayın, ardından sırayla devam edin";
+"CustomRouting.FirstStep.Title" = "Adım adım";
+"CustomRouting.addAnotherButton.title" = "Bir tane daha ekle";
+"CustomRouting.allcountry" = "Tüm ülkeler";
+"CustomRouting.bypass.description" = "VPN üzerinden yönlendirilmemesi gereken ülkeleri seçin";
+"CustomRouting.bypass.title" = "Atla";
+"CustomRouting.createButton.title" = "Oluştur";
+"CustomRouting.direction.description" = "«Yön» özelliğiyle, yönlendirme için belirli ülkeleri ve sunucuları seçebilirsiniz";
+"CustomRouting.direction.title" = "Yön";
+"CustomRouting.direction.toast.description" = "Hedef ülkeyi ve atanmış ağ geçidini seçerek kendi coğrafi kurallarınızı oluşturun";
+"CustomRouting.exclusion.toast.description" = "«Atla» özelliğiyle, trafiği VPN'i atlayıp doğrudan giden ülkeleri seçebilirsiniz";
+"CustomRouting.mainServer.description" = "Varsayılan ağ geçidi sunucusunu seçin";
+"CustomRouting.mainServer.excludeAll.title" = "Tümünü hariç tut";
+"CustomRouting.mainServer.title" = "Ana sunucu";
+"CustomRouting.mainServer.toast.description" = "Varsayılan sunucu seçiminiz, veri aktarımları için birincil bağlantıyı belirler.";
+"CustomRouting.name.placeholder" = "Kural adını girin";
+"CustomRouting.name.title" = "Ad";
+"CustomRouting.rule" = "Kural";
+"CustomRouting.saveButton.title" = "Değişiklikleri kaydet";
+"CustomRouting.selectedCountry" = "Ülke seç";
+"CustomRouting.selectedServer" = "Sunucu seç";
+"CustomRouting.settings.Button" = "Ayarlar";
+"CustomRouting.title" = "Kural oluşturma";
+
+// MARK: - Dashboard
+"Dashboard.ButtonTitle.Change" = "Değiştir";
+"Dashboard.ButtonTitle.Connect" = "Bağlan";
+"Dashboard.ButtonTitle.Connecting" = "Bağlanıyor";
+"Dashboard.ButtonTitle.Disconnect" = "Bağlantıyı kes";
+"Dashboard.ButtonTitle.Disconnecting" = "Bağlantı kesiliyor";
+"Dashboard.ButtonTitle.Settings" = "Geçerli kural ayarları";
+"Dashboard.ButtonTitle.TryItNow" = "Şimdi dene";
+"Dashboard.ConnectedInformation.MBS" = "Mb/sn";
+"Dashboard.ConnectedInformation.Ms" = "Ms";
+"Dashboard.ConnectedInformation.Ping" = "Ping";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.ConnectedInformation.PingMs" = "{ping} ms";
+"Dashboard.ConnectedInformation.Speed" = "Hız";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.ConnectedInformation.SpeedKbps" = "{speed} Kb/sn";
+"Dashboard.LimitExhausted.Button.Title" = "Hemen yükselt";
+"Dashboard.LimitExhausted.Description" = "Ücretsiz trafiğiniz bitti. Bir sonraki sıfırlamada yenilenir ya da trafik sınırı olmayan Premium'a geçin.";
+"Dashboard.LimitExhausted.Title" = "Limit doldu";
+"Dashboard.Traffic.Available" = "Kullanılabilir";
+"Dashboard.Traffic.NextReset" = "Sonraki sıfırlama";
+"Dashboard.Traffic.NextReset.Days" = "Gün";
+"Dashboard.Traffic.NextReset.Today" = "Sıfırlama bugün";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.Traffic.NextResetInDays" = "Sonraki sıfırlama {count} {count, plural, one {gün} other {gün}} sonra";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.Traffic.NextResetInHours" = "Sonraki sıfırlama {count} {count, plural, one {saat} other {saat}} sonra";
+"Dashboard.Traffic.Used" = "Kullanılan";
+"Dashboard.Welcome.Title" = "Duality VPN'e hoş geldiniz";
+
+// MARK: - Debug
+"Debug.appVersion" = "Uygulama sürümü";
+"Debug.buildNumber" = "Derleme numarası";
+
+// MARK: - Errors
+"Errors.EmptySecureStorage" = "Nesne güvenli depolamada bulunamadı";
+"Errors.EmptyServerList" = "Kullanılabilir sunucu bulunamadı";
+"Errors.NoVpnPrivacyPolicy" = "VPN gizlilik politikası yok";
+"Errors.TrafficNotAvailable" = "VPN trafiği kullanılamıyor";
+
+// MARK: - Fields
+"Fields.Email.Title" = "E-postanız";
+"Fields.Password.Title" = "Şifreniz";
+"Fields.Password_Confirm.Title" = "Şifreyi tekrar girin";
+
+// MARK: - FieldsErrors
+"FieldsErrors.Email.IsEmpty" = "Lütfen e-posta adresinizi girin";
+"FieldsErrors.Email.RegexFailed" = "Lütfen geçerli bir e-posta adresi girin";
+"FieldsErrors.Password.IsEmpty" = "Lütfen şifrenizi girin";
+"FieldsErrors.Password.PasswordsDontMatch" = "Şifreler eşleşmiyor. Lütfen tekrar girin";
+"FieldsErrors.Password.TooLong" = "Şifre çok uzun";
+"FieldsErrors.Password.TooLowPrivacy" = "Şifre en az 8 karakter olmalıdır";
+
+// MARK: - Menu
+"Menu.exit" = "Çıkış";
+
+// MARK: - Navigation
+"Navigation.Back" = "Geri";
+
+// MARK: - Network
+"Network.CustomRouting.Description" = "Hangi trafiğin VPN'den geçeceğini seçin";
+"Network.CustomRouting.Title" = "Özel yönlendirme";
+"Network.Routing.Description" = "Etkinleştirildiğinde, bulunduğunuz ülkedeki internet trafiği VPN üzerinden yönlendirilmez. Böylece yerel hizmetler daha hızlı çalışabilir, uluslararası trafik ise VPN ile korunmaya devam eder. Yerel içerik ve hizmetlere VPN'e uğramadan doğrudan erişilir.";
+"Network.Routing.Title" = "Bulunduğum ülkedeki trafiği VPN dışında tut";
+"Network.title" = "Ağ";
+
+// MARK: - NetworkError
+"NetworkError.Title" = "Bağlantı hatası";
+"NetworkError.invalidResponse" = "Geçersiz sunucu yanıtı";
+"NetworkError.noInternet" = "İnternet bağlantısı yok.";
+"NetworkError.sslError" = "Sunucu bağlantı hatası, lütfen VPN bağlantısını kesin";
+"NetworkError.timeout" = "İsteğin tamamlanması çok uzun sürdü. Lütfen internet bağlantınızı kontrol edip tekrar deneyin";
+"NetworkError.unauthorized" = "Bu işlem yalnızca oturum açmış kullanıcılar içindir";
+"NetworkError.unknown" = "Bir şeyler ters gitti";
+
+// MARK: - Notification
+"Notification.Message.Server_no_selected" = "Lütfen bir sunucu seçin";
+"Notification.Recommendation.Title" = "Bildirimleri açmanızı önemle tavsiye ederiz, çünkü:";
+"Notification.Switch.Description" = "Veri kullanımı, bağlantı durumu ve önemli güvenlik uyarıları hakkında zamanında güncellemeler alın.";
+"Notification.Switch.Title" = "Trafik durumunuz hakkında\nbilgi sahibi olun";
+"Notification.Title" = "Duality VPN";
+
+// MARK: - Paywall
+"Paywall.CTA.Subscribe" = "Abone olun";
+"Paywall.CTA.Trial" = "Ücretsiz deneyin";
+"Paywall.Feature.1" = "Dünya genelinde sunucular";
+"Paywall.Feature.2" = "Trafik sınırı yok";
+/* %1$@ = maxDevices from plans.premium (marketing metadata, not backend-enforced). */
+"Paywall.Feature.3" = "%1$@ cihaza kadar";
+"Paywall.Feature.4" = "Ülkeye göre akıllı yönlendirme";
+"Paywall.Onboarding.Title" = "Duality Premium'a geçin";
+"Paywall.Plan.Monthly" = "Aylık";
+"Paywall.Plan.PerMonth" = "aylık";
+"Paywall.Plan.PerYear" = "yıllık";
+/* Badge on the yearly plan. %1$@ = the saving against twelve monthly payments, formatted by the app (e.g. 45%). */
+"Paywall.Plan.Save" = "%1$@ tasarruf";
+"Paywall.Plan.Yearly" = "Yıllık";
+"Paywall.Privacy" = "Gizlilik Politikası";
+"Paywall.Renewal" = "Otomatik olarak yenilenir. İstediğiniz zaman Ayarlar'dan iptal edin.";
+"Paywall.Restore" = "Satın almaları geri yükle";
+"Paywall.Subtitle" = "Bir plan seçin. İstediğiniz zaman iptal edin.";
+"Paywall.Terms" = "Kullanım Koşulları";
+"Paywall.TrafficOut.Title" = "Ücretsiz trafiğiniz bitti";
+/* %1$@ = trial length from the store offer (e.g. 7 days), %2$@ = billed price of the product, %3$@ = Paywall.Plan.PerYear or Paywall.Plan.PerMonth. Empty when the product has no trial in this store. */
+"Paywall.Trial.Line" = "%1$@ ücretsiz, ardından %3$@ %2$@";
+
+// MARK: - PaywallBuilder
+/* Purchase button of the Adapty paywall when the selected plan has a free trial. %1$@ = trial length in days, from products.json (the paywall's plans share one length). The wording holds for 5 to 20 days in every locale. */
+"PaywallBuilder.CTA.Trial" = "%1$@ gün ücretsiz";
+
+// MARK: - PolicyAcceptance
+"PolicyAcceptance.Button.accept" = "Kabul et";
+"PolicyAcceptance.Error.description" = "Hizmeti kullanmaya devam etmek için tüm politikaları kabul etmeniz gerekir.";
+"PolicyAcceptance.Error.title" = "Politikalar kabul edilmedi";
+"PolicyAcceptance.Success.subtitle" = "Politikalarımızı kabul ettiğiniz için teşekkürler. Hizmeti kullanmaya devam edebilirsiniz.";
+"PolicyAcceptance.Success.title" = "Tüm politikalar kabul edildi";
+"PolicyAcceptance.Vpn.Title" = "VPN gizlilik politikasını kabul et";
+
+// MARK: - RecoverAccount
+"RecoverAccount.Prompt" = "E-posta adresinizi girin, şifrenizi sıfırlamak için bir bağlantı gönderelim";
+"RecoverAccount.Resend.Button" = "Tekrar gönder";
+"RecoverAccount.Resend.Prompt" = "E-postayı almadınız mı?";
+"RecoverAccount.Success.Title" = "Şifrenizi değiştirebileceğiniz bir bağlantı göndereceğiz.";
+"RecoverAccount.TitleButton" = "Şifreyi sıfırla";
+"RecoverAccount.Welcome" = "Şifreyi sıfırla";
+
+// MARK: - Referral
+/* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
+"Referral.Free.GB" = "Ücretsiz %1$@ GB";
+"Referral.Free.Title" = "Uygulamayı önerin ve kazanın";
+"Referral.Invited.Title" = "Davet ettiğiniz";
+"Referral.QR.Description" = "Arkadaşınızı davet etmek için taratın";
+"Referral.QR.GenerationFailed" = "QR kodu oluşturulamadı";
+"Referral.QR.LinkCopied" = "Bağlantı kopyalandı";
+"Referral.QR.ReferralLink" = "Davet bağlantınız";
+"Referral.QR.Share" = "Paylaş";
+"Referral.QR.Title" = "QR kodunu paylaş";
+"Referral.QR.Unavailable" = "QR kodu kullanılamıyor";
+"Referral.Share.InvitationTitle" = "Duality VPN davetiyesi";
+"Referral.Share.ShareLink" = "Bağlantıyı paylaş";
+"Referral.Share.ShareQR" = "QR kodunu paylaş";
+"Referral.Share.Subject" = "Duality VPN'i deneyin";
+"Referral.Share.Title" = "Paylaşılacak bağlantılar";
+"Referral.Subtitle" = "Duality VPN'i arkadaşlarınızla paylaşın: kayıt olduklarında ikiniz de ücretsiz trafik kazanırsınız.";
+"Referral.Title" = "Arkadaşını davet et";
+
+// MARK: - Router
+"Router.Computer" = "Router bilgisayardan kurulur. Bağlantıyı kendinize gönderin ve orada açın.";
+"Router.Description" = "VPN'i router'ınıza bir kez kurduğunuzda, televizyonlar ve oyun konsolları dahil evdeki tüm cihazlar VPN üzerinden bağlanır.";
+"Router.OpenGuide" = "Kılavuzu aç";
+"Router.SendLink" = "Bağlantıyı kendime gönder";
+"Router.Supported" = "Şimdilik OpenWrt çalıştıran router'larla çalışır.";
+"Router.Title" = "Router kurulumu";
+
+// MARK: - Routing
+"Routing.Custom_Routing.Tailor_VPN.Gift.description" = "Şimdi bildirimleri açarsanız";
+/* %1$@ = free welcome gift GB from plans.free.welcomeGb (1). */
+"Routing.Custom_Routing.Tailor_VPN.Gift.title" = "%1$@ GB hediye";
+"Routing.Custom_Routing.Tailor_VPN.Instantly.description" = "VPN aniden kesilirse, anında bildirim alırsınız";
+"Routing.Custom_Routing.Tailor_VPN.Instantly.title" = "Kesintilerden anında haberdar olun";
+"Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.description" = "Kalan trafiğinizi her zaman bilirsiniz";
+"Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.title" = "Trafiği izle";
+"Routing.Custom_Routing.Tailor_VPN.Updates.description" = "Hiçbir güvenlik yamasını veya yeni özelliği kaçırmayın";
+"Routing.Custom_Routing.Tailor_VPN.Updates.title" = "Önemli güncellemeleri alın";
+"Routing.Custom_Routing.create_new_rule" = "Yeni oluştur";
+"Routing.Custom_Routing.your_rules.bypass" = "Atla:";
+"Routing.Custom_Routing.your_rules.direction" = "Yön:";
+"Routing.Custom_Routing.your_rules.main_server" = "Ana sunucu:";
+"Routing.EmptyList" = "Liste boş";
+"Routing.EmptyState.Feature1.description" = "Belirli ülkeler için VPN'i atlayın ve yerel içeriğe doğrudan erişin";
+"Routing.EmptyState.Feature1.title" = "Ülkeleri hariç tut";
+"Routing.EmptyState.Feature2.description" = "Daha iyi erişim için belirli ülkeleri seçtiğiniz sunucular üzerinden yönlendirin";
+"Routing.EmptyState.Feature2.title" = "Yönlendirilmiş trafik";
+"Routing.EmptyState.Feature3.description" = "Farklı ihtiyaçlar için sınırsız özel yönlendirme yapılandırması oluşturun";
+"Routing.EmptyState.Feature3.title" = "Birden çok kural";
+"Routing.EmptyState.Feature4.description" = "VPN trafiğinizin her hedef için nasıl yönlendirileceğini yönetin";
+"Routing.EmptyState.Feature4.title" = "Tam kontrol";
+"Routing.UnnamedRule" = "Adsız kural";
+"Routing.routing.title" = "Yönlendirme";
+
+// MARK: - RoutingOnboarding
+"RoutingOnboarding.Button.Title" = "Yeni kural oluştur";
+"RoutingOnboarding.DirectTraffic.Description" = "Sık kullandığınız kaynaklara kendi ülkeniz üzerinden daha hızlı erişin";
+"RoutingOnboarding.ExcludeCountries.Description" = "Seçilen ülkelerden gelen yerel trafik VPN tünelinin dışına çıkar";
+"RoutingOnboarding.ExcludeEverything.Description" = "Hangi yönlerin VPN'i kullanacağını seçin";
+"RoutingOnboarding.ExcludeEverything.Title" = "Her şeyi hariç tut";
+
+// MARK: - SelectedServer
+"SelectedServer.upgradeButton.title" = "Premium'a yükselt";
+
+// MARK: - Settings
+"Settings.About_Section" = "Hakkında";
+"Settings.KillSwitch.Description" = "VPN açıkken, bağlantı kopsa bile VPN dışındaki tüm trafiği engeller. Yerel ağınızdaki cihazlara erişmeye devam edebilirsiniz.";
+"Settings.KillSwitch.SystemDescription" = "Android, VPN dışındaki trafiği yalnızca sistemin VPN ayarlarında Duality VPN için \"Her zaman açık VPN\" ve \"VPN'siz bağlantıları engelle\" açıksa engeller.";
+"Settings.KillSwitch.Title" = "Kill switch";
+"Settings.New" = "Yeni";
+"Settings.Notifications" = "Bildirimler";
+"Settings.PrivacyPolicy" = "Gizlilik Politikası";
+"Settings.Profile_Section" = "Profil ayarları";
+"Settings.RateUs" = "Bize puan ver";
+"Settings.SelectServer" = "Sunucu seç";
+"Settings.Subscriptions" = "Abonelikler";
+"Settings.TermsOfService" = "Kullanım Koşulları";
+"Settings.Title" = "Ayarlar";
+
+// MARK: - SigIn
+"SigIn.Continue" = "Şununla devam et";
+"SigIn.Or" = "Veya";
+
+// MARK: - SignIn
+"SignIn.ForgotPassword" = "Şifrenizi mi unuttunuz?";
+"SignIn.NoAccount.Prompt" = "Hesabınız yok mu?";
+"SignIn.NoAccount.SignUp" = "Kayıt ol";
+"SignIn.TitleButton" = "Giriş yap";
+"SignIn.Welcome" = "Tekrar hoş geldiniz";
+"SignIn.Welcome.Subtitle" = "Duality VPN'e giriş yapın";
+
+// MARK: - SignUp
+"SignUp.Account.Prompt" = "Zaten hesabınız var mı?";
+"SignUp.Account.SignIn" = "Giriş yap";
+"SignUp.Registration.Bandwidth" = "%1$@'nı kabul ediyorum: bu veriler hizmeti ve ağı iyileştirmek için toplanır.";
+"SignUp.Registration.BandwidthPolicy" = "Bant Genişliği Toplama Politikası";
+"SignUp.Registration.Privacy" = "%1$@'nı kabul ediyorum.";
+"SignUp.Registration.PrivacyPolicy" = "Gizlilik Politikası";
+"SignUp.Registration.ToC" = "%1$@'nı kabul ediyorum: hizmeti kullandığım ülkenin yasalarını çiğnemeyeceğim ve hizmetin ücretini ödeyeceğim.";
+"SignUp.Registration.Welcome" = "Kayıt";
+"SignUp.Subtitle" = "Duality VPN'i kullanmak için hesap oluşturun.";
+"SignUp.TitleButton" = "Kayıt ol";
+"SignUp.Welcome" = "Hoş geldiniz";
+"SignUp.WithApple" = "Apple ile kayıt ol";
+"SignUp.WithEmail" = "E-posta ile kayıt ol";
+"SignUp.WithGoogle" = "Google ile kayıt ol";
+
+// MARK: - Subscriptions
+"Subscriptions.Basic.description" = "Dünya genelinde sunuculara erişim";
+"Subscriptions.Basic.description2" = "Sınırsız hız";
+"Subscriptions.Basic.description3" = "1 sunucuda sınırlı sayıda kullanıcı";
+"Subscriptions.Feature.NoLogs" = "Kayıt tutulmaz";
+/* %1$@ = maxDevices from plans (marketing metadata, not backend-enforced). */
+"Subscriptions.Feature.UpTo" = "%1$@ cihaza kadar";
+"Subscriptions.Free.ActiveUntil" = "Son geçerlilik tarihi:";
+"Subscriptions.Free.LifetimeSubscription" = "Ömür boyu abonelik:";
+"Subscriptions.Free.RenewalDate" = "Yenileme tarihi:";
+"Subscriptions.Monthly.label" = "aylık";
+/* Basic monthly data grant. Paid tiers are unlimited (plans.basic bandwidthModel=unlimited). */
+"Subscriptions.Package.Unlimited" = "Sınırsız";
+"Subscriptions.Premium.description" = "Tüm Temel özellikler";
+"Subscriptions.Premium.description3" = "GeoIP yönlendirme";
+"Subscriptions.PurchasePending" = "Satın alma işleminiz işleniyor. Ödeme onaylanır onaylanmaz etkinleştirilecek.";
+/* %1$@ = billed price of the selected subscription, %2$@ = Subscriptions.Monthly.label or Subscriptions.Yearly.label. */
+"Subscriptions.RenewalTerms" = "%1$@ (%2$@), otomatik yenilenir. İstediğiniz zaman Ayarlar'dan iptal edin.";
+"Subscriptions.Segment.monthly" = "Aylık";
+"Subscriptions.Segment.yearly" = "Yıllık";
+"Subscriptions.Subscriptions.title" = "Abonelik";
+"Subscriptions.Yearly.label" = "yıllık";
+"Subscriptions.button.title" = "Satın al";
+"Subscriptions.title" = "Planlar";
+
+// MARK: - VPNError
+"VPNError.configurationVerificationFailed" = "Dahili bir hata nedeniyle şu anda hizmet veremiyoruz.";
+"VPNError.explicitly_cancelled" = "İşlem iptal edildi.";
+"VPNError.file_writing_denied" = "Dosya yazma izni reddedildi.";
+
+// MARK: - WindowAction
+"WindowAction.close.noButton.title" = "Hayır";
+"WindowAction.close.title" = "Duality VPN'den çıkmak istediğinize emin misiniz? VPN bağlantısı sonlandırılacak.";
+"WindowAction.close.yesButton.title" = "Evet";
+
+// MARK: - subscription
+"subscription.error_invalid_product" = "Ürün bilgisi geçersiz.";
+/* Subscription error messages */
+"subscription.error_network" = "Ağ hatası oluştu. Lütfen bağlantınızı kontrol edin.";
+"subscription.error_payment_failed" = "Ödeme başarısız. Lütfen tekrar deneyin.";
+"subscription.error_product_fetch_failed" = "Ürün bilgisi alınamadı.";
+"subscription.error_restore_purchases_failed" = "Önceki satın almalar geri yüklenemedi.";
+"subscription.error_server" = "Sunucu hatası oluştu. Lütfen daha sonra tekrar deneyin.";
+"subscription.error_validation_failed" = "Doğrulama başarısız. Lütfen bilgilerinizi kontrol edin.";

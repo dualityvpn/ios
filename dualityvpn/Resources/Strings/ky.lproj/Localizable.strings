@@ -1,0 +1,407 @@
+// Generated from ky.json
+// Language: ky
+// DO NOT EDIT - This file is auto-generated
+
+// MARK: - Account
+"Account.Change_Password" = "Сырсөздү өзгөртүү";
+"Account.DeleteAlert.Description" = "Чындап эле аккаунтуңузду өчүргүңүз келеби?";
+"Account.DeleteAlert.Title" = "Аккаунтту өчүрүү";
+"Account.Delete_Account" = "Аккаунтту өчүрүү";
+"Account.LogoutAlert.Buttons.logout" = "Чыгуу";
+"Account.LogoutAlert.Title" = "Чыгууну ырастайсызбы?";
+"Account.NotVerified" = "Аккаунт ырасталган эмес";
+"Account.RestoreAlert.Title" = "Сатып алуулар ийгиликтүү калыбына келтирилди";
+"Account.Restore_Purchases" = "Сатып алууларды калыбына келтирүү";
+"Account.Subscription.Button.Premium" = "Premium-ду сынап көрүү";
+"Account.Subscription.Description.NextReset" = "Кийинки калыбына келтирүү";
+"Account.Subscription.Description.Package" = "Пакет";
+"Account.Subscription.Description.Remaining" = "Калды";
+"Account.Subscription.Description.RenewalDate" = "Жаңыртуу күнү";
+"Account.Subscription.Description.Status" = "Абалы";
+"Account.Subscription.Description.SubscriptionPlan" = "Тариф";
+"Account.Subscription.SubscriptionType.Basic" = "Негизги";
+"Account.Subscription.SubscriptionType.Free" = "Акысыз";
+"Account.Title" = "Менин аккаунтум";
+"Account.Your_Current_Password" = "Учурдагы сырсөзүңүз";
+"Account.Your_New_Email" = "Жаңы электрондук почтаңыз";
+
+// MARK: - Biometric
+"Biometric.buttonTitle.logout" = "Толук чыгуу";
+
+// MARK: - ChangeEmail
+"ChangeEmail.Alert.EmailHadChanged.title" = "Электрондук почта дарегиңиз ийгиликтүү өзгөрдү";
+"ChangeEmail.Title" = "Электрондук почтаны өзгөртүү";
+
+// MARK: - ChangeLanguage
+"ChangeLanguage.Arabic" = "Арабча";
+"ChangeLanguage.Armenian" = "Армянча";
+"ChangeLanguage.English" = "Англисче";
+"ChangeLanguage.French" = "Французча";
+"ChangeLanguage.German" = "Немисче";
+"ChangeLanguage.Greek" = "Грекче";
+"ChangeLanguage.Hindi" = "Хинди";
+"ChangeLanguage.Indonesian" = "Индонезияча";
+"ChangeLanguage.Italian" = "Италянча";
+"ChangeLanguage.Japanese" = "Жапонча";
+"ChangeLanguage.Kazakh" = "Казакча";
+"ChangeLanguage.Kyrgyz" = "Кыргызча";
+"ChangeLanguage.Polish" = "Полякча";
+"ChangeLanguage.Portuguese" = "Португалча";
+"ChangeLanguage.RestartRequired.Message" = "%@ тилин колдонуу үчүн колдонмо кайра ишке киргизилиши керек. Азыр кайра ишке киргизесизби?";
+"ChangeLanguage.RestartRequired.RestartNow" = "Азыр кайра ишке киргизүү";
+"ChangeLanguage.RestartRequired.Title" = "Кайра ишке киргизүү талап кылынат";
+"ChangeLanguage.Romanian" = "Румынча";
+"ChangeLanguage.Russian" = "Орусча";
+"ChangeLanguage.Spanish" = "Испанча";
+"ChangeLanguage.Title" = "Тил";
+"ChangeLanguage.Turkish" = "Түркчө";
+"ChangeLanguage.Ukrainian" = "Украинче";
+"ChangeLanguage.Uzbek" = "Өзбекче";
+"ChangeLanguage.Vietnamese" = "Вьетнамча";
+
+// MARK: - ChangePassword
+"ChangePassword.Alert.PasswordHadChanged.title" = "Сырсөзүңүз ийгиликтүү өзгөртүлдү";
+"ChangePassword.NewPassword" = "Жаңы сырсөз";
+"ChangePassword.RepeatPassword" = "Жаңы сырсөздү кайталаңыз";
+"ChangePassword.Title" = "Сырсөздү өзгөртүү";
+
+// MARK: - ClientVersion
+"ClientVersion.alert.title" = "Колдонмо версияңыз эскирген.\nЖаңылаңыз.";
+
+// MARK: - Code
+"Code.Description" = "Ваучер ачкычы, досуңуздун реферал коду же промокод: аны алган түрүндө киргизиңиз.";
+"Code.Error.ActiveSubscription" = "Сизде активдүү жазылуу бар. Кодду сактап коюңуз: учурдагы жазылуу бүткөндөн кийин аны активдештире аласыз.";
+"Code.Error.AlreadyRedeemed" = "Бул код мурун эле активдештирилген.";
+"Code.Error.AlreadyUsed" = "Аккаунтуңуз бул бонусту мурун эле алган.";
+"Code.Error.Expired" = "Бул коддун мөөнөтү бүткөн же колдонуу лимити түгөнгөн.";
+"Code.Error.NotFound" = "Мындай код табылган жок. Текшерип, кайра аракет кылыңыз.";
+"Code.Error.OwnCode" = "Бул сиздин өзүңүздүн реферал кодуңуз. Аны досторуңуз менен бөлүшүңүз.";
+"Code.Error.TooManyAttempts" = "Аракет өтө көп болду. Кийинчерээк кайра аракет кылыңыз.";
+"Code.Error.Unavailable" = "Бул кодду азыр активдештирүү мүмкүн эмес. Ал жарактуу бойдон калат: колдоо кызматына жазыңыз, биз жардам беребиз.";
+"Code.Error.UnlimitedTraffic" = "Тарифиңизде трафик чексиз, ошондуктан бул код эч нерсе кошпойт.";
+"Code.Placeholder" = "Сиздин кодуңуз";
+"Code.Redeem" = "Активдештирүү";
+"Code.Referral.Applied" = "Код колдонулду. Бонус трафик аккаунтуңузга кошулду.";
+"Code.Title" = "Кодду киргизүү";
+/* Answer to a redeemed voucher key. %1$@ = the plan's name (Common.Premium or Account.Subscription.SubscriptionType.Basic), %2$@ = the access_until date, formatted by the app. */
+"Code.Voucher.Redeemed" = "Код активдештирилди: %1$@, %2$@ чейин.";
+
+// MARK: - Common
+"Common.Apple" = "Apple";
+"Common.Cancel" = "Жокко чыгаруу";
+"Common.Connected" = "Туташкан";
+"Common.Continue" = "Улантуу";
+"Common.Decline" = "Четке кагуу";
+"Common.Delete" = "Өчүрүү";
+"Common.Disconnected" = "Ажыратылган";
+"Common.Done" = "Даяр";
+"Common.Email" = "Электрондук почта";
+"Common.GB" = "ГБ";
+"Common.Google" = "Google";
+"Common.MB" = "МБ";
+"Common.Premium" = "Premium";
+"Common.Retry" = "Кайталоо";
+"Common.Update" = "Жаңылоо";
+
+// MARK: - CustomRouting
+"CustomRouting.FirstStep.Description" = "Эреже түзгөндө талааларды кадам-кадам толтурууну сунуштайбыз — ат жана негизги сервер менен баштаңыз, андан кийин ирети менен улантыңыз";
+"CustomRouting.FirstStep.Title" = "Кадамдап";
+"CustomRouting.addAnotherButton.title" = "Дагы бирин кошуу";
+"CustomRouting.allcountry" = "Бардык өлкөлөр";
+"CustomRouting.bypass.description" = "VPN аркылуу багытталбай турган өлкөлөрдү тандаңыз";
+"CustomRouting.bypass.title" = "Айланып өтүү";
+"CustomRouting.createButton.title" = "Түзүү";
+"CustomRouting.direction.description" = "«Багыт» функциясы менен белгилүү өлкөлөрдү жана алардын трафиги үчүн серверлерди тандай аласыз";
+"CustomRouting.direction.title" = "Багыт";
+"CustomRouting.direction.toast.description" = "Максаттуу өлкөнү жана анын дайындалган шлюзун тандоо менен өзүңүздүн гео эрежелериңизди түзүңүз";
+"CustomRouting.exclusion.toast.description" = "«Айланып өтүү» функциясы менен трафиги VPN-ди айланып өтүп түз кетчү өлкөлөрдү тандай аласыз";
+"CustomRouting.mainServer.description" = "Демейки шлюз серверин тандаңыз";
+"CustomRouting.mainServer.excludeAll.title" = "Бардыгын чыгаруу";
+"CustomRouting.mainServer.title" = "Негизги сервер";
+"CustomRouting.mainServer.toast.description" = "Демейки сервер тандооңуз дайындарды өткөрүү үчүн негизги байланышты аныктайт.";
+"CustomRouting.name.placeholder" = "Эреженин атын киргизиңиз";
+"CustomRouting.name.title" = "Аталышы";
+"CustomRouting.rule" = "Эреже";
+"CustomRouting.saveButton.title" = "Өзгөртүүлөрдү сактоо";
+"CustomRouting.selectedCountry" = "Өлкөнү тандаңыз";
+"CustomRouting.selectedServer" = "Серверди тандаңыз";
+"CustomRouting.settings.Button" = "Параметрлер";
+"CustomRouting.title" = "Эреже түзүү";
+
+// MARK: - Dashboard
+"Dashboard.ButtonTitle.Change" = "Өзгөртүү";
+"Dashboard.ButtonTitle.Connect" = "Туташуу";
+"Dashboard.ButtonTitle.Connecting" = "Туташууда";
+"Dashboard.ButtonTitle.Disconnect" = "Ажыратуу";
+"Dashboard.ButtonTitle.Disconnecting" = "Ажыратылууда";
+"Dashboard.ButtonTitle.Settings" = "Учурдагы эреже параметрлери";
+"Dashboard.ButtonTitle.TryItNow" = "Азыр сынап көрүңүз";
+"Dashboard.ConnectedInformation.MBS" = "Мб/с";
+"Dashboard.ConnectedInformation.Ms" = "мс";
+"Dashboard.ConnectedInformation.Ping" = "Пинг";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.ConnectedInformation.PingMs" = "{ping} мс";
+"Dashboard.ConnectedInformation.Speed" = "Ылдамдык";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.ConnectedInformation.SpeedKbps" = "{speed} Кб/с";
+"Dashboard.LimitExhausted.Button.Title" = "Premium-га өтүү";
+"Dashboard.LimitExhausted.Description" = "Акысыз трафик түгөндү. Ал кийинки калыбына келтирүүдө кайра берилет же трафик лимити жок Premium алыңыз.";
+"Dashboard.LimitExhausted.Title" = "Чек түгөндү";
+"Dashboard.Traffic.Available" = "Жеткиликтүү";
+"Dashboard.Traffic.NextReset" = "Кийинки калыбына келтирүүгө чейин";
+"Dashboard.Traffic.NextReset.Days" = "Күн";
+"Dashboard.Traffic.NextReset.Today" = "Кийинки калыбына келтирүү бүгүн";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.Traffic.NextResetInDays" = "Кийинки калыбына келтирүү {count} {count, plural, one {күндөн} other {күндөн}} кийин";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.Traffic.NextResetInHours" = "Кийинки калыбына келтирүү {count} {count, plural, one {сааттан} other {сааттан}} кийин";
+"Dashboard.Traffic.Used" = "Колдонулду";
+"Dashboard.Welcome.Title" = "Duality VPN-ге кош келдиңиз";
+
+// MARK: - Debug
+"Debug.appVersion" = "Колдонмо версиясы";
+"Debug.buildNumber" = "Build номери";
+
+// MARK: - Errors
+"Errors.EmptySecureStorage" = "Корголгон сактагычтан объект табылган жок";
+"Errors.EmptyServerList" = "Жеткиликтүү серверлер табылган жок";
+"Errors.NoVpnPrivacyPolicy" = "VPN купуялык саясаты жок";
+"Errors.TrafficNotAvailable" = "VPN трафиги жеткиликсиз";
+
+// MARK: - Fields
+"Fields.Email.Title" = "Электрондук почтаңыз";
+"Fields.Password.Title" = "Сырсөзүңүз";
+"Fields.Password_Confirm.Title" = "Сырсөздү кайталаңыз";
+
+// MARK: - FieldsErrors
+"FieldsErrors.Email.IsEmpty" = "Электрондук почта дарегин киргизиңиз";
+"FieldsErrors.Email.RegexFailed" = "Жарактуу электрондук почта дарегин киргизиңиз";
+"FieldsErrors.Password.IsEmpty" = "Сырсөздү киргизиңиз";
+"FieldsErrors.Password.PasswordsDontMatch" = "Сырсөздөр дал келген жок";
+"FieldsErrors.Password.TooLong" = "Сырсөз өтө узун";
+"FieldsErrors.Password.TooLowPrivacy" = "Сырсөз кеминде 8 белгиден турушу керек";
+
+// MARK: - Menu
+"Menu.exit" = "Чыгуу";
+
+// MARK: - Navigation
+"Navigation.Back" = "Артка";
+
+// MARK: - Network
+"Network.CustomRouting.Description" = "Кайсы трафик VPN аркылуу өтөрүн тандаңыз";
+"Network.CustomRouting.Title" = "Ыңгайлаштырылган багыттоо";
+"Network.Routing.Description" = "Күйгүзүлгөндө, азыркы өлкөңүздөгү сайттарга жана кызматтарга баруучу трафик VPN аркылуу өтпөйт. Жергиликтүү кызматтар тезирээк ачылат, ал эми башка өлкөлөргө баруучу трафик мурдагыдай эле VPN аркылуу өтөт.";
+"Network.Routing.Title" = "Учурдагы өлкөмдөгү трафикти VPN аркылуу багыттабоо";
+"Network.title" = "Тармак";
+
+// MARK: - NetworkError
+"NetworkError.Title" = "Туташуу катасы";
+"NetworkError.invalidResponse" = "Сервердин жообу туура эмес";
+"NetworkError.noInternet" = "Интернет байланышы жок.";
+"NetworkError.sslError" = "Сервер байланыш катасы, VPN-ди ажыратыңыз";
+"NetworkError.timeout" = "Сурам өтө көп убакыт алды. Интернет байланышыңызды текшерип кайра аракет кылыңыз";
+"NetworkError.unauthorized" = "Бул ыкма авторизацияланган колдонуучуларга гана жеткиликтүү";
+"NetworkError.unknown" = "Бирдеме туура эмес болду";
+
+// MARK: - Notification
+"Notification.Message.Server_no_selected" = "Сервер тандаңыз";
+"Notification.Recommendation.Title" = "Билдирмелерди иштетүүнү сунуштайбыз, анткени:";
+"Notification.Switch.Description" = "Трафикти колдонуу, байланыш абалы жана маанилүү коопсуздук эскертүүлөрү тууралуу убагында кабар алыңыз.";
+"Notification.Switch.Title" = "Трафик абалыңыз тууралуу\nмаалыматтуу болуңуз";
+"Notification.Title" = "Duality VPN";
+
+// MARK: - Paywall
+"Paywall.CTA.Subscribe" = "Жазылуу";
+"Paywall.CTA.Trial" = "Акысыз сынап көрүү";
+"Paywall.Feature.1" = "Дүйнө жүзүндөгү серверлер";
+"Paywall.Feature.2" = "Трафик лимити жок";
+/* %1$@ = maxDevices from plans.premium (marketing metadata, not backend-enforced). */
+"Paywall.Feature.3" = "%1$@ түзмөккө чейин";
+"Paywall.Feature.4" = "Өлкөлөр боюнча акылдуу багыттоо";
+"Paywall.Onboarding.Title" = "Duality Premium алыңыз";
+"Paywall.Plan.Monthly" = "Айлык";
+"Paywall.Plan.PerMonth" = "айына";
+"Paywall.Plan.PerYear" = "жылына";
+/* Badge on the yearly plan. %1$@ = the saving against twelve monthly payments, formatted by the app (e.g. 45%). */
+"Paywall.Plan.Save" = "%1$@ үнөмдөө";
+"Paywall.Plan.Yearly" = "Жылдык";
+"Paywall.Privacy" = "Купуялык саясаты";
+"Paywall.Renewal" = "Автоматтык түрдө узартылат. Параметрлерден каалаган убакта жокко чыгарсаңыз болот.";
+"Paywall.Restore" = "Сатып алууларды калыбына келтирүү";
+"Paywall.Subtitle" = "Тарифти тандаңыз. Каалаган убакта жокко чыгарсаңыз болот.";
+"Paywall.Terms" = "Шарттар жана талаптар";
+"Paywall.TrafficOut.Title" = "Акысыз трафик түгөндү";
+/* %1$@ = trial length from the store offer (e.g. 7 days), %2$@ = billed price of the product, %3$@ = Paywall.Plan.PerYear or Paywall.Plan.PerMonth. Empty when the product has no trial in this store. */
+"Paywall.Trial.Line" = "%1$@ акысыз, андан кийин %3$@ %2$@";
+
+// MARK: - PaywallBuilder
+/* Purchase button of the Adapty paywall when the selected plan has a free trial. %1$@ = trial length in days, from products.json (the paywall's plans share one length). The wording holds for 5 to 20 days in every locale. */
+"PaywallBuilder.CTA.Trial" = "%1$@ күн акысыз";
+
+// MARK: - PolicyAcceptance
+"PolicyAcceptance.Button.accept" = "Кабыл алуу";
+"PolicyAcceptance.Error.description" = "Кызматты колдонуу үчүн бардык саясаттарды кабыл алуу керек.";
+"PolicyAcceptance.Error.title" = "Саясаттар кабыл алынган жок";
+"PolicyAcceptance.Success.subtitle" = "Биздин саясаттарды кабыл алганыңыз үчүн рахмат. Кызматты колдонууну улантсаңыз болот.";
+"PolicyAcceptance.Success.title" = "Бардык саясаттар кабыл алынды";
+"PolicyAcceptance.Vpn.Title" = "VPN купуялык саясатын кабыл алуу";
+
+// MARK: - RecoverAccount
+"RecoverAccount.Prompt" = "Электрондук почта дарегиңизди киргизиңиз, биз сизге сырсөздү калыбына келтирүү шилтемесин жөнөтөбүз";
+"RecoverAccount.Resend.Button" = "Кайра жөнөтүү";
+"RecoverAccount.Resend.Prompt" = "Кат келген жокпу?";
+"RecoverAccount.Success.Title" = "Биз сизге сырсөздү өзгөртө турган шилтемени жөнөтөбүз.";
+"RecoverAccount.TitleButton" = "Сырсөздү калыбына келтирүү";
+"RecoverAccount.Welcome" = "Сырсөздү калыбына келтирүү";
+
+// MARK: - Referral
+/* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
+"Referral.Free.GB" = "Акысыз %1$@ ГБ";
+"Referral.Free.Title" = "Колдонмону сунуштаңыз жана алыңыз";
+"Referral.Invited.Title" = "Сиз чакырдыңыз";
+"Referral.QR.Description" = "Дос сунуштоо үчүн скандаңыз";
+"Referral.QR.GenerationFailed" = "QR код түзүү ишке ашпады";
+"Referral.QR.LinkCopied" = "Шилтеме көчүрүлдү";
+"Referral.QR.ReferralLink" = "Сиздин сунуш шилтемеңиз";
+"Referral.QR.Share" = "Бөлүшүү";
+"Referral.QR.Title" = "QR кодду бөлүшүү";
+"Referral.QR.Unavailable" = "QR код жеткиликсиз";
+"Referral.Share.InvitationTitle" = "Duality VPN-ге чакыруу";
+"Referral.Share.ShareLink" = "Шилтемени бөлүшүү";
+"Referral.Share.ShareQR" = "QR-ды бөлүшүү";
+"Referral.Share.Subject" = "Duality VPN-ди сынап көрүңүз";
+"Referral.Share.Title" = "Бөлүшүү шилтемелери";
+"Referral.Subtitle" = "Duality VPN-ди досторуңуз менен бөлүшүңүз, алар катталганда экөөңүз тең акысыз трафик аласыз.";
+"Referral.Title" = "Дос сунуштоо";
+
+// MARK: - Router
+"Router.Computer" = "Роутер компьютерден орнотулат. Шилтемени өзүңүзгө жөнөтүп, аны ошол жерден ачыңыз.";
+"Router.Description" = "VPN'ди роутерге бир жолу орнотуңуз, ошондо үйдөгү бардык түзмөктөр, анын ичинде телевизорлор жана оюн консолдору, ал аркылуу иштейт.";
+"Router.OpenGuide" = "Нускаманы ачуу";
+"Router.SendLink" = "Шилтемени өзүмө жөнөтүү";
+"Router.Supported" = "Азырынча OpenWrt орнотулган роутерлер менен иштейт.";
+"Router.Title" = "Роутерди орнотуу";
+
+// MARK: - Routing
+"Routing.Custom_Routing.Tailor_VPN.Gift.description" = "Эгер билдирмелерди азыр иштетсеңиз";
+/* %1$@ = free welcome gift GB from plans.free.welcomeGb (1). */
+"Routing.Custom_Routing.Tailor_VPN.Gift.title" = "Белек катары %1$@ГБ";
+"Routing.Custom_Routing.Tailor_VPN.Instantly.description" = "Эгер VPN кокусунан ажыраса, дароо эскертүү аласыз";
+"Routing.Custom_Routing.Tailor_VPN.Instantly.title" = "Каталар жөнүндө дароо билиңиз";
+"Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.description" = "Канча трафик калганын дайыма билесиз";
+"Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.title" = "Трафикти көзөмөлдөө";
+"Routing.Custom_Routing.Tailor_VPN.Updates.description" = "Коопсуздук оңдоолорун жана жаңы функцияларды өткөрүп жибербейсиз";
+"Routing.Custom_Routing.Tailor_VPN.Updates.title" = "Маанилүү жаңылоолорду алыңыз";
+"Routing.Custom_Routing.create_new_rule" = "Жаңы түзүү";
+"Routing.Custom_Routing.your_rules.bypass" = "Айланып өтүү:";
+"Routing.Custom_Routing.your_rules.direction" = "Багыт:";
+"Routing.Custom_Routing.your_rules.main_server" = "Негизги сервер:";
+"Routing.EmptyList" = "Тизме бош";
+"Routing.EmptyState.Feature1.description" = "Жергиликтүү мазмунга түз кирүү үчүн белгилүү өлкөлөр үчүн VPN-ди айланып өтүү";
+"Routing.EmptyState.Feature1.title" = "Өлкөлөрдү чыгаруу";
+"Routing.EmptyState.Feature2.description" = "Оптималдаштырылган кирүү үчүн белгилүү өлкөлөрдү тандалган серверлер аркылуу багыттаңыз";
+"Routing.EmptyState.Feature2.title" = "Түз трафик";
+"Routing.EmptyState.Feature3.description" = "Ар кандай муктаждыктар үчүн чексиз ыңгайлаштырылган багыттоо конфигурацияларын түзүңүз";
+"Routing.EmptyState.Feature3.title" = "Бир нече эреже";
+"Routing.EmptyState.Feature4.description" = "VPN трафигиңиз ар бир дайындалган орунга кантип багытталганын башкарыңыз";
+"Routing.EmptyState.Feature4.title" = "Толук көзөмөл";
+"Routing.UnnamedRule" = "Аталышы жок эреже";
+"Routing.routing.title" = "Багыттоо";
+
+// MARK: - RoutingOnboarding
+"RoutingOnboarding.Button.Title" = "Жаңы эреже түзүү";
+"RoutingOnboarding.DirectTraffic.Description" = "Сүйүктүү онлайн ресурстарыңызды өз өлкөңүз аркылуу багыттоо менен жакындатыңыз";
+"RoutingOnboarding.ExcludeCountries.Description" = "Тандалган өлкөлөрдөн жергиликтүү трафик VPN туннелинен сыртка чыгат";
+"RoutingOnboarding.ExcludeEverything.Description" = "Кайсы багыттар VPN-ди колдонорун ыңгайлаштырыңыз";
+"RoutingOnboarding.ExcludeEverything.Title" = "Бардыгын чыгаруу";
+
+// MARK: - SelectedServer
+"SelectedServer.upgradeButton.title" = "Premium-га өтүү";
+
+// MARK: - Settings
+"Settings.About_Section" = "Колдонмо жөнүндө";
+"Settings.KillSwitch.Description" = "VPN күйүп турганда, байланыш үзүлсө да, VPN'ден тышкаркы бардык трафикти бөгөттөйт. Жергиликтүү тармактагы түзмөктөр жеткиликтүү бойдон калат.";
+"Settings.KillSwitch.SystemDescription" = "Android VPN'ден тышкаркы трафикти системанын VPN параметрлеринде Duality VPN үчүн «Дайыма күйүк VPN» жана «VPN'сиз туташууларды бөгөттөө» күйгүзүлгөндө гана бөгөттөйт.";
+"Settings.KillSwitch.Title" = "Kill switch";
+"Settings.New" = "Жаңы";
+"Settings.Notifications" = "Билдирмелер";
+"Settings.PrivacyPolicy" = "Купуялык саясаты";
+"Settings.Profile_Section" = "Профиль параметрлери";
+"Settings.RateUs" = "Бизди баалаңыз";
+"Settings.SelectServer" = "Сервер тандоо";
+"Settings.Subscriptions" = "Жазылуулар";
+"Settings.TermsOfService" = "Шарттар жана талаптар";
+"Settings.Title" = "Параметрлер";
+
+// MARK: - SigIn
+"SigIn.Continue" = "Бул менен улантуу";
+"SigIn.Or" = "Же";
+
+// MARK: - SignIn
+"SignIn.ForgotPassword" = "Сырсөздү унуттуңузбу?";
+"SignIn.NoAccount.Prompt" = "Аккаунтуңуз жокпу?";
+"SignIn.NoAccount.SignUp" = "Катталуу";
+"SignIn.TitleButton" = "Кирүү";
+"SignIn.Welcome" = "Кош келдиңиз";
+"SignIn.Welcome.Subtitle" = "Duality VPN-ге кириңиз";
+
+// MARK: - SignUp
+"SignUp.Account.Prompt" = "Аккаунтуңуз барбы?";
+"SignUp.Account.SignIn" = "Кирүү";
+"SignUp.Registration.Bandwidth" = "%1$@на макулмун: бул маалыматтар кызматты жана тармакты жакшыртуу үчүн чогултулат.";
+"SignUp.Registration.BandwidthPolicy" = "Өткөрүү жөндөмдүүлүгүн чогултуу саясаты";
+"SignUp.Registration.Privacy" = "%1$@на макулмун.";
+"SignUp.Registration.PrivacyPolicy" = "Купуялык саясаты";
+"SignUp.Registration.ToC" = "%1$@га макулмун: кызматты колдонгон өлкөнүн мыйзамдарын бузбайм жана кызмат үчүн төлөйм.";
+"SignUp.Registration.Welcome" = "Катталуу";
+"SignUp.Subtitle" = "Duality VPN-ди колдонуу үчүн аккаунт түзүңүз.";
+"SignUp.TitleButton" = "Катталуу";
+"SignUp.Welcome" = "Кош келдиңиз";
+"SignUp.WithApple" = "Apple аркылуу катталуу";
+"SignUp.WithEmail" = "Электрондук почта менен катталуу";
+"SignUp.WithGoogle" = "Google аркылуу катталуу";
+
+// MARK: - Subscriptions
+"Subscriptions.Basic.description" = "Дүйнө жүзүндөгү серверлерге кирүү";
+"Subscriptions.Basic.description2" = "Чексиз ылдамдык";
+"Subscriptions.Basic.description3" = "1 серверде чектелген колдонуучулар саны";
+"Subscriptions.Feature.NoLogs" = "Логсуз";
+/* %1$@ = maxDevices from plans (marketing metadata, not backend-enforced). */
+"Subscriptions.Feature.UpTo" = "%1$@ түзмөккө чейин";
+"Subscriptions.Free.ActiveUntil" = "Активдүү:";
+"Subscriptions.Free.LifetimeSubscription" = "Өмүр бою жазылуу:";
+"Subscriptions.Free.RenewalDate" = "Жаңыртуу күнү:";
+"Subscriptions.Monthly.label" = "айына";
+/* Basic monthly data grant. Paid tiers are unlimited (plans.basic bandwidthModel=unlimited). */
+"Subscriptions.Package.Unlimited" = "Чексиз трафик";
+"Subscriptions.Premium.description" = "Бардык негизги функциялар";
+"Subscriptions.Premium.description3" = "GeoIP багыттоо";
+"Subscriptions.PurchasePending" = "Сатып алууңуз иштетилүүдө. Төлөм ырасталгандан кийин ал иштетилет.";
+/* %1$@ = billed price of the selected subscription, %2$@ = Subscriptions.Monthly.label or Subscriptions.Yearly.label. */
+"Subscriptions.RenewalTerms" = "%1$@ %2$@, автоматтык түрдө узартылат. Параметрлерден каалаган убакта жокко чыгарсаңыз болот.";
+"Subscriptions.Segment.monthly" = "Айлык";
+"Subscriptions.Segment.yearly" = "Жылдык";
+"Subscriptions.Subscriptions.title" = "Жазылуу";
+"Subscriptions.Yearly.label" = "жылына";
+"Subscriptions.button.title" = "Сатып алуу";
+"Subscriptions.title" = "Тарифтер";
+
+// MARK: - VPNError
+"VPNError.configurationVerificationFailed" = "Ички катадан улам учурда кызматтарыбызды бере албайбыз.";
+"VPNError.explicitly_cancelled" = "Иш-аракет жокко чыгарылды.";
+"VPNError.file_writing_denied" = "Файл жазуу уруксаты четке кагылды.";
+
+// MARK: - WindowAction
+"WindowAction.close.noButton.title" = "Жок";
+"WindowAction.close.title" = "Чындап Duality VPN-ден чыккыңыз келеби? VPN байланышы токтотулат.";
+"WindowAction.close.yesButton.title" = "Ооба";
+
+// MARK: - subscription
+"subscription.error_invalid_product" = "Продукт маалыматы туура эмес.";
+/* Subscription error messages */
+"subscription.error_network" = "Тармак катасы келип чыкты. Байланышыңызды текшериңиз.";
+"subscription.error_payment_failed" = "Төлөм ишке ашпады. Кайра аракет кылыңыз.";
+"subscription.error_product_fetch_failed" = "Продукт маалыматын алуу мүмкүн эмес.";
+"subscription.error_restore_purchases_failed" = "Мурунку сатып алууларды калыбына келтирүү ишке ашпады.";
+"subscription.error_server" = "Сервер катасы келип чыкты. Кийинчерээк аракет кылыңыз.";
+"subscription.error_validation_failed" = "Текшерүү ишке ашпады. Маалыматыңызды текшериңиз.";

@@ -1,0 +1,407 @@
+// Generated from pt.json
+// Language: pt
+// DO NOT EDIT - This file is auto-generated
+
+// MARK: - Account
+"Account.Change_Password" = "Alterar palavra-passe";
+"Account.DeleteAlert.Description" = "Tem a certeza de que deseja eliminar a sua conta?";
+"Account.DeleteAlert.Title" = "Eliminar conta";
+"Account.Delete_Account" = "Eliminar conta";
+"Account.LogoutAlert.Buttons.logout" = "Terminar sessão";
+"Account.LogoutAlert.Title" = "Terminar sessão?";
+"Account.NotVerified" = "A conta não foi verificada";
+"Account.RestoreAlert.Title" = "Compras restauradas com sucesso";
+"Account.Restore_Purchases" = "Restaurar compras";
+"Account.Subscription.Button.Premium" = "Experimentar Premium";
+"Account.Subscription.Description.NextReset" = "Próxima reposição";
+"Account.Subscription.Description.Package" = "Pacote";
+"Account.Subscription.Description.Remaining" = "Restante";
+"Account.Subscription.Description.RenewalDate" = "Data de renovação";
+"Account.Subscription.Description.Status" = "Estado";
+"Account.Subscription.Description.SubscriptionPlan" = "Plano de subscrição";
+"Account.Subscription.SubscriptionType.Basic" = "Básico";
+"Account.Subscription.SubscriptionType.Free" = "Gratuito";
+"Account.Title" = "A minha conta";
+"Account.Your_Current_Password" = "A sua palavra-passe atual";
+"Account.Your_New_Email" = "O seu novo e-mail";
+
+// MARK: - Biometric
+"Biometric.buttonTitle.logout" = "Terminar sessão por completo";
+
+// MARK: - ChangeEmail
+"ChangeEmail.Alert.EmailHadChanged.title" = "O seu endereço de e-mail foi alterado com sucesso";
+"ChangeEmail.Title" = "Alterar e-mail";
+
+// MARK: - ChangeLanguage
+"ChangeLanguage.Arabic" = "Árabe";
+"ChangeLanguage.Armenian" = "Arménio";
+"ChangeLanguage.English" = "Inglês";
+"ChangeLanguage.French" = "Francês";
+"ChangeLanguage.German" = "Alemão";
+"ChangeLanguage.Greek" = "Grego";
+"ChangeLanguage.Hindi" = "Hindi";
+"ChangeLanguage.Indonesian" = "Indonésio";
+"ChangeLanguage.Italian" = "Italiano";
+"ChangeLanguage.Japanese" = "Japonês";
+"ChangeLanguage.Kazakh" = "Cazaque";
+"ChangeLanguage.Kyrgyz" = "Quirguiz";
+"ChangeLanguage.Polish" = "Polaco";
+"ChangeLanguage.Portuguese" = "Português";
+"ChangeLanguage.RestartRequired.Message" = "Para aplicar o idioma %@, a aplicação precisa de reiniciar. Deseja reiniciar agora?";
+"ChangeLanguage.RestartRequired.RestartNow" = "Reiniciar agora";
+"ChangeLanguage.RestartRequired.Title" = "Reinício necessário";
+"ChangeLanguage.Romanian" = "Romeno";
+"ChangeLanguage.Russian" = "Russo";
+"ChangeLanguage.Spanish" = "Espanhol";
+"ChangeLanguage.Title" = "Idioma";
+"ChangeLanguage.Turkish" = "Turco";
+"ChangeLanguage.Ukrainian" = "Ucraniano";
+"ChangeLanguage.Uzbek" = "Uzbeque";
+"ChangeLanguage.Vietnamese" = "Vietnamita";
+
+// MARK: - ChangePassword
+"ChangePassword.Alert.PasswordHadChanged.title" = "A sua palavra-passe foi alterada com sucesso";
+"ChangePassword.NewPassword" = "Nova palavra-passe";
+"ChangePassword.RepeatPassword" = "Repetir nova palavra-passe";
+"ChangePassword.Title" = "Alterar palavra-passe";
+
+// MARK: - ClientVersion
+"ClientVersion.alert.title" = "A sua versão da aplicação está desatualizada.\nAtualize-a, por favor.";
+
+// MARK: - Code
+"Code.Description" = "Uma chave de voucher, o código de convite de um amigo ou um código promocional: escreva-o tal como o recebeu.";
+"Code.Error.ActiveSubscription" = "Já tem uma subscrição ativa. Guarde o código: pode resgatá-lo quando a sua subscrição atual terminar.";
+"Code.Error.AlreadyRedeemed" = "Este código já foi resgatado.";
+"Code.Error.AlreadyUsed" = "A sua conta já recebeu este bónus.";
+"Code.Error.Expired" = "Este código expirou ou já não tem utilizações disponíveis.";
+"Code.Error.NotFound" = "Não encontrámos este código. Verifique-o e tente novamente.";
+"Code.Error.OwnCode" = "Este é o seu próprio código de convite. Partilhe-o com os seus amigos.";
+"Code.Error.TooManyAttempts" = "Demasiadas tentativas. Tente novamente mais tarde.";
+"Code.Error.Unavailable" = "Neste momento não é possível resgatar este código. Continua válido: contacte o suporte e nós ajudamos.";
+"Code.Error.UnlimitedTraffic" = "O seu plano já tem tráfego ilimitado, por isso este código não acrescenta nada.";
+"Code.Placeholder" = "O seu código";
+"Code.Redeem" = "Resgatar";
+"Code.Referral.Applied" = "Código aplicado. O tráfego bónus foi adicionado à sua conta.";
+"Code.Title" = "Introduzir um código";
+/* Answer to a redeemed voucher key. %1$@ = the plan's name (Common.Premium or Account.Subscription.SubscriptionType.Basic), %2$@ = the access_until date, formatted by the app. */
+"Code.Voucher.Redeemed" = "Código resgatado: %1$@ até %2$@.";
+
+// MARK: - Common
+"Common.Apple" = "Apple";
+"Common.Cancel" = "Cancelar";
+"Common.Connected" = "Ligado";
+"Common.Continue" = "Continuar";
+"Common.Decline" = "Recusar";
+"Common.Delete" = "Eliminar";
+"Common.Disconnected" = "Desligado";
+"Common.Done" = "Concluído";
+"Common.Email" = "E-mail";
+"Common.GB" = "GB";
+"Common.Google" = "Google";
+"Common.MB" = "MB";
+"Common.Premium" = "Premium";
+"Common.Retry" = "Tentar novamente";
+"Common.Update" = "Atualizar";
+
+// MARK: - CustomRouting
+"CustomRouting.FirstStep.Description" = "Ao criar uma regra, preencha os campos por ordem: primeiro o nome e o servidor principal, depois o resto.";
+"CustomRouting.FirstStep.Title" = "Passo a passo";
+"CustomRouting.addAnotherButton.title" = "Adicionar outra";
+"CustomRouting.allcountry" = "Todos os países";
+"CustomRouting.bypass.description" = "Selecione países que não devem ser encaminhados pela VPN";
+"CustomRouting.bypass.title" = "Ignorar";
+"CustomRouting.createButton.title" = "Criar";
+"CustomRouting.direction.description" = "Com a funcionalidade «Direção», escolha por que servidores passa o tráfego de determinados países";
+"CustomRouting.direction.title" = "Direção";
+"CustomRouting.direction.toast.description" = "Crie as suas regras por país: escolha um país de destino e o respetivo servidor";
+"CustomRouting.exclusion.toast.description" = "Com a funcionalidade «Ignorar», escolha os países cujo tráfego segue diretamente, sem passar pela VPN";
+"CustomRouting.mainServer.description" = "Escolha o servidor predefinido";
+"CustomRouting.mainServer.excludeAll.title" = "Excluir tudo";
+"CustomRouting.mainServer.title" = "Servidor principal";
+"CustomRouting.mainServer.toast.description" = "O servidor principal transporta o seu tráfego quando nenhuma outra regra se aplica.";
+"CustomRouting.name.placeholder" = "Introduza o nome da regra";
+"CustomRouting.name.title" = "Nome";
+"CustomRouting.rule" = "Regra";
+"CustomRouting.saveButton.title" = "Guardar alterações";
+"CustomRouting.selectedCountry" = "Selecione o país";
+"CustomRouting.selectedServer" = "Selecione o servidor";
+"CustomRouting.settings.Button" = "Definições";
+"CustomRouting.title" = "Criação de regra";
+
+// MARK: - Dashboard
+"Dashboard.ButtonTitle.Change" = "Alterar";
+"Dashboard.ButtonTitle.Connect" = "Ligar";
+"Dashboard.ButtonTitle.Connecting" = "A ligar";
+"Dashboard.ButtonTitle.Disconnect" = "Desligar";
+"Dashboard.ButtonTitle.Disconnecting" = "A desligar";
+"Dashboard.ButtonTitle.Settings" = "Definições da regra atual";
+"Dashboard.ButtonTitle.TryItNow" = "Experimente agora";
+"Dashboard.ConnectedInformation.MBS" = "Mb/s";
+"Dashboard.ConnectedInformation.Ms" = "ms";
+"Dashboard.ConnectedInformation.Ping" = "Ping";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.ConnectedInformation.PingMs" = "{ping} ms";
+"Dashboard.ConnectedInformation.Speed" = "Velocidade";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.ConnectedInformation.SpeedKbps" = "{speed} Kb/s";
+"Dashboard.LimitExhausted.Button.Title" = "Obter Premium";
+"Dashboard.LimitExhausted.Description" = "Usou todo o tráfego gratuito. Volta a ter tráfego na próxima reposição, ou escolha o Premium, sem limite de tráfego.";
+"Dashboard.LimitExhausted.Title" = "Limite atingido";
+"Dashboard.Traffic.Available" = "Disponível";
+"Dashboard.Traffic.NextReset" = "Próxima reposição em";
+"Dashboard.Traffic.NextReset.Days" = "Dias";
+"Dashboard.Traffic.NextReset.Today" = "Próxima reposição hoje";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.Traffic.NextResetInDays" = "Próxima reposição em {count} {count, plural, one {dia} other {dias}}";
+/* Native ICU string; the app fills the placeholders at runtime. */
+"Dashboard.Traffic.NextResetInHours" = "Próxima reposição em {count} {count, plural, one {hora} other {horas}}";
+"Dashboard.Traffic.Used" = "Utilizado";
+"Dashboard.Welcome.Title" = "Bem-vindo ao Duality VPN";
+
+// MARK: - Debug
+"Debug.appVersion" = "Versão da aplicação";
+"Debug.buildNumber" = "Número de build";
+
+// MARK: - Errors
+"Errors.EmptySecureStorage" = "Objeto não encontrado no armazenamento seguro";
+"Errors.EmptyServerList" = "Sem servidores disponíveis";
+"Errors.NoVpnPrivacyPolicy" = "Sem política de privacidade VPN";
+"Errors.TrafficNotAvailable" = "Tráfego VPN indisponível";
+
+// MARK: - Fields
+"Fields.Email.Title" = "O seu e-mail";
+"Fields.Password.Title" = "A sua palavra-passe";
+"Fields.Password_Confirm.Title" = "Repita a palavra-passe";
+
+// MARK: - FieldsErrors
+"FieldsErrors.Email.IsEmpty" = "Introduza o seu endereço de e-mail";
+"FieldsErrors.Email.RegexFailed" = "Introduza um endereço de e-mail válido";
+"FieldsErrors.Password.IsEmpty" = "Introduza a palavra-passe";
+"FieldsErrors.Password.PasswordsDontMatch" = "As palavras-passe não coincidem. Introduza-as novamente";
+"FieldsErrors.Password.TooLong" = "Palavra-passe demasiado longa";
+"FieldsErrors.Password.TooLowPrivacy" = "A palavra-passe deve ter pelo menos 8 caracteres";
+
+// MARK: - Menu
+"Menu.exit" = "Sair";
+
+// MARK: - Navigation
+"Navigation.Back" = "Voltar";
+
+// MARK: - Network
+"Network.CustomRouting.Description" = "Escolha que tráfego passa por que servidor";
+"Network.CustomRouting.Title" = "Encaminhamento personalizado";
+"Network.Routing.Description" = "Com esta opção ativa, o tráfego dentro do seu país atual não passa pela VPN. Os sites e serviços locais carregam diretamente e muitas vezes mais depressa; as ligações para o estrangeiro continuam protegidas pela VPN.";
+"Network.Routing.Title" = "Não encaminhar pela VPN o tráfego do meu país";
+"Network.title" = "Rede";
+
+// MARK: - NetworkError
+"NetworkError.Title" = "Erro de ligação";
+"NetworkError.invalidResponse" = "Resposta do servidor inválida";
+"NetworkError.noInternet" = "Sem ligação à Internet.";
+"NetworkError.sslError" = "Erro de ligação ao servidor. Desligue a VPN";
+"NetworkError.timeout" = "O pedido demorou demasiado. Verifique a ligação e tente novamente";
+"NetworkError.unauthorized" = "Disponível apenas para utilizadores com sessão iniciada";
+"NetworkError.unknown" = "Algo correu mal";
+
+// MARK: - Notification
+"Notification.Message.Server_no_selected" = "Selecione um servidor";
+"Notification.Recommendation.Title" = "Recomendamos vivamente que ative as notificações porque:";
+"Notification.Switch.Description" = "Alertas sobre o tráfego, o estado da ligação e a segurança.";
+"Notification.Switch.Title" = "Acompanhe o estado\ndo seu tráfego";
+"Notification.Title" = "Duality VPN";
+
+// MARK: - Paywall
+"Paywall.CTA.Subscribe" = "Subscrever";
+"Paywall.CTA.Trial" = "Experimentar grátis";
+"Paywall.Feature.1" = "Servidores em todo o mundo";
+"Paywall.Feature.2" = "Sem limite de tráfego";
+/* %1$@ = maxDevices from plans.premium (marketing metadata, not backend-enforced). */
+"Paywall.Feature.3" = "Até %1$@ dispositivos";
+"Paywall.Feature.4" = "Encaminhamento inteligente por país";
+"Paywall.Onboarding.Title" = "Obtenha o Duality Premium";
+"Paywall.Plan.Monthly" = "Mensal";
+"Paywall.Plan.PerMonth" = "por mês";
+"Paywall.Plan.PerYear" = "por ano";
+/* Badge on the yearly plan. %1$@ = the saving against twelve monthly payments, formatted by the app (e.g. 45%). */
+"Paywall.Plan.Save" = "Poupe %1$@";
+"Paywall.Plan.Yearly" = "Anual";
+"Paywall.Privacy" = "Política de privacidade";
+"Paywall.Renewal" = "Renova automaticamente. Cancele quando quiser nas Definições.";
+"Paywall.Restore" = "Restaurar compras";
+"Paywall.Subtitle" = "Escolha um plano. Cancele quando quiser.";
+"Paywall.Terms" = "Termos de serviço";
+"Paywall.TrafficOut.Title" = "Usou todo o tráfego gratuito";
+/* %1$@ = trial length from the store offer (e.g. 7 days), %2$@ = billed price of the product, %3$@ = Paywall.Plan.PerYear or Paywall.Plan.PerMonth. Empty when the product has no trial in this store. */
+"Paywall.Trial.Line" = "%1$@ grátis, depois %2$@ %3$@";
+
+// MARK: - PaywallBuilder
+/* Purchase button of the Adapty paywall when the selected plan has a free trial. %1$@ = trial length in days, from products.json (the paywall's plans share one length). The wording holds for 5 to 20 days in every locale. */
+"PaywallBuilder.CTA.Trial" = "Experimentar %1$@ dias grátis";
+
+// MARK: - PolicyAcceptance
+"PolicyAcceptance.Button.accept" = "Aceitar";
+"PolicyAcceptance.Error.description" = "Tem de aceitar todas as políticas para continuar a utilizar o serviço.";
+"PolicyAcceptance.Error.title" = "Políticas não aceites";
+"PolicyAcceptance.Success.subtitle" = "Obrigado por aceitar as nossas políticas. Pode agora continuar a utilizar o serviço.";
+"PolicyAcceptance.Success.title" = "Todas as políticas aceites";
+"PolicyAcceptance.Vpn.Title" = "Aceitar a política de privacidade VPN";
+
+// MARK: - RecoverAccount
+"RecoverAccount.Prompt" = "Introduza o seu endereço de e-mail e enviaremos um link para repor a sua palavra-passe";
+"RecoverAccount.Resend.Button" = "Reenviar e-mail";
+"RecoverAccount.Resend.Prompt" = "Não recebeu o e-mail?";
+"RecoverAccount.Success.Title" = "Enviaremos um link onde poderá alterar a sua palavra-passe.";
+"RecoverAccount.TitleButton" = "Repor palavra-passe";
+"RecoverAccount.Welcome" = "Repor palavra-passe";
+
+// MARK: - Referral
+/* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
+"Referral.Free.GB" = "%1$@ GB grátis";
+"Referral.Free.Title" = "Recomende a aplicação e receba";
+"Referral.Invited.Title" = "Convidou";
+"Referral.QR.Description" = "Digitalize para recomendar a um amigo";
+"Referral.QR.GenerationFailed" = "Falha ao gerar código QR";
+"Referral.QR.LinkCopied" = "Link copiado";
+"Referral.QR.ReferralLink" = "O seu link de recomendação";
+"Referral.QR.Share" = "Partilhar";
+"Referral.QR.Title" = "Partilhar código QR";
+"Referral.QR.Unavailable" = "Código QR indisponível";
+"Referral.Share.InvitationTitle" = "Convite para o Duality VPN";
+"Referral.Share.ShareLink" = "Partilhar link";
+"Referral.Share.ShareQR" = "Partilhar QR";
+"Referral.Share.Subject" = "Experimente o Duality VPN";
+"Referral.Share.Title" = "Links para partilhar";
+"Referral.Subtitle" = "Partilhe o Duality VPN com os seus amigos: quando se registarem, ambos recebem tráfego gratuito.";
+"Referral.Title" = "Recomendar a um amigo";
+
+// MARK: - Router
+"Router.Computer" = "O router configura-se a partir de um computador. Envie o link para si e abra-o no computador.";
+"Router.Description" = "Configure a VPN uma vez no router e todos os dispositivos de casa passam a usá-la, incluindo televisores e consolas de jogos.";
+"Router.OpenGuide" = "Abrir o guia";
+"Router.SendLink" = "Enviar o link para mim";
+"Router.Supported" = "Por agora, funciona com routers que usam OpenWrt.";
+"Router.Title" = "Configurar um router";
+
+// MARK: - Routing
+"Routing.Custom_Routing.Tailor_VPN.Gift.description" = "Se ativar as notificações agora";
+/* %1$@ = free welcome gift GB from plans.free.welcomeGb (1). */
+"Routing.Custom_Routing.Tailor_VPN.Gift.title" = "%1$@ GB de oferta";
+"Routing.Custom_Routing.Tailor_VPN.Instantly.description" = "Se a VPN se desligar de repente, receberá uma notificação imediata";
+"Routing.Custom_Routing.Tailor_VPN.Instantly.title" = "Saiba de imediato quando há falhas";
+"Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.description" = "Saberá sempre quanto tráfego resta";
+"Routing.Custom_Routing.Tailor_VPN.Monitor_traffic.title" = "Monitorizar tráfego";
+"Routing.Custom_Routing.Tailor_VPN.Updates.description" = "Não perca patches de segurança nem novas funcionalidades";
+"Routing.Custom_Routing.Tailor_VPN.Updates.title" = "Receba atualizações críticas";
+"Routing.Custom_Routing.create_new_rule" = "Nova regra";
+"Routing.Custom_Routing.your_rules.bypass" = "Ignorar:";
+"Routing.Custom_Routing.your_rules.direction" = "Direção:";
+"Routing.Custom_Routing.your_rules.main_server" = "Servidor principal:";
+"Routing.EmptyList" = "A lista está vazia";
+"Routing.EmptyState.Feature1.description" = "Exclua da VPN determinados países e aceda diretamente a conteúdo local";
+"Routing.EmptyState.Feature1.title" = "Excluir países";
+"Routing.EmptyState.Feature2.description" = "Encaminhe o tráfego de determinados países pelos servidores que escolher";
+"Routing.EmptyState.Feature2.title" = "Direcionar tráfego";
+"Routing.EmptyState.Feature3.description" = "Crie todas as regras de encaminhamento de que precisar";
+"Routing.EmptyState.Feature3.title" = "Várias regras";
+"Routing.EmptyState.Feature4.description" = "Escolha como o tráfego VPN é encaminhado para cada destino";
+"Routing.EmptyState.Feature4.title" = "Controlo total";
+"Routing.UnnamedRule" = "Regra sem nome";
+"Routing.routing.title" = "Encaminhamento";
+
+// MARK: - RoutingOnboarding
+"RoutingOnboarding.Button.Title" = "Criar nova regra";
+"RoutingOnboarding.DirectTraffic.Description" = "Aceda aos seus serviços favoritos através do seu próprio país";
+"RoutingOnboarding.ExcludeCountries.Description" = "O tráfego local dos países selecionados passa fora do túnel VPN";
+"RoutingOnboarding.ExcludeEverything.Description" = "Escolha que destinos passam pela VPN";
+"RoutingOnboarding.ExcludeEverything.Title" = "Excluir tudo";
+
+// MARK: - SelectedServer
+"SelectedServer.upgradeButton.title" = "Atualizar para Premium";
+
+// MARK: - Settings
+"Settings.About_Section" = "Acerca de";
+"Settings.KillSwitch.Description" = "Bloqueia todo o tráfego fora da VPN enquanto a VPN está ligada, mesmo quando a ligação cai. Os dispositivos da rede local continuam acessíveis.";
+"Settings.KillSwitch.SystemDescription" = "O Android só bloqueia o tráfego fora da VPN se ativar «VPN sempre ativada» e «Bloquear ligações sem VPN» para a Duality VPN nas definições de VPN do sistema.";
+"Settings.KillSwitch.Title" = "Kill switch";
+"Settings.New" = "Novo";
+"Settings.Notifications" = "Notificações";
+"Settings.PrivacyPolicy" = "Política de privacidade";
+"Settings.Profile_Section" = "Definições do perfil";
+"Settings.RateUs" = "Avalie-nos";
+"Settings.SelectServer" = "Selecionar servidor";
+"Settings.Subscriptions" = "Subscrições";
+"Settings.TermsOfService" = "Termos de serviço";
+"Settings.Title" = "Definições";
+
+// MARK: - SigIn
+"SigIn.Continue" = "Continuar com";
+"SigIn.Or" = "Ou";
+
+// MARK: - SignIn
+"SignIn.ForgotPassword" = "Esqueceu-se da palavra-passe?";
+"SignIn.NoAccount.Prompt" = "Ainda não tem conta?";
+"SignIn.NoAccount.SignUp" = "Registar";
+"SignIn.TitleButton" = "Entrar";
+"SignIn.Welcome" = "Bem-vindo de volta";
+"SignIn.Welcome.Subtitle" = "Entre no Duality VPN";
+
+// MARK: - SignUp
+"SignUp.Account.Prompt" = "Já tem conta?";
+"SignUp.Account.SignIn" = "Entrar";
+"SignUp.Registration.Bandwidth" = "Aceito a %1$@: estes dados são recolhidos para melhorar o serviço e a rede.";
+"SignUp.Registration.BandwidthPolicy" = "Política de recolha de dados de largura de banda";
+"SignUp.Registration.Privacy" = "Aceito a %1$@.";
+"SignUp.Registration.PrivacyPolicy" = "Política de privacidade";
+"SignUp.Registration.ToC" = "Aceito os %1$@ e comprometo-me a respeitar as leis do país onde uso o serviço e a pagar por ele.";
+"SignUp.Registration.Welcome" = "Registo";
+"SignUp.Subtitle" = "Crie uma conta para usar o Duality VPN.";
+"SignUp.TitleButton" = "Registar";
+"SignUp.Welcome" = "Bem-vindo";
+"SignUp.WithApple" = "Registar com a Apple";
+"SignUp.WithEmail" = "Registar com e-mail";
+"SignUp.WithGoogle" = "Registar com o Google";
+
+// MARK: - Subscriptions
+"Subscriptions.Basic.description" = "Acesso a servidores em todo o mundo";
+"Subscriptions.Basic.description2" = "Velocidade ilimitada";
+"Subscriptions.Basic.description3" = "Número limitado de utilizadores por servidor";
+"Subscriptions.Feature.NoLogs" = "Sem registos";
+/* %1$@ = maxDevices from plans (marketing metadata, not backend-enforced). */
+"Subscriptions.Feature.UpTo" = "Até %1$@ dispositivos";
+"Subscriptions.Free.ActiveUntil" = "Ativo até:";
+"Subscriptions.Free.LifetimeSubscription" = "Subscrição vitalícia:";
+"Subscriptions.Free.RenewalDate" = "Data de renovação:";
+"Subscriptions.Monthly.label" = "por mês";
+/* Basic monthly data grant. Paid tiers are unlimited (plans.basic bandwidthModel=unlimited). */
+"Subscriptions.Package.Unlimited" = "Ilimitado";
+"Subscriptions.Premium.description" = "Todas as funcionalidades do Básico";
+"Subscriptions.Premium.description3" = "Encaminhamento GeoIP";
+"Subscriptions.PurchasePending" = "A sua compra está a ser processada. Será ativada assim que o pagamento for confirmado.";
+/* %1$@ = billed price of the selected subscription, %2$@ = Subscriptions.Monthly.label or Subscriptions.Yearly.label. */
+"Subscriptions.RenewalTerms" = "%1$@ %2$@, renova automaticamente. Cancele quando quiser nas Definições.";
+"Subscriptions.Segment.monthly" = "Mensal";
+"Subscriptions.Segment.yearly" = "Anual";
+"Subscriptions.Subscriptions.title" = "Subscrição";
+"Subscriptions.Yearly.label" = "por ano";
+"Subscriptions.button.title" = "Comprar";
+"Subscriptions.title" = "Planos";
+
+// MARK: - VPNError
+"VPNError.configurationVerificationFailed" = "Não podemos prestar os nossos serviços agora devido a um erro interno.";
+"VPNError.explicitly_cancelled" = "A operação foi cancelada.";
+"VPNError.file_writing_denied" = "Permissão de escrita de ficheiro negada.";
+
+// MARK: - WindowAction
+"WindowAction.close.noButton.title" = "Não";
+"WindowAction.close.title" = "Tem a certeza de que deseja sair do Duality VPN? A ligação VPN será terminada.";
+"WindowAction.close.yesButton.title" = "Sim";
+
+// MARK: - subscription
+"subscription.error_invalid_product" = "As informações do produto são inválidas.";
+/* Subscription error messages */
+"subscription.error_network" = "Ocorreu um erro de rede. Verifique a sua ligação.";
+"subscription.error_payment_failed" = "O pagamento falhou. Tente novamente.";
+"subscription.error_product_fetch_failed" = "Não foi possível obter as informações do produto.";
+"subscription.error_restore_purchases_failed" = "Não foi possível restaurar compras anteriores.";
+"subscription.error_server" = "Ocorreu um erro de servidor. Tente novamente mais tarde.";
+"subscription.error_validation_failed" = "A validação falhou. Verifique as suas informações.";
