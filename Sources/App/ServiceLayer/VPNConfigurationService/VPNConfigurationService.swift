@@ -56,7 +56,7 @@ final class VPNConfigurationService {
             
             return (ConfigWithOutbound(outboundSettings: data, configId: dataDictionary?["config_id"] as? String))
         } catch {
-            logNonFatal("error decoding server config JSON", info: ["error": String(describing: type(of: error)), "bytes": String(data.count)])
+            logNonFatal("error decoding server config JSON", info: ["error": String(describing: Swift.type(of: error)), "bytes": String(data.count)])
             throw error
         }
     }
