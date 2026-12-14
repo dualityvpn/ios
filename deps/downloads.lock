@@ -24,4 +24,4 @@ to      = Sources/App/Resources/GeoData/geosite.dat
 # stand-ins from deps/placeholders/ are copied, DualityConfig.swift among them.
 [private assets]
 platform = ios
-tag      = v31
+tag      = v42
