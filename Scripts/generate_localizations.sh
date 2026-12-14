@@ -1,22 +1,22 @@
 #!/bin/sh
 # Generates, with the generator of the config repository (the `config` git submodule):
-#   - dualityvpn/Resources/Strings/{locale}.lproj/Localizable.strings
+#   - Sources/App/Resources/Strings/{locale}.lproj/Localizable.strings
 #   - Packages/SubscriptionService/Sources/SubscriptionService/Generated/DualityConfig.swift
 #     (product ids, data pack sizes, trials, device counts, referral rewards, paywall placements),
 #     from the product catalogue in catalog/. Not in git.
-#   - placeholders/<the same path>/DualityConfig.swift: the stand-in of that file, from the
+#   - deps/placeholders/<the same path>/DualityConfig.swift: the stand-in of that file, from the
 #     example catalogue of the config repository. In git.
 #
-#   scripts/generate_localizations.sh                 (or `make localizations`)
-#   scripts/generate_localizations.sh --require-real  fail without the real catalogue (archives)
+#   Scripts/generate_localizations.sh                 (or `make localizations`)
+#   Scripts/generate_localizations.sh --require-real  fail without the real catalogue (archives)
 #
 # Called by the build phase "SwiftGen" of the app targets (with --require-real for an archive),
-# by ci_scripts/ci_post_clone.sh after scripts/fetch.sh, and by `make setup`.
+# by ci_scripts/ci_post_clone.sh after deps/fetch.sh, and by `make setup`.
 #
-# The catalogue (products.json, plans.json, paywalls.json) is the operator's: scripts/fetch.sh
+# The catalogue (products.json, plans.json, paywalls.json) is the operator's: deps/fetch.sh
 # copies it into catalog/ from the private assets repository. Without access to that repository
-# there is no catalog/ and DualityConfig.swift is the stand-in, which scripts/fetch.sh copies
-# from placeholders/ (as it does the artwork) and this script copies too when it is missing.
+# there is no catalog/ and DualityConfig.swift is the stand-in, which deps/fetch.sh copies
+# from deps/placeholders/ (as it does the artwork) and this script copies too when it is missing.
 # A catalog/ left from an earlier fetch is used until it is deleted.
 #
 # Requirements for generating (otherwise the files in place are kept, with a warning):
@@ -37,11 +37,11 @@ REQUIRE_REAL=0
 
 CONFIG_DIR="${DUALITY_CONFIG_DIR:-$REPO_ROOT/config}"
 CATALOG_DIR="$REPO_ROOT/catalog"
-STRINGS_DEST="$REPO_ROOT/dualityvpn/Resources/Strings"
+STRINGS_DEST="$REPO_ROOT/Sources/App/Resources/Strings"
 CONFIG_SWIFT="DualityConfig.swift"
 CONFIG_SWIFT_PATH="Packages/SubscriptionService/Sources/SubscriptionService/Generated/$CONFIG_SWIFT"
 CONFIG_SWIFT_DEST="$REPO_ROOT/$CONFIG_SWIFT_PATH"
-STAND_IN="$REPO_ROOT/placeholders/$CONFIG_SWIFT_PATH"
+STAND_IN="$REPO_ROOT/deps/placeholders/$CONFIG_SWIFT_PATH"
 
 fail() {
     echo "error: $1" >&2
@@ -93,7 +93,7 @@ keep_in_place() {
 }
 
 if [ "$REQUIRE_REAL" = "1" ] && ! has_catalog; then
-    fail "catalog/ does not hold the product catalogue; run scripts/fetch.sh --require-real first (it needs the private assets)"
+    fail "catalog/ does not hold the product catalogue; run deps/fetch.sh --require-real first (it needs the private assets)"
 fi
 
 PYTHON_BIN=$(find_python) || keep_in_place "no Python 3.10 or later found (set PYTHON)"

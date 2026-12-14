@@ -10,9 +10,9 @@ submit, a dashboard that never appears.
 
 | Path | Role |
 | --- | --- |
-| `dualityvpnUITests/RegistrationFlowUITests.swift` | the minimal cold-launch → dashboard flow; attaches `XCTAttachment` screenshots named `NN_slug` |
-| `dualityvpnUITests/E2EBase.swift` | shared launch flags, `snap()`, register→dashboard bootstrap, capture-and-continue `step(_:)` |
-| `dualityvpnUITests/*FlowUITests.swift` | the flow classes listed below |
+| `Tests/dualityvpnUITests/RegistrationFlowUITests.swift` | the minimal cold-launch → dashboard flow; attaches `XCTAttachment` screenshots named `NN_slug` |
+| `Tests/dualityvpnUITests/E2EBase.swift` | shared launch flags, `snap()`, register→dashboard bootstrap, capture-and-continue `step(_:)` |
+| `Tests/dualityvpnUITests/*FlowUITests.swift` | the flow classes listed below |
 
 ## Requirements
 

@@ -4,7 +4,7 @@
 //
 // The values below are examples, so a clone of the public repository builds (unsigned, or signed
 // with your own team). The operator's values are in Identity.private.xcconfig, next to this file:
-// not in git, put in place by scripts/fetch.sh from the private assets (see README.md). Without
+// not in git, put in place by deps/fetch.sh from the private assets (see README.md). Without
 // it an archive or a Release build stops (build phase "Put assets in place"). To build with
 // your own identity, write that file yourself with the settings of this one.
 //

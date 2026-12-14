@@ -1,5 +1,5 @@
 # Developer tasks. `make` or `make help` lists them.
-# Each target is a thin call of a script in scripts/ or of the xcodebuild command in README.md.
+# Each target is a thin call of a script in Scripts/ or of the xcodebuild command in README.md.
 
 .DEFAULT_GOAL := help
 
@@ -14,18 +14,18 @@ SIMULATOR ?=
 help: ## List the targets
 	@awk 'BEGIN { FS = ":.*## " } /^[a-z][a-z-]*:.*## / { printf "  %-14s %s\n", $$1, $$2 }' $(MAKEFILE_LIST)
 
-setup: fetch ## Prepare a fresh clone for a build: files in downloads.lock, config submodule, generated files
+setup: fetch ## Prepare a fresh clone for a build: files in deps/downloads.lock, config submodule, generated files
 	@if [ -f .gitmodules ]; then \
 		git submodule update --init \
 			|| echo "warning: the config submodule was not checked out; the build uses the committed strings and the stand-in constants"; \
 	fi
-	scripts/generate_localizations.sh
+	Scripts/generate_localizations.sh
 
-fetch: ## Put in place what downloads.lock lists: geo databases, artwork and product catalogue, or the stand-ins
-	scripts/fetch.sh
+fetch: ## Put in place what deps/downloads.lock lists: geo databases, artwork and product catalogue, or the stand-ins
+	deps/fetch.sh
 
 localizations: ## Regenerate strings and product constants (from catalog/, or the stand-in) with the config submodule
-	scripts/generate_localizations.sh
+	Scripts/generate_localizations.sh
 
 build: ## Build the app for the iOS Simulator, unsigned (a compile check)
 	xcodebuild -project $(PROJECT) -scheme $(SCHEME) \

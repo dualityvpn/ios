@@ -3,7 +3,7 @@
 #
 # Copies the environment file of the target (build setting APP_ENV_FILE, relative to the
 # repository) into the app as AppEnvironment.json. When that file does not exist, as in a clone
-# of the public repository, it copies env/example.json and prints a warning.
+# of the public repository, it copies Configs/env/example.json and prints a warning.
 #
 # It then writes the two URL schemes that depend on the file into the built Info.plist:
 # the Google sign-in scheme (firebase_reversed_client_id) and the Firebase Auth scheme derived
@@ -14,15 +14,15 @@
 set -eu
 
 ENV_FILE="${SRCROOT}/${APP_ENV_FILE:?build setting APP_ENV_FILE is not set}"
-EXAMPLE_FILE="${SRCROOT}/env/example.json"
+EXAMPLE_FILE="${SRCROOT}/Configs/env/example.json"
 
 if [ ! -f "$ENV_FILE" ] && [ "${ACTION:-}" = "install" ]; then
-    echo "error: ${APP_ENV_FILE} does not exist; an archive is not built from env/example.json" >&2
+    echo "error: ${APP_ENV_FILE} does not exist; an archive is not built from Configs/env/example.json" >&2
     exit 1
 fi
 
 if [ ! -f "$ENV_FILE" ]; then
-    echo "warning: ${APP_ENV_FILE} does not exist; the app is built with env/example.json and has no working backend"
+    echo "warning: ${APP_ENV_FILE} does not exist; the app is built with Configs/env/example.json and has no working backend"
     ENV_FILE="$EXAMPLE_FILE"
 fi
 

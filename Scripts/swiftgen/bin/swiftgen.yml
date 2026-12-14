@@ -1,0 +1,21 @@
+input_dir: ../../../
+output_dir: ../../../
+
+xcassets:
+  inputs:
+    - Sources/App/Resources/Images.xcassets
+    - Sources/App/Resources/TextColor.xcassets
+    - Sources/App/Resources/BackgroundColor.xcassets
+  outputs:
+    - templateName: swift5
+      output: Sources/App/Generated/Assets.swift
+
+
+strings:
+  inputs: 
+    - Sources/App/Resources/Strings/en.lproj/Localizable.strings
+  outputs:
+    - templateName: structured-swift5
+      output: Sources/App/Generated/Strings.swift
+      params:
+        enumName: Loc

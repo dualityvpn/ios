@@ -1,5 +1,5 @@
 # What a build of this repository takes from outside it, one block per entry.
-# scripts/fetch.sh (`make fetch`) puts each entry in place; see the header of that script.
+# deps/fetch.sh (`make fetch`) puts each entry in place; see the header of that script.
 # Not listed: LibXray.xcframework, which Package.swift of Packages/VPNService pins for SwiftPM.
 
 [geoip.dat]
@@ -8,7 +8,7 @@ source  = v2fly/geoip, release 202602050222
 licence = CC BY-SA 4.0
 url     = https://github.com/v2fly/geoip/releases/download/202602050222/geoip.dat
 sha256  = 838ab094bc01b9bafc849ce70c6f439dcb158d0c0dd41441ddb3c38d4d9ef563
-to      = dualityvpn/Resources/GeoData/geoip.dat
+to      = Sources/App/Resources/GeoData/geoip.dat
 
 [geosite.dat]
 what    = routing data by domain list, read by Xray
@@ -16,12 +16,12 @@ source  = v2fly/domain-list-community, release 20260210190702, published there a
 licence = MIT
 url     = https://github.com/v2fly/domain-list-community/releases/download/20260210190702/dlc.dat
 sha256  = 62db36a9cd8ceccc5ef972f6d5e34bf07b0cde1bfa884ed7afc36da50004edf6
-to      = dualityvpn/Resources/GeoData/geosite.dat
+to      = Sources/App/Resources/GeoData/geosite.dat
 
 # Illustrations and app icon, licensed from a third party under a licence that does not allow
 # redistribution, so they are not in this repository; and the product catalogue (catalog/), from
-# which scripts/generate_localizations.sh generates DualityConfig.swift. Without access the
-# stand-ins from placeholders/ are copied, DualityConfig.swift among them.
+# which Scripts/generate_localizations.sh generates DualityConfig.swift. Without access the
+# stand-ins from deps/placeholders/ are copied, DualityConfig.swift among them.
 [private assets]
 platform = ios
 tag      = v31
