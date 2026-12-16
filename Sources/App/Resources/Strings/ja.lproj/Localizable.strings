@@ -258,10 +258,12 @@
 "RecoverAccount.Welcome" = "パスワードをリセット";
 
 // MARK: - Referral
+"Referral.Claim" = "受け取る";
 /* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
 "Referral.Free.GB" = "無料%1$@ GB";
 "Referral.Free.Month" = "Premium をひと月";
 "Referral.Free.Title" = "友だちを招待してもらえる";
+"Referral.Invited.Empty" = "まだ誰も招待していません";
 "Referral.Invited.Title" = "招待した人数";
 "Referral.QR.Description" = "スキャンして友達を紹介";
 "Referral.QR.GenerationFailed" = "QRコードの生成に失敗しました";
@@ -270,12 +272,15 @@
 "Referral.QR.Share" = "共有";
 "Referral.QR.Title" = "QRコードを共有";
 "Referral.QR.Unavailable" = "QRコードは利用できません";
-"Referral.Rules" = "友だちの無料期間は端末ごとに一度だけ。登録した友だちごとに、あなたもひと月。";
+"Referral.Rules" = "友だちの無料期間は端末ごとに一度です。";
 "Referral.Share.InvitationTitle" = "Duality VPNへの招待";
 "Referral.Share.ShareLink" = "リンクを共有";
 "Referral.Share.ShareQR" = "QRコードを共有";
 "Referral.Share.Subject" = "Duality VPNを試す";
 "Referral.Share.Title" = "共有用リンク";
+"Referral.Steps.Connect" = "友だちが接続すると Premium をひと月受け取ります";
+"Referral.Steps.Link" = "友だちにリンクかQRコードを送る";
+"Referral.Steps.Subscribe" = "友だちが登録すると、あなたも Premium をひと月受け取ります";
 "Referral.Subtitle" = "友だちは初回接続後に Premium をひと月受け取ります。友だちがサブスクリプションに登録すると、あなたもひと月受け取ります。";
 "Referral.Title" = "友達を招待";
 

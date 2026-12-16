@@ -21,27 +21,31 @@ struct ReferralView: View {
 
     var body: some View {
         ZStack {
-            VStack(spacing: 0) {
-                OneText(text: Loc.Referral.title, style: .headerXLSemiBold)
-                    .foregroundStyle(Asset.TextColor.white.swiftUIColor)
-                #if os(macOS)
-                    .padding(.top)
-                #endif
-                OneText(text: Loc.Referral.subtitle, style: .bodyRegular)
-                    .foregroundStyle(Asset.TextColor.white.swiftUIColor)
-                    .multilineTextAlignment(.center)
-                recommend
-                    .padding(.top, 4)
-                Spacer.fixedHeight(40)
-                share
-                Spacer.fixedHeight(40)
-                youInvated
-                Spacer()
-                #if os(macOS)
-                Spacer.fixedHeight(20)
-                    .padding(.bottom)
-                #endif
+            ScrollView {
+                VStack(alignment: .leading, spacing: 0) {
+                    OneText(text: Loc.Referral.title, style: .openSansSemiBold24)
+                        .foregroundStyle(Asset.TextColor.white.swiftUIColor)
+                    #if os(macOS)
+                        .padding(.top)
+                    #endif
+                    recommend
+                        .padding(.top, 16)
+                    OneText(text: Loc.Referral.rules, style: .captureRegular)
+                        .foregroundStyle(Asset.TextColor.grayNew.swiftUIColor)
+                        .padding(.top, 8)
+                        .padding(.horizontal, 4)
+                    share
+                        .padding(.top, 24)
+                    youInvated
+                        .padding(.top, 32)
+                    #if os(macOS)
+                    Spacer.fixedHeight(20)
+                        .padding(.bottom)
+                    #endif
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
             }
+            .scrollIndicators(.hidden)
             .padding(.horizontal)
         }
         .gradientBackground(image: Asset.Images.referralBackground.swiftUIImage)
@@ -88,11 +92,11 @@ struct ReferralView: View {
     }
     
     private var recommend: some View {
-        VStack(alignment: .leading, spacing: 12) {
-            HStack(spacing: 0) {
+        VStack(alignment: .leading, spacing: 0) {
+            HStack(spacing: 8) {
                 OneText(text: Loc.Referral.Free.title, style: .openSansSemiBold)
                     .foregroundStyle(Asset.TextColor.white.swiftUIColor)
-                Spacer()
+                Spacer(minLength: 0)
                 OneText(text: Loc.Referral.Free.month, style: .openSansSemiBold12)
                     .foregroundStyle(Asset.TextColor.white.swiftUIColor)
                     .frame(height: 27)
@@ -100,33 +104,55 @@ struct ReferralView: View {
                     .background(Asset.BackgroundColor.blueNew.swiftUIColor)
                     .clipShape(RoundedRectangle(cornerRadius: 30))
             }
-            OneText(text: Loc.Referral.rules, style: .openSansRegular14)
-                .foregroundStyle(Asset.TextColor.white.swiftUIColor)
-            
+            Divider()
+                .overlay { Asset.TextColor.grayNew.swiftUIColor }
+                .padding(.vertical, 12)
+            VStack(alignment: .leading, spacing: 12) {
+                step(1, Loc.Referral.Steps.link)
+                step(2, Loc.Referral.Steps.connect)
+                step(3, Loc.Referral.Steps.subscribe)
+            }
         }
         .padding()
-        .background(Asset.TextColor.grayNew.swiftUIColor)
+        .background { glassBackground }
+    }
+
+    private func step(_ number: Int, _ text: String) -> some View {
+        HStack(spacing: 12) {
+            OneText(text: "\(number)", style: .openSansSemiBold12)
+                .foregroundStyle(Asset.TextColor.white.swiftUIColor)
+                .frame(width: 24, height: 24)
+                .background(Circle().fill(Asset.BackgroundColor.blueNew.swiftUIColor))
+            OneText(text: text, style: .openSansRegular14)
+                .foregroundStyle(Asset.TextColor.white.swiftUIColor)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+    }
+
+    private var glassBackground: some View {
+        ZStack {
+            Asset.BackgroundColor.glassDark.swiftUIColor
+                .opacity(0.4)
+            BlurView(radius: 6)
+        }
         .clipShape(RoundedRectangle(cornerRadius: 20))
     }
     
     private var share: some View {
-        VStack(alignment: .leading) {
+        VStack(alignment: .leading, spacing: 8) {
             OneText(text: Loc.Referral.Share.title, style: .openSansSemiBold)
                 .foregroundStyle(Asset.TextColor.white.swiftUIColor)
-            HStack {
-                OneButton(text: Loc.Referral.Share.shareLink, image: Asset.Images.linkIcon.swiftUIImage, style: .black) {
-                    viewModel.shareLink()
-                }
-                OneButton(text: Loc.Referral.Share.shareQR, image: Asset.Images.qrIcon.swiftUIImage, style: .black) {
-                    viewModel.showQRCode()
-                }
+            OneButton(text: Loc.Referral.Share.shareLink, image: Asset.Images.linkIcon.swiftUIImage, style: .black) {
+                viewModel.shareLink()
+            }
+            OneButton(text: Loc.Referral.Share.shareQR, image: Asset.Images.qrIcon.swiftUIImage, style: .black) {
+                viewModel.showQRCode()
             }
         }
-        .frame(height: 56)
     }
     
     private var youInvated: some View {
-        VStack(alignment: .leading, spacing: 12) {
+        VStack(alignment: .leading, spacing: 8) {
             OneText(text: Loc.Referral.Invited.title, style: .openSansSemiBold)
                 .foregroundStyle(Asset.TextColor.white.swiftUIColor)
 
@@ -148,12 +174,12 @@ struct ReferralView: View {
                             .foregroundStyle(Asset.TextColor.grayNew.swiftUIColor)
                     }
                     Spacer()
-                    OneButton(text: "Claim", style: .blue) {
+                    OneButton(text: Loc.Referral.claim, style: .blue) {
                         Task {
                             await viewModel.claimReward(reward.uuid)
                         }
                     }
-                    .frame(width: 80)
+                    .fixedSize()
                 }
                 .padding()
                 .background(Asset.BackgroundColor.glassDark.swiftUIColor.opacity(0.7))
@@ -161,9 +187,11 @@ struct ReferralView: View {
             }
 
             if viewModel.invitedUsers.isEmpty && viewModel.deferredRewards.isEmpty {
-                OneText(text: "No friends invited yet", style: .bodyRegular)
+                OneText(text: Loc.Referral.Invited.empty, style: .openSansRegular14)
                     .foregroundStyle(Asset.TextColor.grayNew.swiftUIColor)
-                    .padding(.top, 8)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding()
+                    .background { glassBackground }
             }
         }
     }

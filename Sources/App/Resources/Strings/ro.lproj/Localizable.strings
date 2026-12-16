@@ -258,10 +258,12 @@
 "RecoverAccount.Welcome" = "Resetare parolă";
 
 // MARK: - Referral
+"Referral.Claim" = "Revendică";
 /* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
 "Referral.Free.GB" = "%1$@ GB gratuit";
 "Referral.Free.Month" = "O lună de Premium";
 "Referral.Free.Title" = "Invită un prieten și primești";
+"Referral.Invited.Empty" = "Niciun prieten invitat încă";
 "Referral.Invited.Title" = "Ați invitat";
 "Referral.QR.Description" = "Scanați pentru a recomanda unui prieten";
 "Referral.QR.GenerationFailed" = "Generarea codului QR a eșuat";
@@ -270,12 +272,15 @@
 "Referral.QR.Share" = "Partajați";
 "Referral.QR.Title" = "Partajați codul QR";
 "Referral.QR.Unavailable" = "Codul QR nu este disponibil";
-"Referral.Rules" = "O lună gratuită pe dispozitiv pentru prietenul tău. Pentru tine, o lună pentru fiecare prieten care se abonează.";
+"Referral.Rules" = "Prietenul primește luna gratuită o singură dată pe dispozitiv.";
 "Referral.Share.InvitationTitle" = "Invitație la Duality VPN";
 "Referral.Share.ShareLink" = "Partajați linkul";
 "Referral.Share.ShareQR" = "Partajați codul QR";
 "Referral.Share.Subject" = "Încercați Duality VPN";
 "Referral.Share.Title" = "Linkuri pentru partajare";
+"Referral.Steps.Connect" = "Se conectează și primește o lună de Premium";
+"Referral.Steps.Link" = "Trimite-i prietenului linkul sau codul QR";
+"Referral.Steps.Subscribe" = "Când se abonează, primești tu o lună de Premium";
 "Referral.Subtitle" = "Prietenul primește o lună de Premium după prima conectare. Tu primești o lună când se abonează.";
 "Referral.Title" = "Recomandați unui prieten";
 

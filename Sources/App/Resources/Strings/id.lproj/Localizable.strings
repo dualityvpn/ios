@@ -258,10 +258,12 @@
 "RecoverAccount.Welcome" = "Atur ulang kata sandi";
 
 // MARK: - Referral
+"Referral.Claim" = "Klaim";
 /* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
 "Referral.Free.GB" = "%1$@ GB gratis";
 "Referral.Free.Month" = "Sebulan Premium";
 "Referral.Free.Title" = "Undang teman dan dapatkan";
+"Referral.Invited.Empty" = "Belum ada teman yang diundang";
 "Referral.Invited.Title" = "Anda mengundang";
 "Referral.QR.Description" = "Pindai untuk mengajak teman";
 "Referral.QR.GenerationFailed" = "Gagal membuat kode QR";
@@ -270,12 +272,15 @@
 "Referral.QR.Share" = "Bagikan";
 "Referral.QR.Title" = "Bagikan kode QR";
 "Referral.QR.Unavailable" = "Kode QR tidak tersedia";
-"Referral.Rules" = "Satu bulan gratis per perangkat untuk temanmu. Untukmu, sebulan untuk setiap teman yang berlangganan.";
+"Referral.Rules" = "Temanmu dapat bulan gratis sekali per perangkat.";
 "Referral.Share.InvitationTitle" = "Undangan ke Duality VPN";
 "Referral.Share.ShareLink" = "Bagikan tautan";
 "Referral.Share.ShareQR" = "Bagikan QR";
 "Referral.Share.Subject" = "Coba Duality VPN";
 "Referral.Share.Title" = "Tautan untuk dibagikan";
+"Referral.Steps.Connect" = "Temanmu terhubung dan dapat sebulan Premium";
+"Referral.Steps.Link" = "Kirim tautan atau kode QR ke temanmu";
+"Referral.Steps.Subscribe" = "Saat dia berlangganan, kamu dapat sebulan Premium";
 "Referral.Subtitle" = "Temanmu dapat sebulan Premium setelah koneksi pertama. Kamu dapat sebulan saat dia berlangganan.";
 "Referral.Title" = "Ajak teman";
 

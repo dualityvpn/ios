@@ -597,8 +597,10 @@ internal enum Loc {
     }
   }
   internal enum Referral {
-    /// One free month per device for your friend. You get a month for every friend who subscribes.
-    internal static let rules = Loc.tr("Localizable", "Referral.Rules", fallback: "One free month per device for your friend. You get a month for every friend who subscribes.")
+    /// Claim
+    internal static let claim = Loc.tr("Localizable", "Referral.Claim", fallback: "Claim")
+    /// Your friend gets the free month once per device.
+    internal static let rules = Loc.tr("Localizable", "Referral.Rules", fallback: "Your friend gets the free month once per device.")
     /// Your friend gets a month of Premium after their first connection. You get a month when they subscribe.
     internal static let subtitle = Loc.tr("Localizable", "Referral.Subtitle", fallback: "Your friend gets a month of Premium after their first connection. You get a month when they subscribe.")
     /// Refer a friend
@@ -614,6 +616,8 @@ internal enum Loc {
       internal static let title = Loc.tr("Localizable", "Referral.Free.Title", fallback: "Invite a friend and get")
     }
     internal enum Invited {
+      /// No invited friends yet
+      internal static let empty = Loc.tr("Localizable", "Referral.Invited.Empty", fallback: "No invited friends yet")
       /// You invited
       internal static let title = Loc.tr("Localizable", "Referral.Invited.Title", fallback: "You invited")
     }
@@ -644,6 +648,14 @@ internal enum Loc {
       internal static let subject = Loc.tr("Localizable", "Referral.Share.Subject", fallback: "Try Duality VPN")
       /// Links to share
       internal static let title = Loc.tr("Localizable", "Referral.Share.Title", fallback: "Links to share")
+    }
+    internal enum Steps {
+      /// They connect and get a month of Premium
+      internal static let connect = Loc.tr("Localizable", "Referral.Steps.Connect", fallback: "They connect and get a month of Premium")
+      /// Send your friend the link or QR code
+      internal static let link = Loc.tr("Localizable", "Referral.Steps.Link", fallback: "Send your friend the link or QR code")
+      /// When they subscribe, you get a month of Premium
+      internal static let subscribe = Loc.tr("Localizable", "Referral.Steps.Subscribe", fallback: "When they subscribe, you get a month of Premium")
     }
   }
   internal enum Router {

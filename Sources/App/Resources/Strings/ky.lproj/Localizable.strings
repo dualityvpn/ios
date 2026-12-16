@@ -258,10 +258,12 @@
 "RecoverAccount.Welcome" = "Сырсөздү калыбына келтирүү";
 
 // MARK: - Referral
+"Referral.Claim" = "Алуу";
 /* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
 "Referral.Free.GB" = "Акысыз %1$@ ГБ";
 "Referral.Free.Month" = "Бир ай Premium";
 "Referral.Free.Title" = "Досуңду чакырып, ал";
+"Referral.Invited.Empty" = "Азырынча эч ким чакырылган жок";
 "Referral.Invited.Title" = "Сиз чакырдыңыз";
 "Referral.QR.Description" = "Дос сунуштоо үчүн скандаңыз";
 "Referral.QR.GenerationFailed" = "QR код түзүү ишке ашпады";
@@ -270,12 +272,15 @@
 "Referral.QR.Share" = "Бөлүшүү";
 "Referral.QR.Title" = "QR кодду бөлүшүү";
 "Referral.QR.Unavailable" = "QR код жеткиликсиз";
-"Referral.Rules" = "Досуңа бир түзмөккө бир акысыз ай. Сага жазылган ар бир дос үчүн бир ай.";
+"Referral.Rules" = "Досуң акысыз айды ар бир түзмөктө бир жолу алат.";
 "Referral.Share.InvitationTitle" = "Duality VPN-ге чакыруу";
 "Referral.Share.ShareLink" = "Шилтемени бөлүшүү";
 "Referral.Share.ShareQR" = "QR-ды бөлүшүү";
 "Referral.Share.Subject" = "Duality VPN-ди сынап көрүңүз";
 "Referral.Share.Title" = "Бөлүшүү шилтемелери";
+"Referral.Steps.Connect" = "Досуң туташып, бир ай Premium алат";
+"Referral.Steps.Link" = "Досуңа шилтемени же QR кодду жөнөт";
+"Referral.Steps.Subscribe" = "Ал жазылганда, бир ай Premium сен аласың";
 "Referral.Subtitle" = "Досуң биринчи туташуудан кийин бир ай Premium алат. Ал жазылганда сен да бир ай аласың.";
 "Referral.Title" = "Дос сунуштоо";
 
