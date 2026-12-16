@@ -258,10 +258,12 @@
 "RecoverAccount.Welcome" = "Վերականգնել գաղտնաբառը";
 
 // MARK: - Referral
+"Referral.Claim" = "Ստանալ";
 /* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
 "Referral.Free.GB" = "Անվճար %1$@ ԳԲ";
 "Referral.Free.Month" = "Premium-ի մեկ ամիս";
 "Referral.Free.Title" = "Հրավիրիր ընկերոջը և ստացիր";
+"Referral.Invited.Empty" = "Դեռ ոչ ոքի չես հրավիրել";
 "Referral.Invited.Title" = "Դուք հրավիրել եք";
 "Referral.QR.Description" = "Սկանավորեք ընկեր հրավիրելու համար";
 "Referral.QR.GenerationFailed" = "Չհաջողվեց ստեղծել QR ծածկագիրը";
@@ -270,12 +272,15 @@
 "Referral.QR.Share" = "Կիսվել";
 "Referral.QR.Title" = "Կիսվել QR ծածկագրով";
 "Referral.QR.Unavailable" = "QR ծածկագիրը հասանելի չէ";
-"Referral.Rules" = "Ընկերոջ համար մեկ անվճար ամիս յուրաքանչյուր սարքի վրա։ Քեզ՝ մեկ ամիս բաժանորդագրված յուրաքանչյուր ընկերոջ համար։";
+"Referral.Rules" = "Ընկերդ անվճար ամիսը ստանում է մեկ անգամ յուրաքանչյուր սարքի համար։";
 "Referral.Share.InvitationTitle" = "Հրավեր Duality VPN-ին";
 "Referral.Share.ShareLink" = "Կիսվել հղումով";
 "Referral.Share.ShareQR" = "Կիսվել QR-ով";
 "Referral.Share.Subject" = "Փորձեք Duality VPN-ը";
 "Referral.Share.Title" = "Կիսվելու հղումներ";
+"Referral.Steps.Connect" = "Ընկերդ միանում է և ստանում Premium-ի մեկ ամիս";
+"Referral.Steps.Link" = "Ուղարկիր ընկերոջդ հղումը կամ QR կոդը";
+"Referral.Steps.Subscribe" = "Երբ նա բաժանորդագրվի, Premium-ի մեկ ամիս կստանաս դու";
 "Referral.Subtitle" = "Ընկերդ առաջին միացումից հետո կստանա Premium-ի մեկ ամիս։ Դու մեկ ամիս կստանաս, երբ նա բաժանորդագրվի։";
 "Referral.Title" = "Ընկեր հրավիրել";
 

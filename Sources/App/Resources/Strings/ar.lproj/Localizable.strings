@@ -258,10 +258,12 @@
 "RecoverAccount.Welcome" = "إعادة تعيين كلمة المرور";
 
 // MARK: - Referral
+"Referral.Claim" = "استلام";
 /* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
 "Referral.Free.GB" = "%1$@ GB مجاناً";
 "Referral.Free.Month" = "شهرًا من Premium";
 "Referral.Free.Title" = "ادعُ صديقًا واحصل على";
+"Referral.Invited.Empty" = "لم تدعُ أحدًا بعد";
 "Referral.Invited.Title" = "لقد دعوت";
 "Referral.QR.Description" = "امسح الرمز لدعوة صديق";
 "Referral.QR.GenerationFailed" = "فشل إنشاء رمز QR";
@@ -270,12 +272,15 @@
 "Referral.QR.Share" = "مشاركة";
 "Referral.QR.Title" = "مشاركة رمز QR";
 "Referral.QR.Unavailable" = "رمز QR غير متاح";
-"Referral.Rules" = "شهر مجاني واحد لكل جهاز لصديقك. ولك شهر عن كل صديق يشترك.";
+"Referral.Rules" = "يحصل صديقك على الشهر المجاني مرة واحدة لكل جهاز.";
 "Referral.Share.InvitationTitle" = "دعوة إلى Duality VPN";
 "Referral.Share.ShareLink" = "مشاركة الرابط";
 "Referral.Share.ShareQR" = "مشاركة QR";
 "Referral.Share.Subject" = "جرّب Duality VPN";
 "Referral.Share.Title" = "روابط للمشاركة";
+"Referral.Steps.Connect" = "يتصل صديقك ويحصل على شهر Premium";
+"Referral.Steps.Link" = "أرسل إلى صديقك الرابط أو رمز QR";
+"Referral.Steps.Subscribe" = "عندما يشترك، تحصل أنت على شهر Premium";
 "Referral.Subtitle" = "يحصل صديقك على شهر Premium بعد أول اتصال. وتحصل أنت على شهر عندما يشترك.";
 "Referral.Title" = "ادعُ صديقاً";
 

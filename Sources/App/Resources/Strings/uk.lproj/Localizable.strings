@@ -258,10 +258,12 @@
 "RecoverAccount.Welcome" = "Скинути пароль";
 
 // MARK: - Referral
+"Referral.Claim" = "Забрати";
 /* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
 "Referral.Free.GB" = "%1$@ ГБ безкоштовно";
 "Referral.Free.Month" = "Місяць Premium";
 "Referral.Free.Title" = "Запроси друга й отримай";
+"Referral.Invited.Empty" = "Поки нікого";
 "Referral.Invited.Title" = "Ви запросили";
 "Referral.QR.Description" = "Відскануйте, щоб запросити друга";
 "Referral.QR.GenerationFailed" = "Не вдалося створити QR-код";
@@ -270,12 +272,15 @@
 "Referral.QR.Share" = "Поділитися";
 "Referral.QR.Title" = "Поділитися QR-кодом";
 "Referral.QR.Unavailable" = "QR-код недоступний";
-"Referral.Rules" = "Місяць для друга — один на пристрій. Тобі — місяць за кожного друга, який оформив підписку.";
+"Referral.Rules" = "Другові місяць дається один раз на пристрій.";
 "Referral.Share.InvitationTitle" = "Запрошення до Duality VPN";
 "Referral.Share.ShareLink" = "Поділитися посиланням";
 "Referral.Share.ShareQR" = "Поділитися QR";
 "Referral.Share.Subject" = "Спробуйте Duality VPN";
 "Referral.Share.Title" = "Посилання для запрошення";
+"Referral.Steps.Connect" = "Друг підключається й отримує місяць Premium";
+"Referral.Steps.Link" = "Надішли другу посилання або QR-код";
+"Referral.Steps.Subscribe" = "Коли він оформить підписку, місяць Premium отримаєш ти";
 "Referral.Subtitle" = "Друг отримає місяць Premium після першого підключення. Ти отримаєш місяць, коли він оформить підписку.";
 "Referral.Title" = "Запросити друга";
 

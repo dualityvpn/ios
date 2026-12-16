@@ -258,10 +258,12 @@
 "RecoverAccount.Welcome" = "Επαναφορά κωδικού";
 
 // MARK: - Referral
+"Referral.Claim" = "Παραλαβή";
 /* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
 "Referral.Free.GB" = "%1$@ GB δωρεάν";
 "Referral.Free.Month" = "Έναν μήνα Premium";
 "Referral.Free.Title" = "Προσκάλεσε έναν φίλο και πάρε";
+"Referral.Invited.Empty" = "Δεν έχεις προσκαλέσει κανέναν ακόμα";
 "Referral.Invited.Title" = "Έχετε προσκαλέσει";
 "Referral.QR.Description" = "Σαρώστε για πρόσκληση φίλου";
 "Referral.QR.GenerationFailed" = "Αποτυχία δημιουργίας κωδικού QR";
@@ -270,12 +272,15 @@
 "Referral.QR.Share" = "Κοινοποίηση";
 "Referral.QR.Title" = "Κοινοποίηση κωδικού QR";
 "Referral.QR.Unavailable" = "Ο κωδικός QR δεν είναι διαθέσιμος";
-"Referral.Rules" = "Ένας δωρεάν μήνας ανά συσκευή για τον φίλο σου. Για σένα, ένας μήνας για κάθε φίλο που κάνει συνδρομή.";
+"Referral.Rules" = "Ο φίλος σου παίρνει τον δωρεάν μήνα μία φορά ανά συσκευή.";
 "Referral.Share.InvitationTitle" = "Πρόσκληση στο Duality VPN";
 "Referral.Share.ShareLink" = "Κοινοποίηση συνδέσμου";
 "Referral.Share.ShareQR" = "Κοινοποίηση QR";
 "Referral.Share.Subject" = "Δοκιμάστε το Duality VPN";
 "Referral.Share.Title" = "Σύνδεσμοι για κοινή χρήση";
+"Referral.Steps.Connect" = "Συνδέεται και παίρνει έναν μήνα Premium";
+"Referral.Steps.Link" = "Στείλε στον φίλο σου τον σύνδεσμο ή τον κωδικό QR";
+"Referral.Steps.Subscribe" = "Όταν κάνει συνδρομή, παίρνεις εσύ έναν μήνα Premium";
 "Referral.Subtitle" = "Ο φίλος σου παίρνει έναν μήνα Premium μετά την πρώτη σύνδεση. Εσύ παίρνεις έναν μήνα όταν κάνει συνδρομή.";
 "Referral.Title" = "Πρόσκληση φίλου";
 
