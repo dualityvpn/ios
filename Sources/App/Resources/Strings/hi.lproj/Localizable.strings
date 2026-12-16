@@ -146,6 +146,9 @@
 "Dashboard.ConnectedInformation.SpeedKbps" = "{speed} Kb/s";
 "Dashboard.LimitExhausted.Button.Title" = "अभी अपग्रेड करें";
 "Dashboard.LimitExhausted.Description" = "आपका मुफ़्त ट्रैफ़िक ख़त्म हो गया। यह अगले रीसेट पर फिर मिलेगा, या Premium लें, जिसमें ट्रैफ़िक की कोई सीमा नहीं है।";
+"Dashboard.LimitExhausted.Invite.Button" = "दोस्त को बुलाएँ";
+"Dashboard.LimitExhausted.Invite.Description" = "आपके दोस्त को तुरंत मिलेगा, आपको तब जब वह सब्सक्रिप्शन ले।";
+"Dashboard.LimitExhausted.Invite.Title" = "दोस्त के लिए एक महीना Premium";
 "Dashboard.LimitExhausted.Title" = "सीमा समाप्त";
 "Dashboard.Traffic.Available" = "उपलब्ध";
 "Dashboard.Traffic.NextReset" = "अगला रीसेट";
@@ -257,7 +260,8 @@
 // MARK: - Referral
 /* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
 "Referral.Free.GB" = "मुफ़्त %1$@ GB";
-"Referral.Free.Title" = "ऐप की सिफ़ारिश करें और पाएँ";
+"Referral.Free.Month" = "एक महीना Premium";
+"Referral.Free.Title" = "दोस्त को बुलाएँ और पाएँ";
 "Referral.Invited.Title" = "आपने आमंत्रित किया";
 "Referral.QR.Description" = "मित्र को रेफ़र करने के लिए स्कैन करें";
 "Referral.QR.GenerationFailed" = "QR कोड बनाने में विफल";
@@ -266,12 +270,13 @@
 "Referral.QR.Share" = "साझा करें";
 "Referral.QR.Title" = "QR कोड साझा करें";
 "Referral.QR.Unavailable" = "QR कोड उपलब्ध नहीं";
+"Referral.Rules" = "आपके दोस्त के लिए हर डिवाइस पर एक मुफ़्त महीना। सब्सक्रिप्शन लेने वाले हर दोस्त पर आपको एक महीना।";
 "Referral.Share.InvitationTitle" = "Duality VPN का आमंत्रण";
 "Referral.Share.ShareLink" = "लिंक साझा करें";
 "Referral.Share.ShareQR" = "QR साझा करें";
 "Referral.Share.Subject" = "Duality VPN आज़माएँ";
 "Referral.Share.Title" = "साझा करने के लिए लिंक";
-"Referral.Subtitle" = "Duality VPN को मित्रों के साथ साझा करें और जब वे साइन अप करेंगे तो दोनों को मुफ़्त ट्रैफ़िक मिलेगा।";
+"Referral.Subtitle" = "पहले कनेक्शन के बाद आपके दोस्त को एक महीना Premium मिलता है। जब वह सब्सक्रिप्शन ले, तो आपको एक महीना मिलता है।";
 "Referral.Title" = "मित्र को रेफ़र करें";
 
 // MARK: - Router

@@ -146,6 +146,9 @@
 "Dashboard.ConnectedInformation.SpeedKbps" = "{speed} ك.ب/ث";
 "Dashboard.LimitExhausted.Button.Title" = "الترقية الآن";
 "Dashboard.LimitExhausted.Description" = "لقد استهلكت البيانات المجانية. ستتجدد عند إعادة التعيين التالية، أو اشترك في Premium بلا حد لحركة البيانات.";
+"Dashboard.LimitExhausted.Invite.Button" = "ادعُ صديقًا";
+"Dashboard.LimitExhausted.Invite.Description" = "يحصل عليه صديقك فورًا، وتحصل أنت على شهر عندما يشترك.";
+"Dashboard.LimitExhausted.Invite.Title" = "شهر Premium مقابل صديق";
 "Dashboard.LimitExhausted.Title" = "تم استنفاد الحد";
 "Dashboard.Traffic.Available" = "متاح";
 "Dashboard.Traffic.NextReset" = "إعادة التعيين التالية خلال";
@@ -257,7 +260,8 @@
 // MARK: - Referral
 /* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
 "Referral.Free.GB" = "%1$@ GB مجاناً";
-"Referral.Free.Title" = "أوصِ بالتطبيق واحصل على";
+"Referral.Free.Month" = "شهرًا من Premium";
+"Referral.Free.Title" = "ادعُ صديقًا واحصل على";
 "Referral.Invited.Title" = "لقد دعوت";
 "Referral.QR.Description" = "امسح الرمز لدعوة صديق";
 "Referral.QR.GenerationFailed" = "فشل إنشاء رمز QR";
@@ -266,12 +270,13 @@
 "Referral.QR.Share" = "مشاركة";
 "Referral.QR.Title" = "مشاركة رمز QR";
 "Referral.QR.Unavailable" = "رمز QR غير متاح";
+"Referral.Rules" = "شهر مجاني واحد لكل جهاز لصديقك. ولك شهر عن كل صديق يشترك.";
 "Referral.Share.InvitationTitle" = "دعوة إلى Duality VPN";
 "Referral.Share.ShareLink" = "مشاركة الرابط";
 "Referral.Share.ShareQR" = "مشاركة QR";
 "Referral.Share.Subject" = "جرّب Duality VPN";
 "Referral.Share.Title" = "روابط للمشاركة";
-"Referral.Subtitle" = "شارك Duality VPN مع أصدقائك، وستحصلون جميعاً على بيانات مجانية عند تسجيلهم.";
+"Referral.Subtitle" = "يحصل صديقك على شهر Premium بعد أول اتصال. وتحصل أنت على شهر عندما يشترك.";
 "Referral.Title" = "ادعُ صديقاً";
 
 // MARK: - Router

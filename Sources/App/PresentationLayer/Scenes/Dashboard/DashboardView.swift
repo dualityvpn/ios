@@ -16,6 +16,9 @@ struct DashboardView: View {
             .navigationDestination(isPresented: $viewModel.isPremiumScreenOpened) {
                 PresentationDI.shared.subscriptionsView()
             }
+            .navigationDestination(isPresented: $viewModel.isReferralScreenOpened) {
+                PresentationDI.shared.referreView()
+            }
             .navigationDestination(isPresented: $viewModel.routingPresented) {
                 PresentationDI.shared.routingListView()
             }
@@ -74,7 +77,8 @@ struct DashboardView: View {
                 connectionStatus: $viewModel.connectionStatus,
                 limits: $viewModel.limits,
                 shouldTrafficBeVisible: $viewModel.shouldTrafficBeVisible,
-                premiumPresented: $viewModel.isPremiumScreenOpened
+                premiumPresented: $viewModel.isPremiumScreenOpened,
+                referralPresented: $viewModel.isReferralScreenOpened
             )
             VStack(spacing: 0) {
                 switch viewModel.selectedConnection {

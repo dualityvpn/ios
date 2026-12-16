@@ -9,6 +9,7 @@ struct DashboardStatusView: View {
     @Binding var limits: NetworkLimits?
     @Binding var shouldTrafficBeVisible: Bool?
     @Binding var premiumPresented: Bool
+    @Binding var referralPresented: Bool
     
     let timer = Timer.publish(every: 1, on: .main, in: .common).autoconnect()
     
@@ -73,12 +74,27 @@ struct DashboardStatusView: View {
         VStack(alignment: .leading, spacing: 4) {
             OneText(text: Loc.Dashboard.LimitExhausted.title, style: .openSansSemiBold)
             OneText(text: Loc.Dashboard.LimitExhausted.description, style: .captureRegular)
-            HStack {
+            VStack(alignment: .leading, spacing: 2) {
+                OneText(text: Loc.Dashboard.LimitExhausted.Invite.title, style: .openSansSemiBold14)
+                OneText(text: Loc.Dashboard.LimitExhausted.Invite.description, style: .captureRegular)
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(12)
+            .background {
+                Asset.BackgroundColor.gray1.swiftUIColor
+                    .clipShape(RoundedRectangle(cornerRadius: 16))
+            }
+            .padding(.top, 12)
+            HStack(spacing: 8) {
                 Spacer()
-                OneButton(text: "Upgrade now", style: .smallBlack) {
+                OneButton(text: Loc.Dashboard.LimitExhausted.Invite.button, style: .smallBlue) {
+                    referralPresented.toggle()
+                }
+                .fixedSize()
+                OneButton(text: Loc.Dashboard.LimitExhausted.Button.title, style: .smallBlack) {
                     premiumPresented.toggle()
                 }
-                .frame(width: 102)
+                .fixedSize()
             }
             .padding(.top)
         }
@@ -96,11 +112,11 @@ struct DashboardStatusView: View {
 #Preview("Connected", traits: .sizeThatFitsLayout) {
     DashboardStatusView(
         connectionStatus: .constant(.connected(.init(connectedDate: Date()))),
-        limits: .constant(.networkMock), shouldTrafficBeVisible: .constant(false), premiumPresented: .constant(false)
+        limits: .constant(.networkMock), shouldTrafficBeVisible: .constant(false), premiumPresented: .constant(false), referralPresented: .constant(false)
     )
 }
 
 @available(iOS 17, macOS 14, *)
 #Preview("Disconnected", traits: .sizeThatFitsLayout) {
-    DashboardStatusView(connectionStatus: .constant(.disconnected), limits: .constant(.networkMock), shouldTrafficBeVisible: .constant(false), premiumPresented: .constant(false))
+    DashboardStatusView(connectionStatus: .constant(.disconnected), limits: .constant(.networkMock), shouldTrafficBeVisible: .constant(false), premiumPresented: .constant(false), referralPresented: .constant(false))
 }

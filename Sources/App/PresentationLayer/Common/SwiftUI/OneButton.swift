@@ -11,6 +11,7 @@ struct OneButton: View {
         case red
         case black
         case smallBlack
+        case smallBlue
         case white
     }
     
@@ -74,7 +75,7 @@ private extension OneButton.Style {
         switch self {
         case .large, .blue, .black, .white:
             return .openSansSemiBold
-        case .minimizedWhite, .minimizedBlue, .minimizedDark, .mediumBlue, .smallBlack:
+        case .minimizedWhite, .minimizedBlue, .minimizedDark, .mediumBlue, .smallBlack, .smallBlue:
             return .openSansSemiBold12
         case .red:
             return .bodyRegular
@@ -91,13 +92,13 @@ private extension OneButton.Style {
             return 26
         case .black, .white:
             return 50
-        case .smallBlack:
+        case .smallBlack, .smallBlue:
             return 30
         }
     }
     var textColor: ColorAsset {
         switch self {
-        case .blue, .minimizedBlue, .minimizedDark, .mediumBlue, .smallBlack:
+        case .blue, .minimizedBlue, .minimizedDark, .mediumBlue, .smallBlack, .smallBlue:
             return Asset.TextColor.white
         case .large:
             return Asset.TextColor.textGray
@@ -120,7 +121,7 @@ private extension OneButton.Style {
             return Asset.BackgroundColor.blackPrimary
         case .black, .smallBlack:
             return Asset.BackgroundColor.blackPrimary
-        case .blue:
+        case .blue, .smallBlue:
             return Asset.BackgroundColor.blueNew
         case .red:
             return nil
@@ -138,7 +139,7 @@ private extension OneButton.Style {
     
     var maxWidth: CGFloat? {
         switch self {
-        case .large, .blue, .red, .black, .white, .smallBlack:
+        case .large, .blue, .red, .black, .white, .smallBlack, .smallBlue:
             return .infinity
         case .minimizedWhite, .minimizedBlue, .minimizedDark:
             return 68
@@ -149,7 +150,7 @@ private extension OneButton.Style {
     
     var idealWidth: CGFloat? {
         switch self {
-        case .large, .blue, .red, .black, .white, .smallBlack:
+        case .large, .blue, .red, .black, .white, .smallBlack, .smallBlue:
             return .infinity
         case .minimizedWhite, .minimizedBlue, .minimizedDark, .mediumBlue:
             return 68
@@ -158,7 +159,7 @@ private extension OneButton.Style {
     
     var border: ColorAsset? {
         switch self {
-        case .black, .blue, .minimizedWhite, .minimizedBlue, .minimizedDark, .white, .mediumBlue, .smallBlack:
+        case .black, .blue, .minimizedWhite, .minimizedBlue, .minimizedDark, .white, .mediumBlue, .smallBlack, .smallBlue:
             return nil
         case .large:
             return Asset.TextColor.textGray

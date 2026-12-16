@@ -28,11 +28,6 @@ final class ReferralViewModel: ObservableObject {
     @Published var invitedUsers: [InvitedUserInfo] = []
     @Published var deferredRewards: [DeferredReward] = []
 
-    // MARK: - Marketing Constants
-
-    /// Referral reward, in GB. Not backend-enforced here.
-    let referralRewardGb = String(DualityConfig.Referral.rewardGb)
-
     // MARK: - Private Properties
 
     private let service: ReferralServiceProtocol

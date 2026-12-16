@@ -146,6 +146,9 @@
 "Dashboard.ConnectedInformation.SpeedKbps" = "{speed} Кб/с";
 "Dashboard.LimitExhausted.Button.Title" = "Перейти на Premium";
 "Dashboard.LimitExhausted.Description" = "Бесплатный трафик закончился. Он снова появится после следующего сброса, а в Premium лимита трафика нет.";
+"Dashboard.LimitExhausted.Invite.Button" = "Пригласить друга";
+"Dashboard.LimitExhausted.Invite.Description" = "Другу — сразу, тебе — когда он оформит подписку.";
+"Dashboard.LimitExhausted.Invite.Title" = "Месяц Premium за друга";
 "Dashboard.LimitExhausted.Title" = "Лимит исчерпан";
 "Dashboard.Traffic.Available" = "Доступно";
 "Dashboard.Traffic.NextReset" = "Следующий сброс через";
@@ -257,7 +260,8 @@
 // MARK: - Referral
 /* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
 "Referral.Free.GB" = "%1$@ ГБ бесплатно";
-"Referral.Free.Title" = "Рекомендуйте приложение и получите";
+"Referral.Free.Month" = "Месяц Premium";
+"Referral.Free.Title" = "Пригласи друга и получи";
 "Referral.Invited.Title" = "Вы пригласили";
 "Referral.QR.Description" = "Отсканируйте, чтобы пригласить друга";
 "Referral.QR.GenerationFailed" = "Не удалось создать QR-код";
@@ -266,12 +270,13 @@
 "Referral.QR.Share" = "Поделиться";
 "Referral.QR.Title" = "Поделиться QR-кодом";
 "Referral.QR.Unavailable" = "QR-код недоступен";
+"Referral.Rules" = "Месяц для друга — один на устройство. Тебе — месяц за каждого друга, который оформил подписку.";
 "Referral.Share.InvitationTitle" = "Приглашение в Duality VPN";
 "Referral.Share.ShareLink" = "Поделиться ссылкой";
 "Referral.Share.ShareQR" = "Поделиться QR";
 "Referral.Share.Subject" = "Попробовать Duality VPN";
 "Referral.Share.Title" = "Ссылки для приглашения";
-"Referral.Subtitle" = "Поделитесь Duality VPN с друзьями, и вы оба получите бесплатный трафик, когда они зарегистрируются.";
+"Referral.Subtitle" = "Друг получит месяц Premium после первого подключения. Ты получишь месяц, когда он оформит подписку.";
 "Referral.Title" = "Пригласить друга";
 
 // MARK: - Router

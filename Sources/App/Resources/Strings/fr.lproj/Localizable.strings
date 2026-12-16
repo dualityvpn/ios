@@ -146,6 +146,9 @@
 "Dashboard.ConnectedInformation.SpeedKbps" = "{speed} Kb/s";
 "Dashboard.LimitExhausted.Button.Title" = "Passer à Premium";
 "Dashboard.LimitExhausted.Description" = "Votre trafic gratuit est épuisé. Il sera renouvelé à la prochaine réinitialisation, ou passez à Premium pour ne plus avoir de limite de trafic.";
+"Dashboard.LimitExhausted.Invite.Button" = "Inviter un ami";
+"Dashboard.LimitExhausted.Invite.Description" = "Ton ami le reçoit tout de suite, toi quand il s’abonne.";
+"Dashboard.LimitExhausted.Invite.Title" = "Un mois de Premium par ami";
 "Dashboard.LimitExhausted.Title" = "Limite atteinte";
 "Dashboard.Traffic.Available" = "Disponible";
 "Dashboard.Traffic.NextReset" = "Prochaine réinitialisation dans";
@@ -257,7 +260,8 @@
 // MARK: - Referral
 /* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
 "Referral.Free.GB" = "%1$@ Go gratuits";
-"Referral.Free.Title" = "Recommandez l’application et obtenez";
+"Referral.Free.Month" = "Un mois de Premium";
+"Referral.Free.Title" = "Invite un ami et obtiens";
 "Referral.Invited.Title" = "Vous avez invité";
 "Referral.QR.Description" = "Scannez pour parrainer un ami";
 "Referral.QR.GenerationFailed" = "Échec de la génération du code QR";
@@ -266,12 +270,13 @@
 "Referral.QR.Share" = "Partager";
 "Referral.QR.Title" = "Partager le code QR";
 "Referral.QR.Unavailable" = "Code QR indisponible";
+"Referral.Rules" = "Un mois offert par appareil pour ton ami. Pour toi, un mois par ami qui s’abonne.";
 "Referral.Share.InvitationTitle" = "Invitation à Duality VPN";
 "Referral.Share.ShareLink" = "Partager le lien";
 "Referral.Share.ShareQR" = "Partager le QR";
 "Referral.Share.Subject" = "Essayez Duality VPN";
 "Referral.Share.Title" = "Liens à partager";
-"Referral.Subtitle" = "Partagez Duality VPN avec vos amis : quand ils s’inscrivent, vous recevez tous les deux du trafic gratuit.";
+"Referral.Subtitle" = "Ton ami reçoit un mois de Premium après sa première connexion. Tu reçois un mois quand il s’abonne.";
 "Referral.Title" = "Parrainer un ami";
 
 // MARK: - Router

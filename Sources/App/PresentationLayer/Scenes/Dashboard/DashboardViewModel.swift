@@ -29,6 +29,7 @@ final class DashboardViewModel: ObservableObject {
     @Published var isRequestingAvailableServers = false
     @Published var isRequestingProfile = false
     @Published var isPremiumScreenOpened = false
+    @Published var isReferralScreenOpened = false
     @Published var routingPresented = false
     @Published var locationSelectionPresented = false
     @Published var isFirstRoutingLaunch = false

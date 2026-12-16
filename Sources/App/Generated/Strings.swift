@@ -351,6 +351,14 @@ internal enum Loc {
         /// Upgrade now
         internal static let title = Loc.tr("Localizable", "Dashboard.LimitExhausted.Button.Title", fallback: "Upgrade now")
       }
+      internal enum Invite {
+        /// Invite a friend
+        internal static let button = Loc.tr("Localizable", "Dashboard.LimitExhausted.Invite.Button", fallback: "Invite a friend")
+        /// Your friend gets it right away. You get one when they subscribe.
+        internal static let description = Loc.tr("Localizable", "Dashboard.LimitExhausted.Invite.Description", fallback: "Your friend gets it right away. You get one when they subscribe.")
+        /// A month of Premium for a friend
+        internal static let title = Loc.tr("Localizable", "Dashboard.LimitExhausted.Invite.Title", fallback: "A month of Premium for a friend")
+      }
     }
     internal enum Traffic {
       /// Available
@@ -589,8 +597,10 @@ internal enum Loc {
     }
   }
   internal enum Referral {
-    /// Share Duality VPN with your friends: when they sign up, you both get free traffic.
-    internal static let subtitle = Loc.tr("Localizable", "Referral.Subtitle", fallback: "Share Duality VPN with your friends: when they sign up, you both get free traffic.")
+    /// One free month per device for your friend. You get a month for every friend who subscribes.
+    internal static let rules = Loc.tr("Localizable", "Referral.Rules", fallback: "One free month per device for your friend. You get a month for every friend who subscribes.")
+    /// Your friend gets a month of Premium after their first connection. You get a month when they subscribe.
+    internal static let subtitle = Loc.tr("Localizable", "Referral.Subtitle", fallback: "Your friend gets a month of Premium after their first connection. You get a month when they subscribe.")
     /// Refer a friend
     internal static let title = Loc.tr("Localizable", "Referral.Title", fallback: "Refer a friend")
     internal enum Free {
@@ -598,8 +608,10 @@ internal enum Loc {
       internal static func gb(_ p1: Any) -> String {
         return Loc.tr("Localizable", "Referral.Free.GB", String(describing: p1), fallback: "Free %1$@ GB")
       }
-      /// Recommend the app and get
-      internal static let title = Loc.tr("Localizable", "Referral.Free.Title", fallback: "Recommend the app and get")
+      /// A month of Premium
+      internal static let month = Loc.tr("Localizable", "Referral.Free.Month", fallback: "A month of Premium")
+      /// Invite a friend and get
+      internal static let title = Loc.tr("Localizable", "Referral.Free.Title", fallback: "Invite a friend and get")
     }
     internal enum Invited {
       /// You invited

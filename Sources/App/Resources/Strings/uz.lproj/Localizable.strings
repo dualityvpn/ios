@@ -146,6 +146,9 @@
 "Dashboard.ConnectedInformation.SpeedKbps" = "{speed} Kb/s";
 "Dashboard.LimitExhausted.Button.Title" = "Premium-ga o'tish";
 "Dashboard.LimitExhausted.Description" = "Bepul trafik tugadi. U keyingi qayta tiklashda yangilanadi yoki trafik limiti yo'q Premium-ni oling.";
+"Dashboard.LimitExhausted.Invite.Button" = "Do‘stni taklif qilish";
+"Dashboard.LimitExhausted.Invite.Description" = "Do‘stingiz uni darhol oladi, siz esa u obuna bo‘lganda olasiz.";
+"Dashboard.LimitExhausted.Invite.Title" = "Do‘st uchun bir oy Premium";
 "Dashboard.LimitExhausted.Title" = "Limit tugadi";
 "Dashboard.Traffic.Available" = "Mavjud";
 "Dashboard.Traffic.NextReset" = "Keyingi qayta tiklashgacha";
@@ -257,7 +260,8 @@
 // MARK: - Referral
 /* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
 "Referral.Free.GB" = "Bepul %1$@ GB";
-"Referral.Free.Title" = "Ilovani tavsiya eting va oling";
+"Referral.Free.Month" = "Bir oy Premium";
+"Referral.Free.Title" = "Do‘stingizni taklif qiling va oling";
 "Referral.Invited.Title" = "Siz taklif qildingiz";
 "Referral.QR.Description" = "Do'stga tavsiya etish uchun skanerlang";
 "Referral.QR.GenerationFailed" = "QR kodni yaratish muvaffaqiyatsiz";
@@ -266,12 +270,13 @@
 "Referral.QR.Share" = "Baham ko'rish";
 "Referral.QR.Title" = "QR kodni baham ko'rish";
 "Referral.QR.Unavailable" = "QR kod mavjud emas";
+"Referral.Rules" = "Do‘stingiz uchun har bir qurilmaga bitta bepul oy. Sizga obuna bo‘lgan har bir do‘st uchun bir oy.";
 "Referral.Share.InvitationTitle" = "Duality VPN-ga taklif";
 "Referral.Share.ShareLink" = "Havolani baham ko'rish";
 "Referral.Share.ShareQR" = "QR-ni baham ko'rish";
 "Referral.Share.Subject" = "Duality VPN-ni sinab ko'ring";
 "Referral.Share.Title" = "Baham ko'rish havolalari";
-"Referral.Subtitle" = "Duality VPN-ni do'stlaringiz bilan baham ko'ring va ular ro'yxatdan o'tganda ikkalangiz ham bepul trafik olasiz.";
+"Referral.Subtitle" = "Do‘stingiz birinchi ulanishdan keyin bir oy Premium oladi. U obuna bo‘lganda siz ham bir oy olasiz.";
 "Referral.Title" = "Do'stga tavsiya etish";
 
 // MARK: - Router

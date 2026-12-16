@@ -146,6 +146,9 @@
 "Dashboard.ConnectedInformation.SpeedKbps" = "{speed} Kb/s";
 "Dashboard.LimitExhausted.Button.Title" = "Actualizar ahora";
 "Dashboard.LimitExhausted.Description" = "Has usado tu tráfico gratuito. Se renueva en el próximo reinicio, o hazte Premium y no tendrás límite de tráfico.";
+"Dashboard.LimitExhausted.Invite.Button" = "Invitar a un amigo";
+"Dashboard.LimitExhausted.Invite.Description" = "Tu amigo lo recibe al momento y tú, cuando se suscriba.";
+"Dashboard.LimitExhausted.Invite.Title" = "Un mes de Premium por un amigo";
 "Dashboard.LimitExhausted.Title" = "Límite alcanzado";
 "Dashboard.Traffic.Available" = "Disponible";
 "Dashboard.Traffic.NextReset" = "Próximo reinicio en";
@@ -257,7 +260,8 @@
 // MARK: - Referral
 /* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
 "Referral.Free.GB" = "%1$@ GB gratis";
-"Referral.Free.Title" = "Recomienda la aplicación y obtén";
+"Referral.Free.Month" = "Un mes de Premium";
+"Referral.Free.Title" = "Invita a un amigo y consigue";
 "Referral.Invited.Title" = "Has invitado";
 "Referral.QR.Description" = "Escanea para recomendar a un amigo";
 "Referral.QR.GenerationFailed" = "No se pudo generar el código QR";
@@ -266,12 +270,13 @@
 "Referral.QR.Share" = "Compartir";
 "Referral.QR.Title" = "Compartir código QR";
 "Referral.QR.Unavailable" = "Código QR no disponible";
+"Referral.Rules" = "Un mes gratis por dispositivo para tu amigo. Para ti, un mes por cada amigo que se suscriba.";
 "Referral.Share.InvitationTitle" = "Invitación a Duality VPN";
 "Referral.Share.ShareLink" = "Compartir enlace";
 "Referral.Share.ShareQR" = "Compartir QR";
 "Referral.Share.Subject" = "Prueba Duality VPN";
 "Referral.Share.Title" = "Enlaces para compartir";
-"Referral.Subtitle" = "Comparte Duality VPN con tus amigos: cuando se registren, ambos recibirán tráfico gratis.";
+"Referral.Subtitle" = "Tu amigo recibe un mes de Premium tras su primera conexión. Tú recibes un mes cuando se suscriba.";
 "Referral.Title" = "Recomendar a un amigo";
 
 // MARK: - Router

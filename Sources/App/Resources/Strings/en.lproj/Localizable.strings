@@ -146,6 +146,9 @@
 "Dashboard.ConnectedInformation.SpeedKbps" = "{speed} Kb/s";
 "Dashboard.LimitExhausted.Button.Title" = "Upgrade now";
 "Dashboard.LimitExhausted.Description" = "You’ve used your free traffic. It renews at the next reset, or get Premium for no traffic limit.";
+"Dashboard.LimitExhausted.Invite.Button" = "Invite a friend";
+"Dashboard.LimitExhausted.Invite.Description" = "Your friend gets it right away. You get one when they subscribe.";
+"Dashboard.LimitExhausted.Invite.Title" = "A month of Premium for a friend";
 "Dashboard.LimitExhausted.Title" = "Traffic limit reached";
 "Dashboard.Traffic.Available" = "Available";
 "Dashboard.Traffic.NextReset" = "Next reset in";
@@ -257,7 +260,8 @@
 // MARK: - Referral
 /* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
 "Referral.Free.GB" = "Free %1$@ GB";
-"Referral.Free.Title" = "Recommend the app and get";
+"Referral.Free.Month" = "A month of Premium";
+"Referral.Free.Title" = "Invite a friend and get";
 "Referral.Invited.Title" = "You invited";
 "Referral.QR.Description" = "Scan to refer a friend";
 "Referral.QR.GenerationFailed" = "Failed to generate QR code";
@@ -266,12 +270,13 @@
 "Referral.QR.Share" = "Share";
 "Referral.QR.Title" = "Share QR code";
 "Referral.QR.Unavailable" = "QR code unavailable";
+"Referral.Rules" = "One free month per device for your friend. You get a month for every friend who subscribes.";
 "Referral.Share.InvitationTitle" = "Invitation to Duality VPN";
 "Referral.Share.ShareLink" = "Share link";
 "Referral.Share.ShareQR" = "Share QR";
 "Referral.Share.Subject" = "Try Duality VPN";
 "Referral.Share.Title" = "Links to share";
-"Referral.Subtitle" = "Share Duality VPN with your friends: when they sign up, you both get free traffic.";
+"Referral.Subtitle" = "Your friend gets a month of Premium after their first connection. You get a month when they subscribe.";
 "Referral.Title" = "Refer a friend";
 
 // MARK: - Router

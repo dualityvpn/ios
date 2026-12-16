@@ -146,6 +146,9 @@
 "Dashboard.ConnectedInformation.SpeedKbps" = "{speed} Kb/s";
 "Dashboard.LimitExhausted.Button.Title" = "Przejdź na Premium";
 "Dashboard.LimitExhausted.Description" = "Darmowy transfer się wyczerpał. Pojawi się znowu po następnym odnowieniu. Możesz też wybrać Premium bez limitu transferu.";
+"Dashboard.LimitExhausted.Invite.Button" = "Zaproś znajomego";
+"Dashboard.LimitExhausted.Invite.Description" = "Znajomy dostaje go od razu, ty — gdy wykupi subskrypcję.";
+"Dashboard.LimitExhausted.Invite.Title" = "Miesiąc Premium za znajomego";
 "Dashboard.LimitExhausted.Title" = "Limit wyczerpany";
 "Dashboard.Traffic.Available" = "Dostępne";
 "Dashboard.Traffic.NextReset" = "Odnowienie limitu za";
@@ -257,7 +260,8 @@
 // MARK: - Referral
 /* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
 "Referral.Free.GB" = "%1$@ GB za darmo";
-"Referral.Free.Title" = "Poleć aplikację i otrzymaj";
+"Referral.Free.Month" = "Miesiąc Premium";
+"Referral.Free.Title" = "Zaproś znajomego i zdobądź";
 "Referral.Invited.Title" = "Zaproszone osoby";
 "Referral.QR.Description" = "Zeskanuj, aby zaprosić znajomego";
 "Referral.QR.GenerationFailed" = "Nie udało się wygenerować kodu QR";
@@ -266,12 +270,13 @@
 "Referral.QR.Share" = "Udostępnij";
 "Referral.QR.Title" = "Udostępnij kod QR";
 "Referral.QR.Unavailable" = "Kod QR niedostępny";
+"Referral.Rules" = "Jeden darmowy miesiąc na urządzenie dla znajomego. Dla ciebie miesiąc za każdego znajomego, który wykupi subskrypcję.";
 "Referral.Share.InvitationTitle" = "Zaproszenie do Duality VPN";
 "Referral.Share.ShareLink" = "Udostępnij link";
 "Referral.Share.ShareQR" = "Udostępnij QR";
 "Referral.Share.Subject" = "Wypróbuj Duality VPN";
 "Referral.Share.Title" = "Linki do udostępnienia";
-"Referral.Subtitle" = "Udostępnij Duality VPN znajomym, a po ich rejestracji oboje dostaniecie darmowy transfer.";
+"Referral.Subtitle" = "Znajomy dostaje miesiąc Premium po pierwszym połączeniu. Ty dostajesz miesiąc, gdy wykupi subskrypcję.";
 "Referral.Title" = "Zaproś znajomego";
 
 // MARK: - Router
