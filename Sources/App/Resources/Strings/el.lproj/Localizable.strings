@@ -146,6 +146,9 @@
 "Dashboard.ConnectedInformation.SpeedKbps" = "{speed} Kb/s";
 "Dashboard.LimitExhausted.Button.Title" = "Αναβάθμιση σε Premium";
 "Dashboard.LimitExhausted.Description" = "Η δωρεάν κίνηση εξαντλήθηκε. Θα ανανεωθεί στην επόμενη επαναφορά, ή αποκτήστε Premium χωρίς όριο κίνησης.";
+"Dashboard.LimitExhausted.Invite.Button" = "Πρόσκληση φίλου";
+"Dashboard.LimitExhausted.Invite.Description" = "Ο φίλος σου τον παίρνει αμέσως, εσύ όταν κάνει συνδρομή.";
+"Dashboard.LimitExhausted.Invite.Title" = "Ένας μήνας Premium για έναν φίλο";
 "Dashboard.LimitExhausted.Title" = "Το όριο εξαντλήθηκε";
 "Dashboard.Traffic.Available" = "Διαθέσιμα";
 "Dashboard.Traffic.NextReset" = "Επόμενη επαναφορά σε";
@@ -257,7 +260,8 @@
 // MARK: - Referral
 /* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
 "Referral.Free.GB" = "%1$@ GB δωρεάν";
-"Referral.Free.Title" = "Συστήστε την εφαρμογή και κερδίστε";
+"Referral.Free.Month" = "Έναν μήνα Premium";
+"Referral.Free.Title" = "Προσκάλεσε έναν φίλο και πάρε";
 "Referral.Invited.Title" = "Έχετε προσκαλέσει";
 "Referral.QR.Description" = "Σαρώστε για πρόσκληση φίλου";
 "Referral.QR.GenerationFailed" = "Αποτυχία δημιουργίας κωδικού QR";
@@ -266,12 +270,13 @@
 "Referral.QR.Share" = "Κοινοποίηση";
 "Referral.QR.Title" = "Κοινοποίηση κωδικού QR";
 "Referral.QR.Unavailable" = "Ο κωδικός QR δεν είναι διαθέσιμος";
+"Referral.Rules" = "Ένας δωρεάν μήνας ανά συσκευή για τον φίλο σου. Για σένα, ένας μήνας για κάθε φίλο που κάνει συνδρομή.";
 "Referral.Share.InvitationTitle" = "Πρόσκληση στο Duality VPN";
 "Referral.Share.ShareLink" = "Κοινοποίηση συνδέσμου";
 "Referral.Share.ShareQR" = "Κοινοποίηση QR";
 "Referral.Share.Subject" = "Δοκιμάστε το Duality VPN";
 "Referral.Share.Title" = "Σύνδεσμοι για κοινή χρήση";
-"Referral.Subtitle" = "Μοιραστείτε το Duality VPN με φίλους και θα λάβετε δωρεάν κίνηση και οι δύο όταν εγγραφούν.";
+"Referral.Subtitle" = "Ο φίλος σου παίρνει έναν μήνα Premium μετά την πρώτη σύνδεση. Εσύ παίρνεις έναν μήνα όταν κάνει συνδρομή.";
 "Referral.Title" = "Πρόσκληση φίλου";
 
 // MARK: - Router

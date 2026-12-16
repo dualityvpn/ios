@@ -146,6 +146,9 @@
 "Dashboard.ConnectedInformation.SpeedKbps" = "{speed} Kb/sn";
 "Dashboard.LimitExhausted.Button.Title" = "Hemen yükselt";
 "Dashboard.LimitExhausted.Description" = "Ücretsiz trafiğiniz bitti. Bir sonraki sıfırlamada yenilenir ya da trafik sınırı olmayan Premium'a geçin.";
+"Dashboard.LimitExhausted.Invite.Button" = "Arkadaşını davet et";
+"Dashboard.LimitExhausted.Invite.Description" = "Arkadaşın hemen alır, sen ise o abone olunca alırsın.";
+"Dashboard.LimitExhausted.Invite.Title" = "Arkadaşına bir ay Premium";
 "Dashboard.LimitExhausted.Title" = "Limit doldu";
 "Dashboard.Traffic.Available" = "Kullanılabilir";
 "Dashboard.Traffic.NextReset" = "Sonraki sıfırlama";
@@ -257,7 +260,8 @@
 // MARK: - Referral
 /* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
 "Referral.Free.GB" = "Ücretsiz %1$@ GB";
-"Referral.Free.Title" = "Uygulamayı önerin ve kazanın";
+"Referral.Free.Month" = "Bir ay Premium";
+"Referral.Free.Title" = "Arkadaşını davet et, kazan";
 "Referral.Invited.Title" = "Davet ettiğiniz";
 "Referral.QR.Description" = "Arkadaşınızı davet etmek için taratın";
 "Referral.QR.GenerationFailed" = "QR kodu oluşturulamadı";
@@ -266,12 +270,13 @@
 "Referral.QR.Share" = "Paylaş";
 "Referral.QR.Title" = "QR kodunu paylaş";
 "Referral.QR.Unavailable" = "QR kodu kullanılamıyor";
+"Referral.Rules" = "Arkadaşın için cihaz başına bir ücretsiz ay. Senin için abone olan her arkadaş başına bir ay.";
 "Referral.Share.InvitationTitle" = "Duality VPN davetiyesi";
 "Referral.Share.ShareLink" = "Bağlantıyı paylaş";
 "Referral.Share.ShareQR" = "QR kodunu paylaş";
 "Referral.Share.Subject" = "Duality VPN'i deneyin";
 "Referral.Share.Title" = "Paylaşılacak bağlantılar";
-"Referral.Subtitle" = "Duality VPN'i arkadaşlarınızla paylaşın: kayıt olduklarında ikiniz de ücretsiz trafik kazanırsınız.";
+"Referral.Subtitle" = "Arkadaşın ilk bağlantıdan sonra bir ay Premium alır. O abone olunca sen de bir ay alırsın.";
 "Referral.Title" = "Arkadaşını davet et";
 
 // MARK: - Router

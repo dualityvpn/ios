@@ -146,6 +146,9 @@
 "Dashboard.ConnectedInformation.SpeedKbps" = "{speed} Кб/с";
 "Dashboard.LimitExhausted.Button.Title" = "Premium-га өтүү";
 "Dashboard.LimitExhausted.Description" = "Акысыз трафик түгөндү. Ал кийинки калыбына келтирүүдө кайра берилет же трафик лимити жок Premium алыңыз.";
+"Dashboard.LimitExhausted.Invite.Button" = "Досту чакыруу";
+"Dashboard.LimitExhausted.Invite.Description" = "Досуң дароо алат, сен ал жазылганда аласың.";
+"Dashboard.LimitExhausted.Invite.Title" = "Дос үчүн бир ай Premium";
 "Dashboard.LimitExhausted.Title" = "Чек түгөндү";
 "Dashboard.Traffic.Available" = "Жеткиликтүү";
 "Dashboard.Traffic.NextReset" = "Кийинки калыбына келтирүүгө чейин";
@@ -257,7 +260,8 @@
 // MARK: - Referral
 /* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
 "Referral.Free.GB" = "Акысыз %1$@ ГБ";
-"Referral.Free.Title" = "Колдонмону сунуштаңыз жана алыңыз";
+"Referral.Free.Month" = "Бир ай Premium";
+"Referral.Free.Title" = "Досуңду чакырып, ал";
 "Referral.Invited.Title" = "Сиз чакырдыңыз";
 "Referral.QR.Description" = "Дос сунуштоо үчүн скандаңыз";
 "Referral.QR.GenerationFailed" = "QR код түзүү ишке ашпады";
@@ -266,12 +270,13 @@
 "Referral.QR.Share" = "Бөлүшүү";
 "Referral.QR.Title" = "QR кодду бөлүшүү";
 "Referral.QR.Unavailable" = "QR код жеткиликсиз";
+"Referral.Rules" = "Досуңа бир түзмөккө бир акысыз ай. Сага жазылган ар бир дос үчүн бир ай.";
 "Referral.Share.InvitationTitle" = "Duality VPN-ге чакыруу";
 "Referral.Share.ShareLink" = "Шилтемени бөлүшүү";
 "Referral.Share.ShareQR" = "QR-ды бөлүшүү";
 "Referral.Share.Subject" = "Duality VPN-ди сынап көрүңүз";
 "Referral.Share.Title" = "Бөлүшүү шилтемелери";
-"Referral.Subtitle" = "Duality VPN-ди досторуңуз менен бөлүшүңүз, алар катталганда экөөңүз тең акысыз трафик аласыз.";
+"Referral.Subtitle" = "Досуң биринчи туташуудан кийин бир ай Premium алат. Ал жазылганда сен да бир ай аласың.";
 "Referral.Title" = "Дос сунуштоо";
 
 // MARK: - Router

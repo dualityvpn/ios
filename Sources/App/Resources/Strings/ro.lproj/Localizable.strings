@@ -146,6 +146,9 @@
 "Dashboard.ConnectedInformation.SpeedKbps" = "{speed} Kb/s";
 "Dashboard.LimitExhausted.Button.Title" = "Treceți la Premium";
 "Dashboard.LimitExhausted.Description" = "Ați consumat traficul gratuit. Se reînnoiește la următoarea resetare sau treceți la Premium, fără limită de trafic.";
+"Dashboard.LimitExhausted.Invite.Button" = "Invită un prieten";
+"Dashboard.LimitExhausted.Invite.Description" = "Prietenul o primește imediat, tu — când se abonează.";
+"Dashboard.LimitExhausted.Invite.Title" = "O lună de Premium pentru un prieten";
 "Dashboard.LimitExhausted.Title" = "Limită epuizată";
 "Dashboard.Traffic.Available" = "Disponibil";
 "Dashboard.Traffic.NextReset" = "Următoarea resetare în";
@@ -257,7 +260,8 @@
 // MARK: - Referral
 /* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
 "Referral.Free.GB" = "%1$@ GB gratuit";
-"Referral.Free.Title" = "Recomandați aplicația și primiți";
+"Referral.Free.Month" = "O lună de Premium";
+"Referral.Free.Title" = "Invită un prieten și primești";
 "Referral.Invited.Title" = "Ați invitat";
 "Referral.QR.Description" = "Scanați pentru a recomanda unui prieten";
 "Referral.QR.GenerationFailed" = "Generarea codului QR a eșuat";
@@ -266,12 +270,13 @@
 "Referral.QR.Share" = "Partajați";
 "Referral.QR.Title" = "Partajați codul QR";
 "Referral.QR.Unavailable" = "Codul QR nu este disponibil";
+"Referral.Rules" = "O lună gratuită pe dispozitiv pentru prietenul tău. Pentru tine, o lună pentru fiecare prieten care se abonează.";
 "Referral.Share.InvitationTitle" = "Invitație la Duality VPN";
 "Referral.Share.ShareLink" = "Partajați linkul";
 "Referral.Share.ShareQR" = "Partajați codul QR";
 "Referral.Share.Subject" = "Încercați Duality VPN";
 "Referral.Share.Title" = "Linkuri pentru partajare";
-"Referral.Subtitle" = "Partajați Duality VPN cu prietenii dvs. și amândoi veți primi trafic gratuit când se înregistrează.";
+"Referral.Subtitle" = "Prietenul primește o lună de Premium după prima conectare. Tu primești o lună când se abonează.";
 "Referral.Title" = "Recomandați unui prieten";
 
 // MARK: - Router

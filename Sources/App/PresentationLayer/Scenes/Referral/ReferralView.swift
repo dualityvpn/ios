@@ -93,13 +93,14 @@ struct ReferralView: View {
                 OneText(text: Loc.Referral.Free.title, style: .openSansSemiBold)
                     .foregroundStyle(Asset.TextColor.white.swiftUIColor)
                 Spacer()
-                OneText(text: Loc.Referral.Free.gb(viewModel.referralRewardGb), style: .openSansSemiBold12)
+                OneText(text: Loc.Referral.Free.month, style: .openSansSemiBold12)
+                    .foregroundStyle(Asset.TextColor.white.swiftUIColor)
                     .frame(height: 27)
                     .padding(.horizontal, 12)
                     .background(Asset.BackgroundColor.blueNew.swiftUIColor)
                     .clipShape(RoundedRectangle(cornerRadius: 30))
             }
-            OneText(text: Loc.Referral.subtitle, style: .openSansRegular14)
+            OneText(text: Loc.Referral.rules, style: .openSansRegular14)
                 .foregroundStyle(Asset.TextColor.white.swiftUIColor)
             
         }

@@ -146,6 +146,9 @@
 "Dashboard.ConnectedInformation.SpeedKbps" = "{speed} Kb/s";
 "Dashboard.LimitExhausted.Button.Title" = "Jetzt upgraden";
 "Dashboard.LimitExhausted.Description" = "Ihr Gratis-Volumen ist aufgebraucht. Es wird beim nächsten Reset erneuert, oder Sie holen sich Premium ohne Datenlimit.";
+"Dashboard.LimitExhausted.Invite.Button" = "Freund einladen";
+"Dashboard.LimitExhausted.Invite.Description" = "Dein Freund bekommt ihn sofort, du bekommst einen, sobald er ein Abo abschließt.";
+"Dashboard.LimitExhausted.Invite.Title" = "Ein Monat Premium für einen Freund";
 "Dashboard.LimitExhausted.Title" = "Limit erreicht";
 "Dashboard.Traffic.Available" = "Verfügbar";
 "Dashboard.Traffic.NextReset" = "Nächster Reset in";
@@ -257,7 +260,8 @@
 // MARK: - Referral
 /* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
 "Referral.Free.GB" = "%1$@ GB gratis";
-"Referral.Free.Title" = "App empfehlen und erhalten";
+"Referral.Free.Month" = "Einen Monat Premium";
+"Referral.Free.Title" = "Lade einen Freund ein und erhalte";
 "Referral.Invited.Title" = "Sie haben eingeladen";
 "Referral.QR.Description" = "Scannen Sie, um einen Freund zu empfehlen";
 "Referral.QR.GenerationFailed" = "QR-Code konnte nicht generiert werden";
@@ -266,12 +270,13 @@
 "Referral.QR.Share" = "Teilen";
 "Referral.QR.Title" = "QR-Code teilen";
 "Referral.QR.Unavailable" = "QR-Code nicht verfügbar";
+"Referral.Rules" = "Ein Gratismonat pro Gerät für deinen Freund. Für dich ein Monat für jeden Freund, der ein Abo abschließt.";
 "Referral.Share.InvitationTitle" = "Einladung zu Duality VPN";
 "Referral.Share.ShareLink" = "Link teilen";
 "Referral.Share.ShareQR" = "QR teilen";
 "Referral.Share.Subject" = "Duality VPN testen";
 "Referral.Share.Title" = "Links zum Teilen";
-"Referral.Subtitle" = "Teilen Sie Duality VPN mit Freunden: Wenn sie sich registrieren, erhalten Sie beide kostenloses Datenvolumen.";
+"Referral.Subtitle" = "Dein Freund bekommt nach der ersten Verbindung einen Monat Premium. Du bekommst einen Monat, sobald er ein Abo abschließt.";
 "Referral.Title" = "Freund empfehlen";
 
 // MARK: - Router

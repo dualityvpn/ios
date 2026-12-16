@@ -146,6 +146,9 @@
 "Dashboard.ConnectedInformation.SpeedKbps" = "{speed} ԿԲ/վրկ";
 "Dashboard.LimitExhausted.Button.Title" = "Արդիականացնել հիմա";
 "Dashboard.LimitExhausted.Description" = "Անվճար թրաֆիկը սպառվել է։ Այն կվերականգնվի հաջորդ թարմացմամբ, կամ ընտրեք Premium՝ առանց թրաֆիկի սահմանաչափի։";
+"Dashboard.LimitExhausted.Invite.Button" = "Հրավիրել ընկերոջը";
+"Dashboard.LimitExhausted.Invite.Description" = "Ընկերդ այն կստանա անմիջապես, իսկ դու՝ երբ նա բաժանորդագրվի։";
+"Dashboard.LimitExhausted.Invite.Title" = "Premium-ի մեկ ամիս ընկերոջ համար";
 "Dashboard.LimitExhausted.Title" = "Սահմանաչափը սպառվել է";
 "Dashboard.Traffic.Available" = "Հասանելի է";
 "Dashboard.Traffic.NextReset" = "Հաջորդ թարմացումը";
@@ -257,7 +260,8 @@
 // MARK: - Referral
 /* %1$@ = referral reward GB from plans.referral.rewardGb (15). */
 "Referral.Free.GB" = "Անվճար %1$@ ԳԲ";
-"Referral.Free.Title" = "Խորհուրդ տվեք հավելվածը և ստացեք";
+"Referral.Free.Month" = "Premium-ի մեկ ամիս";
+"Referral.Free.Title" = "Հրավիրիր ընկերոջը և ստացիր";
 "Referral.Invited.Title" = "Դուք հրավիրել եք";
 "Referral.QR.Description" = "Սկանավորեք ընկեր հրավիրելու համար";
 "Referral.QR.GenerationFailed" = "Չհաջողվեց ստեղծել QR ծածկագիրը";
@@ -266,12 +270,13 @@
 "Referral.QR.Share" = "Կիսվել";
 "Referral.QR.Title" = "Կիսվել QR ծածկագրով";
 "Referral.QR.Unavailable" = "QR ծածկագիրը հասանելի չէ";
+"Referral.Rules" = "Ընկերոջ համար մեկ անվճար ամիս յուրաքանչյուր սարքի վրա։ Քեզ՝ մեկ ամիս բաժանորդագրված յուրաքանչյուր ընկերոջ համար։";
 "Referral.Share.InvitationTitle" = "Հրավեր Duality VPN-ին";
 "Referral.Share.ShareLink" = "Կիսվել հղումով";
 "Referral.Share.ShareQR" = "Կիսվել QR-ով";
 "Referral.Share.Subject" = "Փորձեք Duality VPN-ը";
 "Referral.Share.Title" = "Կիսվելու հղումներ";
-"Referral.Subtitle" = "Կիսվեք Duality VPN-ով ձեր ընկերների հետ, և երբ նրանք գրանցվեն, երկուսդ էլ կստանաք անվճար թրաֆիկ։";
+"Referral.Subtitle" = "Ընկերդ առաջին միացումից հետո կստանա Premium-ի մեկ ամիս։ Դու մեկ ամիս կստանաս, երբ նա բաժանորդագրվի։";
 "Referral.Title" = "Ընկեր հրավիրել";
 
 // MARK: - Router
