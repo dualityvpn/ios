@@ -11,21 +11,24 @@ final class VPNConfigurationService {
     
     private enum Constants {
         static var availabilityURL: URL { defaultEndpoint.wrappedValue.version(.v2).appending(path: "vpn/availability") }
-        static var configURL: URL { defaultEndpoint.wrappedValue.version(.v4).appending(path: "vpn/config") }
+        static func configURL(_ version: VPNConfigurationVersion) -> URL {
+            defaultEndpoint.wrappedValue.version(version.apiVersion).appending(path: "vpn/config")
+        }
     }
     
     init(networkManager: NetworkManager) {
         self.networkManager = networkManager
     }
     
-        func getServerConfig(
+    func getServerConfig(
         _ server: RemoteVPNServer,
-        routing: UserRoutingModel?
+        routing: UserRoutingModel?,
+        version: VPNConfigurationVersion
     ) async throws -> ConfigWithOutbound {
         let groupConfig = GroupConfig(groupID: server.id, routing: routing?.routing)
         
         let data = try await networkManager.executeData(
-            url: Constants.configURL.absoluteString,
+            url: Constants.configURL(version).absoluteString,
             method: .post,
             parameters: groupConfig,
             encoder: .json

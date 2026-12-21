@@ -46,7 +46,7 @@ final class DashboardViewModel: ObservableObject {
     private var cancellables = [AnyCancellable]()
     private var timer: Timer?
     private let localTunnelConfigurationProvider = VPNInteractor.shared
-    private let vpnConfigurationService: VPNConfigurationService
+    private let vpnConnectionRepository: VPNConnectionRepositoryProtocol
     private let clientService: ClientServiceProtocol
     private let authorizationRepository: AuthorizationRepository
     private let connectivityStateService: ConnectivityStateService
@@ -64,7 +64,7 @@ final class DashboardViewModel: ObservableObject {
     private var numberOfLogoutTaps = 0
 
     init(
-        vpnConfigurationService: VPNConfigurationService,
+        vpnConnectionRepository: VPNConnectionRepositoryProtocol,
         clientService: ClientServiceProtocol,
         authorizationRepository: AuthorizationRepository,
         connectivityStateService: ConnectivityStateService,
@@ -78,7 +78,7 @@ final class DashboardViewModel: ObservableObject {
         paywallPresentationService: PaywallPresentationService,
         reviewPromptService: ReviewPromptServiceProtocol
     ) {
-        self.vpnConfigurationService = vpnConfigurationService
+        self.vpnConnectionRepository = vpnConnectionRepository
         self.clientService = clientService
         self.authorizationRepository = authorizationRepository
         self.connectivityStateService = connectivityStateService
@@ -254,21 +254,18 @@ final class DashboardViewModel: ObservableObject {
                     PresentationDI.shared.toastHandler.showAlert(text: "No available servers")
                     return
                 }
-                config = try await vpnConfigurationService.getServerConfig(randomServer, routing: userRoutingModel)
+                config = try await vpnConnectionRepository.connect(to: randomServer, routing: userRoutingModel)
             case .countriesList:
                 guard let remoteServer = userRoutingModel.mainServer else {
                     isLoading = false
                     PresentationDI.shared.toastHandler.showAlert(text: "Please reconfigure your routing. Something went wrong")
                     return
                 }
-                config = try await vpnConfigurationService.getServerConfig(
-                    remoteServer,
-                    routing: userRoutingModel
-                )
+                config = try await vpnConnectionRepository.connect(to: remoteServer, routing: userRoutingModel)
             }
         case .remoteServer(let remoteVPNServer):
-            config = try await vpnConfigurationService.getServerConfig(
-                remoteVPNServer,
+            config = try await vpnConnectionRepository.connect(
+                to: remoteVPNServer,
                 routing: GlobalUserDefaults.countrySelectedUserDefaults.wrappedValue
                     .flatMap { Country(isoCode: $0) }
                     .map { UserRoutingModel.directOutSingleCountry(country: $0) }
@@ -279,7 +276,6 @@ final class DashboardViewModel: ObservableObject {
             return
         }
 
-        try await interactor.connect(config: config, fromShortCut: false)
         GlobalUserDefaults.lastTunnelConfigUserDefaults.wrappedValue = config
         isLoading = false
         if interactor.connectionStatus.isConnected {

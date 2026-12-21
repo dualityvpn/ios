@@ -3,6 +3,12 @@ import Foundation
 import NetworkLayer
 import UserDefaults
 
+/// Whether the connection check through a tunnel that came up passed
+enum TunnelVerification {
+    case verified
+    case unverified
+}
+
 enum StateApp {
     case active
     case background
@@ -53,7 +59,15 @@ extension VPNInteractor: VPNService {
     
     
     func connect(config: ConfigWithOutbound, fromShortCut: Bool) async throws {
+        try await connectVerifying(config: config, fromShortCut: fromShortCut)
+    }
+
+    /// Connects with `config` and reports whether the connection check through the tunnel passed.
+    /// A tunnel whose check failed stays up: the caller decides whether to keep it.
+    @discardableResult
+    func connectVerifying(config: ConfigWithOutbound, fromShortCut: Bool) async throws -> TunnelVerification {
         isConnectingByMethod.set(true)
+        let isVerified = ThreadSafeBool(false)
         try await currentVPNService.connect(config: config, fromShortCut: fromShortCut)
         
         do {
@@ -71,6 +85,7 @@ extension VPNInteractor: VPNService {
                     }
                     return
                 }
+                isVerified.set(true)
                 connectionStatus = .connected(.init(connectedDate: .now))
             } task2: { [weak self] in
                 guard let self else { return }
@@ -98,6 +113,7 @@ extension VPNInteractor: VPNService {
         }
         
         isConnectingByMethod.set(false)
+        return isVerified.get() ? .verified : .unverified
     }
     
     func disconnect() async throws {
