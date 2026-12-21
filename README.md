@@ -35,7 +35,7 @@ linked above that the running service is built from; the app needs an account an
 |---|---|---|
 | Connect, disconnect, server selection | `NETunnelProviderManager` profile driven by the app | `PresentationLayer/Scenes/Dashboard`, `Scenes/LocationSelection`, `ServiceLayer/VPNInteractor` |
 | Tunnel on iOS and on macOS | `NEPacketTunnelProvider` extension running Xray-core behind Tun2SocksKit | `Sources/PacketTunnelProvider/`, `Sources/PacketTunnelProviderMac/`, `Packages/VPNService` |
-| Wire protocol | Not fixed in the app. The Xray outbound comes from the backend (`POST /v3/vpn/config`) | `ServiceLayer/VPNConfigurationService` |
+| Wire protocol | Not fixed in the app. The Xray outbound comes from the backend (`POST /v4/vpn/config`, falling back to `POST /v3/vpn/config`) | `ServiceLayer/VPNConfigurationService` |
 | Reconnect on a Wi-Fi to cellular change | Tunnel restart on a path change; Xray sockets bound to the active interface | `Packages/VPNService`: `NetworkChangeDecider.swift`, `XraySocketBinder.swift` |
 | Routing by country | Traffic to chosen countries goes direct or through a chosen server; Xray rules over `geoip.dat` and `geosite.dat` | `Models/RoutingModel.swift`, `Scenes/RoutingList`, `Scenes/RoutingRuleSettings` |
 | Kill switch | Switch "Kill switch" in Settings → Network, off by default: `includeAllNetworks` on the VPN profile, local network excluded. See [How the tunnel works](#how-the-tunnel-works) | `ServiceLayer/VPNInteractor/VPNManager.swift`, `Scenes/NetworkPrivacy` |
@@ -67,9 +67,17 @@ Uzbek and Vietnamese.
  apps ──▶ utun ──▶ Tun2SocksKit ──▶ Xray (SOCKS on 127.0.0.1:10800) ──▶ VPN server
 ```
 
-- The app asks the backend for a connection configuration (`POST /v3/vpn/config`) and hands it to
+- The app asks the backend for a connection configuration (`POST /v4/vpn/config`) and hands it to
   the extension. The outbound protocol and the server address are whatever that configuration
   says.
+- When the `/v4` configuration does not connect (its request fails in transport or gets an HTTP
+  error without the backend's error body, or the tunnel does not pass the touch check or connect
+  in time), the app requests the previous configuration (`POST /v3/vpn/config`, same request and
+  response without the uTLS fingerprint) once and connects with it. Authentication errors, errors
+  the backend reports, no internet and a cancel do not fall back. After such a fallback the
+  following connects of the same app process go straight to `/v3`; the next launch tries `/v4`
+  again. The choice is made in `VPNConnectionRepository` and `VPNConfigurationVersionPolicy`.
+  The Shortcuts action reconnects with the configuration of the last connect.
 - The extension runs [Xray-core](https://github.com/XTLS/Xray-core) from the prebuilt `LibXray`
   framework and [Tun2SocksKit](https://github.com/EbrahimTahernejad/Tun2SocksKit), which turns
   packets from the tunnel interface into SOCKS connections to Xray.

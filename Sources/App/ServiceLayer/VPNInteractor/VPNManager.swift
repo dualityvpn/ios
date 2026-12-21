@@ -125,6 +125,10 @@ public class VPNManager: VPNService {
     
     private func toggleVPNConnection(outbounds: Data) async throws {
         try outbounds.write(to: GlobalConstants.XTLSLogs.configurationFileURL)
+        // A tunnel stopped right before (a connect with another configuration) starts once it is down
+        if manager.connection.status == .disconnecting {
+            await waitUntilTunnelDown()
+        }
         if self.manager.connection.status == .disconnected || self.manager.connection.status == .invalid {
             try self.manager.connection.startVPNTunnel()
         }

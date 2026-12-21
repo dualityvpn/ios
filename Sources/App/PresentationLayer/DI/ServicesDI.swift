@@ -87,6 +87,12 @@ final class ServicesDI {
     #endif
     
     lazy var vpnConfigurationSerivce = VPNConfigurationService(networkManager: networkManager)
+    lazy var vpnConfigurationVersionPolicy: VPNConfigurationVersionPolicyProtocol = VPNConfigurationVersionPolicy()
+    lazy var vpnConnectionRepository: VPNConnectionRepositoryProtocol = VPNConnectionRepository(
+        configurationService: vpnConfigurationSerivce,
+        interactor: VPNInteractor.shared,
+        versionPolicy: vpnConfigurationVersionPolicy
+    )
     
     lazy var profileRepository = ProfileRepository(profileService: profileService, subscriptionService: subscriptionService)
     
@@ -251,7 +257,7 @@ final class PresentationDI {
     @MainActor
     func dashboardViewModel() -> DashboardViewModel {
         DashboardViewModel(
-            vpnConfigurationService: serviceDI.vpnConfigurationSerivce,
+            vpnConnectionRepository: serviceDI.vpnConnectionRepository,
             clientService: serviceDI.clientService,
             authorizationRepository: serviceDI.authorisationRepository,
             connectivityStateService: serviceDI.connectivityStateService,
