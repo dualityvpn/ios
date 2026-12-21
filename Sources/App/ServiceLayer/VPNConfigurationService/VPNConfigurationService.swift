@@ -11,7 +11,7 @@ final class VPNConfigurationService {
     
     private enum Constants {
         static var availabilityURL: URL { defaultEndpoint.wrappedValue.version(.v2).appending(path: "vpn/availability") }
-        static var configURL: URL { defaultEndpoint.wrappedValue.version(.v3).appending(path: "vpn/config") }
+        static var configURL: URL { defaultEndpoint.wrappedValue.version(.v4).appending(path: "vpn/config") }
     }
     
     init(networkManager: NetworkManager) {
