@@ -65,8 +65,18 @@ struct DualityApp: App {
                 }
             }
         }
+        // MenuBarExtraAccess 1.3 requires its modifier to come first.
+        .menuBarExtraAccess(isPresented: $viewModel.isMenuPresented) { statusItem in
+            viewModel.statusItemCreated(statusItem)
+        }
         .menuBarExtraStyle(.window)
-        .menuBarExtraAccess(isPresented: $viewModel.isMenuPresented)
+        .onChange(of: viewModel.isMainWindowRequested) { isRequested in
+            guard isRequested else { return }
+            NSApp.setActivationPolicy(.regular)
+            NSApp.activate(ignoringOtherApps: true)
+            openWindow.callAsFunction(id: Window.main.id, value: Window.main.id)
+            viewModel.isMainWindowRequested = false
+        }
         .onChange(of: viewModel.isPaymentWindowOpen) { newValue in
             // Check if payment window already exists
             if let paymentWindow = NSApp.windows.first(where: { $0.title == "Payment" }) {
@@ -80,6 +90,13 @@ struct DualityApp: App {
                 openWindow.callAsFunction(id: Window.payment.id, value: Window.payment.id)
             }
         }
+
+        WindowGroup("Duality VPN", uniqueWindow: Window.main) {
+            PresentationDI.shared
+                .applicationCoordinatorView()
+                .frame(width: 385, height: 800)
+        }
+        .windowResizability(.contentSize)
 
         WindowGroup("Debug", uniqueWindow: Window.debug) {
             PresentationDI.shared.debugView()

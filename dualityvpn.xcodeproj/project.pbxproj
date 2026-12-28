@@ -5841,7 +5841,7 @@
 			repositoryURL = "https://github.com/orchetect/MenuBarExtraAccess";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 1.2.2;
+				minimumVersion = 1.3.1;
 			};
 		};
 		867A7B012F16C71300699793 /* XCRemoteSwiftPackageReference "MenuBarExtraAccess" */ = {
@@ -5849,7 +5849,7 @@
 			repositoryURL = "https://github.com/orchetect/MenuBarExtraAccess";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 1.2.2;
+				minimumVersion = 1.3.1;
 			};
 		};
 		86868D312C94508100CCD960 /* XCRemoteSwiftPackageReference "Quick" */ = {
