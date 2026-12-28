@@ -90,11 +90,17 @@ class AppDelegate: NSObject, NSApplicationDelegate, @preconcurrency DeepLinkDele
 
         // Register for remote notifications
         APNsManager.shared.registerForNotifications(application: NSApp)
+
+        // The menu bar lays the icon out after launch; check it once it has had time to.
+        DispatchQueue.main.asyncAfter(deadline: .now() + .seconds(1)) { [weak self] in
+            self?.dualityAppViewModel?.showWindowIfMenuBarIconHidden()
+        }
     }
-    
+
     func applicationShouldHandleReopen(_ sender: NSApplication, hasVisibleWindows: Bool) -> Bool {
         guard let dualityAppViewModel else { return true }
         dualityAppViewModel.isMenuPresented = true
+        dualityAppViewModel.showWindowIfMenuBarIconHidden()
         return true
     }
     
