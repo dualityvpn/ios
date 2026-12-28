@@ -23,7 +23,7 @@ public struct PaywallViewModifier: ViewModifier {
                     switch action {
                     case .close:
                         paywallService.dismissPaywall()
-                    case .openURL(let url):
+                    case .openURL(let url, _):
                         UIApplication.shared.open(url)
                     case .custom(let id):
                         print("Custom paywall action: \(id)")
