@@ -17,7 +17,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/adaptyteam/AdaptySDK-iOS.git", from: "3.3.5"),
+        .package(url: "https://github.com/adaptyteam/AdaptySDK-iOS.git", from: "3.17.3"),
         .package(path: "../Logger")
     ],
     targets: [

@@ -5761,7 +5761,7 @@
 			repositoryURL = "https://github.com/airbnb/lottie-ios";
 			requirement = {
 				kind = exactVersion;
-				version = 4.5.0;
+				version = 4.6.1;
 			};
 		};
 		86254C492F9A540B009B0D06 /* XCRemoteSwiftPackageReference "AdaptySDK-iOS" */ = {
@@ -5777,7 +5777,7 @@
 			repositoryURL = "https://github.com/AppsFlyerSDK/AppsFlyerFramework-Static";
 			requirement = {
 				kind = exactVersion;
-				version = 6.17.0;
+				version = 6.18.1;
 			};
 		};
 		8665B6102F572CC300F43D55 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
@@ -5785,7 +5785,7 @@
 			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
 			requirement = {
 				kind = exactVersion;
-				version = 5.9.1;
+				version = 5.12.2;
 			};
 		};
 		8665B6122F572CC300F43D55 /* XCRemoteSwiftPackageReference "keychain-swift" */ = {
@@ -5801,7 +5801,7 @@
 			repositoryURL = "https://github.com/airbnb/lottie-ios";
 			requirement = {
 				kind = exactVersion;
-				version = 4.5.0;
+				version = 4.6.1;
 			};
 		};
 		8665B61D2F572CC300F43D55 /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */ = {
@@ -5809,7 +5809,7 @@
 			repositoryURL = "https://github.com/AppsFlyerSDK/AppsFlyerFramework-Static";
 			requirement = {
 				kind = exactVersion;
-				version = 6.17.0;
+				version = 6.18.1;
 			};
 		};
 		8665B61F2F572CC300F43D55 /* XCRemoteSwiftPackageReference "SwipeActions" */ = {
@@ -5825,7 +5825,7 @@
 			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
 			requirement = {
 				kind = exactVersion;
-				version = 9.0.0;
+				version = 9.2.0;
 			};
 		};
 		8665B6232F572CC300F43D55 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
@@ -5833,7 +5833,7 @@
 			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 12.2.0;
+				minimumVersion = 12.19.3;
 			};
 		};
 		8665B6252F572CC300F43D55 /* XCRemoteSwiftPackageReference "MenuBarExtraAccess" */ = {
@@ -5865,7 +5865,7 @@
 			repositoryURL = "https://github.com/Quick/Nimble";
 			requirement = {
 				kind = exactVersion;
-				version = 13.5.0;
+				version = 13.8.0;
 			};
 		};
 		86C63B3C2AAC8A5F00BF0F21 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
@@ -5873,7 +5873,7 @@
 			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
 			requirement = {
 				kind = exactVersion;
-				version = 5.9.1;
+				version = 5.12.2;
 			};
 		};
 		86C63B412AAC9FE000BF0F21 /* XCRemoteSwiftPackageReference "keychain-swift" */ = {
@@ -5889,7 +5889,7 @@
 			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 12.2.0;
+				minimumVersion = 12.19.3;
 			};
 		};
 		86D837CE2E78514A007BFBD0 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
@@ -5897,7 +5897,7 @@
 			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
 			requirement = {
 				kind = exactVersion;
-				version = 9.0.0;
+				version = 9.2.0;
 			};
 		};
 		86E1D60A2D5E39FC003A1907 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
@@ -5905,7 +5905,7 @@
 			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
 			requirement = {
 				kind = exactVersion;
-				version = 5.9.1;
+				version = 5.12.2;
 			};
 		};
 		86E1D60C2D5E39FC003A1907 /* XCRemoteSwiftPackageReference "keychain-swift" */ = {
@@ -5921,7 +5921,7 @@
 			repositoryURL = "https://github.com/airbnb/lottie-ios";
 			requirement = {
 				kind = exactVersion;
-				version = 4.5.0;
+				version = 4.6.1;
 			};
 		};
 		CFE9C7FD2E420A96008A1F84 /* XCRemoteSwiftPackageReference "SwipeActions" */ = {
