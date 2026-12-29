@@ -6,6 +6,7 @@ import SystemExtensions
 import AppKit
 import Combine
 import MenuBarExtraAccess
+import Logger
 
 enum Window: String, Identifiable {
     case main
@@ -23,6 +24,10 @@ struct DualityApp: App {
     @ObservedObject var viewModel: DualityAppViewModel
     
     init() {
+        // The logger store is created on first use and waits for the main thread. A request
+        // that fails while ServicesDI starts would create it from a network thread while the
+        // main thread waits for that same creation, and launch would hang with no menu bar icon.
+        _ = AssertionLogger.shared
         viewModel = ServicesDI.shared.dualityAppViewModel
         appDelegate.dualityAppViewModel = viewModel
     }
